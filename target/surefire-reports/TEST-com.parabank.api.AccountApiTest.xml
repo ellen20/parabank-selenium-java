@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.parabank.api.AccountApiTest" time="6.417" tests="16" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/test-classes:/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/classes:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-java/4.18.1/selenium-java-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-api/4.18.1/selenium-api-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.18.1/selenium-chrome-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.18.1/selenium-chromium-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-json/4.18.1/selenium-json-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.18.1/selenium-manager-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v120/4.18.1/selenium-devtools-v120-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v121/4.18.1/selenium-devtools-v121-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v122/4.18.1/selenium-devtools-v122-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.18.1/selenium-devtools-v85-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.18.1/selenium-edge-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.18.1/selenium-firefox-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-http/4.18.1/selenium-http-4.18.1.jar:/Users/hujin/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.18.1/selenium-ie-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.18.1/selenium-remote-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar:/Users/hujin/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/hujin/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hujin/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/hujin/.m2/repository/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar:/Users/hujin/.m2/repository/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar:/Users/hujin/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/hujin/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.23.1-alpha/opentelemetry-semconv-1.23.1-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api/1.35.0/opentelemetry-api-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-context/1.35.0/opentelemetry-context-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.35.0/opentelemetry-exporter-logging-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.35.0/opentelemetry-sdk-common-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.35.0/opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.35.0/opentelemetry-sdk-extension-autoconfigure-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.35.0-alpha/opentelemetry-api-events-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.35.0/opentelemetry-sdk-trace-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.35.0-alpha/opentelemetry-extension-incubator-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.35.0/opentelemetry-sdk-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.35.0/opentelemetry-sdk-metrics-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.35.0/opentelemetry-sdk-logs-1.35.0.jar:/Users/hujin/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-os/4.18.1/selenium-os-4.18.1.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.18.1/selenium-safari-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-support/4.18.1/selenium-support-4.18.1.jar:/Users/hujin/.m2/repository/io/github/bonigarcia/webdrivermanager/5.7.0/webdrivermanager-5.7.0.jar:/Users/hujin/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/hujin/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java/3.3.5/docker-java-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-core/3.3.5/docker-java-core-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-api/3.3.5/docker-java-api-3.3.5.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.5/docker-java-transport-httpclient5-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport/3.3.5/docker-java-transport-3.3.5.jar:/Users/hujin/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/hujin/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar:/Users/hujin/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/hujin/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/hujin/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hujin/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/hujin/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/hujin/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/hujin/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/hujin/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/hujin/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/hujin/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/hujin/.m2/repository/com/aventstack/extentreports/5.1.1/extentreports-5.1.1.jar:/Users/hujin/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/hujin/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/hujin/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/hujin/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar:/Users/hujin/.m2/repository/com/github/javafaker/javafaker/1.0.2/javafaker-1.0.2.jar:/Users/hujin/.m2/repository/org/yaml/snakeyaml/1.23/snakeyaml-1.23-android.jar:/Users/hujin/.m2/repository/com/github/mifmif/generex/1.0.2/generex-1.0.2.jar:/Users/hujin/.m2/repository/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="America/Chicago"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/25/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire/surefirebooter-20260422214920492_3.jar /Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire 2026-04-22T21-49-20_441-jvmRun1 surefire-20260422214920492_1tmp surefire_0-20260422214920492_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="AccountApiTest"/>
+    <property name="surefire.test.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/test-classes:/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/classes:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-java/4.18.1/selenium-java-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-api/4.18.1/selenium-api-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.18.1/selenium-chrome-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.18.1/selenium-chromium-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-json/4.18.1/selenium-json-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.18.1/selenium-manager-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v120/4.18.1/selenium-devtools-v120-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v121/4.18.1/selenium-devtools-v121-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v122/4.18.1/selenium-devtools-v122-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.18.1/selenium-devtools-v85-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.18.1/selenium-edge-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.18.1/selenium-firefox-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-http/4.18.1/selenium-http-4.18.1.jar:/Users/hujin/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.18.1/selenium-ie-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.18.1/selenium-remote-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar:/Users/hujin/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/hujin/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hujin/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/hujin/.m2/repository/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar:/Users/hujin/.m2/repository/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar:/Users/hujin/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/hujin/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.23.1-alpha/opentelemetry-semconv-1.23.1-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api/1.35.0/opentelemetry-api-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-context/1.35.0/opentelemetry-context-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.35.0/opentelemetry-exporter-logging-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.35.0/opentelemetry-sdk-common-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.35.0/opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.35.0/opentelemetry-sdk-extension-autoconfigure-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.35.0-alpha/opentelemetry-api-events-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.35.0/opentelemetry-sdk-trace-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.35.0-alpha/opentelemetry-extension-incubator-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.35.0/opentelemetry-sdk-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.35.0/opentelemetry-sdk-metrics-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.35.0/opentelemetry-sdk-logs-1.35.0.jar:/Users/hujin/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-os/4.18.1/selenium-os-4.18.1.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.18.1/selenium-safari-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-support/4.18.1/selenium-support-4.18.1.jar:/Users/hujin/.m2/repository/io/github/bonigarcia/webdrivermanager/5.7.0/webdrivermanager-5.7.0.jar:/Users/hujin/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/hujin/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java/3.3.5/docker-java-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-core/3.3.5/docker-java-core-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-api/3.3.5/docker-java-api-3.3.5.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.5/docker-java-transport-httpclient5-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport/3.3.5/docker-java-transport-3.3.5.jar:/Users/hujin/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/hujin/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar:/Users/hujin/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/hujin/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/hujin/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hujin/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/hujin/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/hujin/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/hujin/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/hujin/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/hujin/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/hujin/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/hujin/.m2/repository/com/aventstack/extentreports/5.1.1/extentreports-5.1.1.jar:/Users/hujin/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/hujin/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/hujin/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/hujin/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar:/Users/hujin/.m2/repository/com/github/javafaker/javafaker/1.0.2/javafaker-1.0.2.jar:/Users/hujin/.m2/repository/org/yaml/snakeyaml/1.23/snakeyaml-1.23-android.jar:/Users/hujin/.m2/repository/com/github/mifmif/generex/1.0.2/generex-1.0.2.jar:/Users/hujin/.m2/repository/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/hujin"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-09-16"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/25/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire/surefirebooter-20260422214920492_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25"/>
+    <property name="user.name" value="hujin"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="14.2.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/hujin/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/_0/bp1j82yx57dfjphlj0jk3gwr0000gn/T/"/>
+    <property name="java.version" value="25"/>
+    <property name="user.dir" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="headless" value="true"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/hujin/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="25"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testValidAuthentication" classname="com.parabank.api.AccountApiTest" time="0.897">
+    <system-out><![CDATA[21:49:21 INFO  ==============================================
+21:49:21 INFO           API TEST SUITE STARTING             
+21:49:21 INFO  ==============================================
+21:49:21 INFO  >>> Base URI: https://parabank.parasoft.com/parabank/services/bank
+21:49:21 INFO  >>> Format: XML (ParaBank default)
+21:49:21 INFO  >>> Customer ID: 12212
+21:49:21 INFO  ----------------------------------------------
+21:49:21 INFO  >>> TEST: Valid authentication
+21:49:21 INFO    Credentials: username='john' password='***'
+21:49:22 INFO    Status: 200
+21:49:22 INFO    Response preview: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId
+21:49:22 INFO  [PASS] Valid authentication returned 200
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testUnauthorizedAccess" classname="com.parabank.api.AccountApiTest" time="0.163">
+    <system-out><![CDATA[21:49:22 INFO  ----------------------------------------------
+21:49:22 INFO  >>> TEST: Unauthorized access (no credentials)
+21:49:22 WARN    NOTE: ParaBank API may not require authentication
+21:49:22 WARN    This documents actual behavior — BUG-006
+21:49:22 INFO    Status code: 200
+21:49:22 WARN    !! BUG-006 CONFIRMED: API accessible without credentials
+21:49:22 WARN    !! Expected: 401 or 403
+21:49:22 WARN    !! Actual: 200 OK
+21:49:22 WARN    !! Severity: High
+21:49:22 WARN    !! API endpoint returns data without authentication
+21:49:22 INFO  [DOCUMENTED] API auth behavior: HTTP 200
+]]></system-out>
+  </testcase>
+  <testcase name="testGetCustomerAccounts" classname="com.parabank.api.AccountApiTest" time="0.371">
+    <system-out><![CDATA[21:49:22 INFO  ----------------------------------------------
+21:49:22 INFO  >>> TEST: GET customer accounts
+21:49:22 INFO    URL: /customers/12212/accounts
+21:49:22 INFO    Status: 200
+21:49:22 INFO    Contains account data: true
+21:49:22 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</balance></account><account><id>12456</id><customerId>12212<
+21:49:22 INFO  [PASS] Customer accounts returned successfully
+]]></system-out>
+  </testcase>
+  <testcase name="testCustomerAccountsSchema" classname="com.parabank.api.AccountApiTest" time="0.381">
+    <system-out><![CDATA[21:49:22 INFO  ----------------------------------------------
+21:49:22 INFO  >>> TEST: Customer accounts schema validation
+21:49:23 INFO    [OK] <id> field present: true
+21:49:23 INFO    [OK] <type> field present: true
+21:49:23 INFO    [OK] <balance> field present: true
+21:49:23 INFO    [OK] <customerId> field present: true
+21:49:23 INFO  [PASS] Schema validation passed
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidCustomerIds[999999999, Non-existent customer ID](1)" classname="com.parabank.api.AccountApiTest" time="0.178">
+    <system-out><![CDATA[21:49:23 INFO  ----------------------------------------------
+21:49:23 INFO  >>> TEST: Invalid customer ID
+21:49:23 INFO    Scenario: 'Non-existent customer ID'
+21:49:23 INFO    Customer ID: '999999999'
+21:49:23 INFO    Status code: 400 (should NOT be 200)
+21:49:23 INFO  [PASS] Invalid customer ID correctly rejected
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidCustomerIds[0, Zero customer ID](2)" classname="com.parabank.api.AccountApiTest" time="0.174">
+    <system-out><![CDATA[21:49:23 INFO  ----------------------------------------------
+21:49:23 INFO  >>> TEST: Invalid customer ID
+21:49:23 INFO    Scenario: 'Zero customer ID'
+21:49:23 INFO    Customer ID: '0'
+21:49:23 INFO    Status code: 400 (should NOT be 200)
+21:49:23 INFO  [PASS] Invalid customer ID correctly rejected
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidCustomerIds[-1, Negative customer ID](3)" classname="com.parabank.api.AccountApiTest" time="0.365">
+    <system-out><![CDATA[21:49:23 INFO  ----------------------------------------------
+21:49:23 INFO  >>> TEST: Invalid customer ID
+21:49:23 INFO    Scenario: 'Negative customer ID'
+21:49:23 INFO    Customer ID: '-1'
+21:49:24 INFO    Status code: 400 (should NOT be 200)
+21:49:24 INFO  [PASS] Invalid customer ID correctly rejected
+]]></system-out>
+  </testcase>
+  <testcase name="testGetAccountById" classname="com.parabank.api.AccountApiTest" time="0.397">
+    <system-out><![CDATA[21:49:24 INFO  ----------------------------------------------
+21:49:24 INFO  >>> TEST: GET account by ID
+21:49:24 INFO    Step 1: Getting accounts list...
+21:49:24 INFO    Step 2: Testing with account ID: '12345'
+21:49:24 INFO    Account response: <?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</ba
+21:49:24 INFO  [PASS] GET account by ID successful
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidAccountIds[999999999, Non-existent account ID](1)" classname="com.parabank.api.AccountApiTest" time="0.387">
+    <system-out><![CDATA[21:49:24 INFO  ----------------------------------------------
+21:49:24 INFO  >>> TEST: Invalid account ID
+21:49:24 INFO    Scenario: 'Non-existent account ID'
+21:49:24 INFO    Account ID: '999999999'
+21:49:24 INFO    Status code: 400 (should NOT be 200)
+21:49:24 INFO  [PASS] Invalid account ID correctly rejected
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidAccountIds[0, Zero account ID](2)" classname="com.parabank.api.AccountApiTest" time="0.175">
+    <system-out><![CDATA[21:49:24 INFO  ----------------------------------------------
+21:49:24 INFO  >>> TEST: Invalid account ID
+21:49:24 INFO    Scenario: 'Zero account ID'
+21:49:24 INFO    Account ID: '0'
+21:49:25 INFO    Status code: 400 (should NOT be 200)
+21:49:25 INFO  [PASS] Invalid account ID correctly rejected
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidAccountIds[-1, Negative account ID](3)" classname="com.parabank.api.AccountApiTest" time="0.205">
+    <system-out><![CDATA[21:49:25 INFO  ----------------------------------------------
+21:49:25 INFO  >>> TEST: Invalid account ID
+21:49:25 INFO    Scenario: 'Negative account ID'
+21:49:25 INFO    Account ID: '-1'
+21:49:25 INFO    Status code: 400 (should NOT be 200)
+21:49:25 INFO  [PASS] Invalid account ID correctly rejected
+]]></system-out>
+  </testcase>
+  <testcase name="testGetAccountTransactions" classname="com.parabank.api.AccountApiTest" time="0.669">
+    <system-out><![CDATA[21:49:25 INFO  ----------------------------------------------
+21:49:25 INFO  >>> TEST: GET account transactions
+21:49:25 INFO    Getting transactions for account: '12345'
+21:49:25 INFO    Status: 200
+21:49:25 INFO    Has transactions: true
+21:49:25 INFO  [PASS] GET transactions returned 200
+]]></system-out>
+  </testcase>
+  <testcase name="testTransactionSchema" classname="com.parabank.api.AccountApiTest" time="0.483">
+    <system-out><![CDATA[21:49:25 INFO  ----------------------------------------------
+21:49:25 INFO  >>> TEST: Transaction schema validation
+21:49:26 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>12145</id><accountId>12345</accountId><type>Credit</type><date>2025-12-11T00:00:00.000Z</date><amount>300.00</amount><description>C
+21:49:26 INFO    [OK] <id> present: true
+21:49:26 INFO    [OK] <amount> present: true
+21:49:26 INFO    [OK] <type> present: true
+21:49:26 INFO  [PASS] Transaction schema validation passed
+]]></system-out>
+  </testcase>
+  <testcase name="testApiResponseTime" classname="com.parabank.api.AccountApiTest" time="0.174">
+    <system-out><![CDATA[21:49:26 INFO  ----------------------------------------------
+21:49:26 INFO  >>> TEST: API response time within 3 seconds
+21:49:26 INFO    Response time: 170ms (limit: 3000ms)
+21:49:26 INFO  [PASS] API responded in 170ms - within limit
+]]></system-out>
+  </testcase>
+  <testcase name="testAccountBalancePresent" classname="com.parabank.api.AccountApiTest" time="0.233">
+    <system-out><![CDATA[21:49:26 INFO  ----------------------------------------------
+21:49:26 INFO  >>> TEST: Account balance is present
+21:49:26 INFO    Balance tag present: true
+21:49:26 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</balance></account><account><id>12456</id><customerId>12212<
+21:49:26 INFO  [PASS] Account balance is present
+]]></system-out>
+  </testcase>
+  <testcase name="testAccountTypeIsValid" classname="com.parabank.api.AccountApiTest" time="0.176">
+    <system-out><![CDATA[21:49:26 INFO  ----------------------------------------------
+21:49:26 INFO  >>> TEST: Account type is CHECKING or SAVINGS
+21:49:26 INFO    CHECKING type found: true
+21:49:26 INFO    SAVINGS type found: true
+21:49:27 INFO  [PASS] Account type is valid
+]]></system-out>
+  </testcase>
+</testsuite>

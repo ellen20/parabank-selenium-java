@@ -1,0 +1,2532 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="90" passed="90" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-22T22:01:57 CDT" name="ParaBank Test Suite" finished-at="2026-04-22T22:05:04 CDT" duration-ms="187006">
+    <groups>
+      <group name="security">
+        <method signature="LoginUITest.testPasswordFieldMasked()[pri:5, instance:com.parabank.ui.LoginUITest@3da05287]" name="testPasswordFieldMasked" class="com.parabank.ui.LoginUITest"/>
+        <method signature="LoginNegativeTest.testAuthenticationBypassBug()[pri:4, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" name="testAuthenticationBypassBug" class="com.parabank.ui.LoginNegativeTest"/>
+        <method signature="LoginSecurityTest.testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988]" name="testSecurityInputs" class="com.parabank.ui.LoginSecurityTest"/>
+        <method signature="LoginSecurityTest.testBackButtonAfterLogout()[pri:2, instance:com.parabank.ui.LoginSecurityTest@61f05988]" name="testBackButtonAfterLogout" class="com.parabank.ui.LoginSecurityTest"/>
+        <method signature="LoginSecurityTest.testForgotLoginLinkWorks()[pri:3, instance:com.parabank.ui.LoginSecurityTest@61f05988]" name="testForgotLoginLinkWorks" class="com.parabank.ui.LoginSecurityTest"/>
+        <method signature="TransferFundsSecurityTest.testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" name="testMaliciousAmountInput" class="com.parabank.ui.TransferFundsSecurityTest"/>
+        <method signature="TransferFundsSecurityTest.testTransferWithExpiredSession()[pri:2, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" name="testTransferWithExpiredSession" class="com.parabank.ui.TransferFundsSecurityTest"/>
+        <method signature="TransferFundsSecurityTest.testAmountNotInUrl()[pri:3, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" name="testAmountNotInUrl" class="com.parabank.ui.TransferFundsSecurityTest"/>
+        <method signature="TransferFundsSecurityTest.testCsrfProtection()[pri:4, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" name="testCsrfProtection" class="com.parabank.ui.TransferFundsSecurityTest"/>
+        <method signature="TransferFundsSecurityTest.testTransferAuditTrail()[pri:5, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" name="testTransferAuditTrail" class="com.parabank.ui.TransferFundsSecurityTest"/>
+      </group> <!-- security -->
+      <group name="performance">
+        <method signature="TransferFundsTest.testTransferResponseTime()[pri:7, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testTransferResponseTime" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="AccountApiTest.testApiResponseTime()[pri:10, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testApiResponseTime" class="com.parabank.api.AccountApiTest"/>
+      </group> <!-- performance -->
+      <group name="ui">
+        <method signature="LoginUITest.testLoginPageLoads()[pri:1, instance:com.parabank.ui.LoginUITest@3da05287]" name="testLoginPageLoads" class="com.parabank.ui.LoginUITest"/>
+        <method signature="LoginUITest.testLoginPageTitle()[pri:2, instance:com.parabank.ui.LoginUITest@3da05287]" name="testLoginPageTitle" class="com.parabank.ui.LoginUITest"/>
+        <method signature="LoginUITest.testLoginPageUrl()[pri:3, instance:com.parabank.ui.LoginUITest@3da05287]" name="testLoginPageUrl" class="com.parabank.ui.LoginUITest"/>
+        <method signature="LoginUITest.testLoginFormElementsExist()[pri:4, instance:com.parabank.ui.LoginUITest@3da05287]" name="testLoginFormElementsExist" class="com.parabank.ui.LoginUITest"/>
+        <method signature="LoginUITest.testPasswordFieldMasked()[pri:5, instance:com.parabank.ui.LoginUITest@3da05287]" name="testPasswordFieldMasked" class="com.parabank.ui.LoginUITest"/>
+        <method signature="LoginUITest.testRegisterLinkNavigates()[pri:6, instance:com.parabank.ui.LoginUITest@3da05287]" name="testRegisterLinkNavigates" class="com.parabank.ui.LoginUITest"/>
+        <method signature="LoginSecurityTest.testForgotLoginLinkWorks()[pri:3, instance:com.parabank.ui.LoginSecurityTest@61f05988]" name="testForgotLoginLinkWorks" class="com.parabank.ui.LoginSecurityTest"/>
+        <method signature="TransferFundsTest.testTransferPageLoads()[pri:1, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testTransferPageLoads" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="TransferFundsTest.testTransferFormElementsExist()[pri:2, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testTransferFormElementsExist" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="TransferFundsTest.testTransferAccessibleFromMenu()[pri:3, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testTransferAccessibleFromMenu" class="com.parabank.ui.TransferFundsTest"/>
+      </group> <!-- ui -->
+      <group name="auth">
+        <method signature="LoginPositiveTest.testValidLogin()[pri:1, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" name="testValidLogin" class="com.parabank.ui.LoginPositiveTest"/>
+        <method signature="LoginPositiveTest.testLogout()[pri:2, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" name="testLogout" class="com.parabank.ui.LoginPositiveTest"/>
+        <method signature="LoginPositiveTest.testLoginAfterLogout()[pri:3, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" name="testLoginAfterLogout" class="com.parabank.ui.LoginPositiveTest"/>
+        <method signature="LoginNegativeTest.testEmptyCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" name="testEmptyCredentials" class="com.parabank.ui.LoginNegativeTest"/>
+        <method signature="LoginNegativeTest.testInvalidCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" name="testInvalidCredentials" class="com.parabank.ui.LoginNegativeTest"/>
+        <method signature="LoginNegativeTest.testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" name="testBoundaryInputs" class="com.parabank.ui.LoginNegativeTest"/>
+        <method signature="LoginNegativeTest.testAuthenticationBypassBug()[pri:4, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" name="testAuthenticationBypassBug" class="com.parabank.ui.LoginNegativeTest"/>
+        <method signature="LoginSecurityTest.testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988]" name="testSecurityInputs" class="com.parabank.ui.LoginSecurityTest"/>
+        <method signature="LoginSecurityTest.testBackButtonAfterLogout()[pri:2, instance:com.parabank.ui.LoginSecurityTest@61f05988]" name="testBackButtonAfterLogout" class="com.parabank.ui.LoginSecurityTest"/>
+      </group> <!-- auth -->
+      <group name="smoke">
+        <method signature="LoginUITest.testLoginPageLoads()[pri:1, instance:com.parabank.ui.LoginUITest@3da05287]" name="testLoginPageLoads" class="com.parabank.ui.LoginUITest"/>
+        <method signature="LoginPositiveTest.testValidLogin()[pri:1, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" name="testValidLogin" class="com.parabank.ui.LoginPositiveTest"/>
+        <method signature="LoginPositiveTest.testLogout()[pri:2, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" name="testLogout" class="com.parabank.ui.LoginPositiveTest"/>
+        <method signature="LoginNegativeTest.testInvalidCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" name="testInvalidCredentials" class="com.parabank.ui.LoginNegativeTest"/>
+        <method signature="TransferFundsTest.testTransferPageLoads()[pri:1, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testTransferPageLoads" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="TransferFundsTest.testValidTransfer()[pri:4, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testValidTransfer" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="TransferFundsNegativeTest.testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" name="testValidAmounts" class="com.parabank.ui.TransferFundsNegativeTest"/>
+        <method signature="AccountApiTest.testValidAuthentication()[pri:1, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testValidAuthentication" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testUnauthorizedAccess()[pri:2, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testUnauthorizedAccess" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testGetCustomerAccounts()[pri:3, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testGetCustomerAccounts" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testGetAccountById()[pri:6, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testGetAccountById" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testGetAccountTransactions()[pri:8, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testGetAccountTransactions" class="com.parabank.api.AccountApiTest"/>
+      </group> <!-- smoke -->
+      <group name="api">
+        <method signature="AccountApiTest.testValidAuthentication()[pri:1, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testValidAuthentication" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testUnauthorizedAccess()[pri:2, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testUnauthorizedAccess" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testGetCustomerAccounts()[pri:3, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testGetCustomerAccounts" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testCustomerAccountsSchema()[pri:4, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testCustomerAccountsSchema" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testInvalidCustomerIds(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testInvalidCustomerIds" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testGetAccountById()[pri:6, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testGetAccountById" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testInvalidAccountIds(java.lang.String,java.lang.String)[pri:7, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testInvalidAccountIds" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testGetAccountTransactions()[pri:8, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testGetAccountTransactions" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testTransactionSchema()[pri:9, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testTransactionSchema" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testApiResponseTime()[pri:10, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testApiResponseTime" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testAccountBalancePresent()[pri:11, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testAccountBalancePresent" class="com.parabank.api.AccountApiTest"/>
+        <method signature="AccountApiTest.testAccountTypeIsValid()[pri:12, instance:com.parabank.api.AccountApiTest@3300f4fd]" name="testAccountTypeIsValid" class="com.parabank.api.AccountApiTest"/>
+      </group> <!-- api -->
+      <group name="concurrency">
+        <method signature="TransferFundsConcurrencyTest.testRapidSequentialTransfers()[pri:1, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" name="testRapidSequentialTransfers" class="com.parabank.ui.TransferFundsConcurrencyTest"/>
+        <method signature="TransferFundsConcurrencyTest.testConcurrentTransfers()[pri:2, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" name="testConcurrentTransfers" class="com.parabank.ui.TransferFundsConcurrencyTest"/>
+        <method signature="TransferFundsConcurrencyTest.testStressTransfers()[pri:3, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" name="testStressTransfers" class="com.parabank.ui.TransferFundsConcurrencyTest"/>
+        <method signature="TransferFundsConcurrencyTest.testDoubleClickTransferPrevention()[pri:4, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" name="testDoubleClickTransferPrevention" class="com.parabank.ui.TransferFundsConcurrencyTest"/>
+      </group> <!-- concurrency -->
+      <group name="banking">
+        <method signature="TransferFundsTest.testValidTransfer()[pri:4, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testValidTransfer" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="TransferFundsTest.testTransferResultMessage()[pri:5, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testTransferResultMessage" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="TransferFundsTest.testBalanceUpdatesAfterTransfer()[pri:6, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testBalanceUpdatesAfterTransfer" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="TransferFundsTest.testTransferResponseTime()[pri:7, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" name="testTransferResponseTime" class="com.parabank.ui.TransferFundsTest"/>
+        <method signature="TransferFundsNegativeTest.testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" name="testValidAmounts" class="com.parabank.ui.TransferFundsNegativeTest"/>
+        <method signature="TransferFundsNegativeTest.testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" name="testInvalidTransferAmounts" class="com.parabank.ui.TransferFundsNegativeTest"/>
+        <method signature="TransferFundsNegativeTest.testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" name="testBoundaryAmounts" class="com.parabank.ui.TransferFundsNegativeTest"/>
+        <method signature="TransferFundsNegativeTest.testErrorMessageContent()[pri:4, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" name="testErrorMessageContent" class="com.parabank.ui.TransferFundsNegativeTest"/>
+        <method signature="TransferFundsNegativeTest.testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" name="testDecimalPrecision" class="com.parabank.ui.TransferFundsNegativeTest"/>
+        <method signature="TransferFundsNegativeTest.testTransferToSameAccount()[pri:6, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" name="testTransferToSameAccount" class="com.parabank.ui.TransferFundsNegativeTest"/>
+        <method signature="TransferFundsSecurityTest.testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" name="testMaliciousAmountInput" class="com.parabank.ui.TransferFundsSecurityTest"/>
+        <method signature="TransferFundsSecurityTest.testTransferAuditTrail()[pri:5, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" name="testTransferAuditTrail" class="com.parabank.ui.TransferFundsSecurityTest"/>
+        <method signature="TransferFundsConcurrencyTest.testRapidSequentialTransfers()[pri:1, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" name="testRapidSequentialTransfers" class="com.parabank.ui.TransferFundsConcurrencyTest"/>
+        <method signature="TransferFundsConcurrencyTest.testConcurrentTransfers()[pri:2, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" name="testConcurrentTransfers" class="com.parabank.ui.TransferFundsConcurrencyTest"/>
+        <method signature="TransferFundsConcurrencyTest.testStressTransfers()[pri:3, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" name="testStressTransfers" class="com.parabank.ui.TransferFundsConcurrencyTest"/>
+        <method signature="TransferFundsConcurrencyTest.testDoubleClickTransferPrevention()[pri:4, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" name="testDoubleClickTransferPrevention" class="com.parabank.ui.TransferFundsConcurrencyTest"/>
+      </group> <!-- banking -->
+    </groups>
+    <test started-at="2026-04-22T22:01:57 CDT" name="Login UI Tests" finished-at="2026-04-22T22:02:07 CDT" duration-ms="9469">
+      <class name="com.parabank.ui.LoginUITest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:01:57 CDT" name="setUp" finished-at="2026-04-22T22:01:59 CDT" duration-ms="2012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:01:59 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:00 CDT" duration-ms="637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testLoginPageLoads()[pri:1, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:00 CDT" name="testLoginPageLoads" description="Login page loads successfully" finished-at="2026-04-22T22:02:00 CDT" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginPageLoads -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:00 CDT" name="tearDown" finished-at="2026-04-22T22:02:00 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginPageLoads status=SUCCESS method=LoginUITest.testLoginPageLoads()[pri:1, instance:com.parabank.ui.LoginUITest@3da05287] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:00 CDT" name="setUp" finished-at="2026-04-22T22:02:01 CDT" duration-ms="572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:01 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:01 CDT" duration-ms="576" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testLoginPageTitle()[pri:2, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:01 CDT" name="testLoginPageTitle" description="Login page title is correct" finished-at="2026-04-22T22:02:01 CDT" depends-on-methods="com.parabank.ui.LoginUITest.testLoginPageLoads" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginPageTitle -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:01 CDT" name="tearDown" finished-at="2026-04-22T22:02:01 CDT" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginPageTitle status=SUCCESS method=LoginUITest.testLoginPageTitle()[pri:2, instance:com.parabank.ui.LoginUITest@3da05287] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:01 CDT" name="setUp" finished-at="2026-04-22T22:02:02 CDT" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:02 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:03 CDT" duration-ms="556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testLoginPageUrl()[pri:3, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:03 CDT" name="testLoginPageUrl" description="Login page URL is correct" finished-at="2026-04-22T22:02:03 CDT" depends-on-methods="com.parabank.ui.LoginUITest.testLoginPageLoads" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginPageUrl -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:03 CDT" name="tearDown" finished-at="2026-04-22T22:02:03 CDT" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginPageUrl status=SUCCESS method=LoginUITest.testLoginPageUrl()[pri:3, instance:com.parabank.ui.LoginUITest@3da05287] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:03 CDT" name="setUp" finished-at="2026-04-22T22:02:03 CDT" duration-ms="508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:03 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:04 CDT" duration-ms="489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testLoginFormElementsExist()[pri:4, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:04 CDT" name="testLoginFormElementsExist" description="All login form elements are visible" finished-at="2026-04-22T22:02:04 CDT" depends-on-methods="com.parabank.ui.LoginUITest.testLoginPageLoads" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginFormElementsExist -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:04 CDT" name="tearDown" finished-at="2026-04-22T22:02:04 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginFormElementsExist status=SUCCESS method=LoginUITest.testLoginFormElementsExist()[pri:4, instance:com.parabank.ui.LoginUITest@3da05287] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:04 CDT" name="setUp" finished-at="2026-04-22T22:02:05 CDT" duration-ms="539" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:05 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:05 CDT" duration-ms="497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testPasswordFieldMasked()[pri:5, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:05 CDT" name="testPasswordFieldMasked" description="Password field masks input for security" finished-at="2026-04-22T22:02:05 CDT" depends-on-methods="com.parabank.ui.LoginUITest.testLoginPageLoads" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPasswordFieldMasked -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:05 CDT" name="tearDown" finished-at="2026-04-22T22:02:05 CDT" duration-ms="83" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testPasswordFieldMasked status=SUCCESS method=LoginUITest.testPasswordFieldMasked()[pri:5, instance:com.parabank.ui.LoginUITest@3da05287] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:05 CDT" name="setUp" finished-at="2026-04-22T22:02:06 CDT" duration-ms="483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:06 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:06 CDT" duration-ms="509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testRegisterLinkNavigates()[pri:6, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:06 CDT" name="testRegisterLinkNavigates" description="Register link navigates to registration page" finished-at="2026-04-22T22:02:07 CDT" depends-on-methods="com.parabank.ui.LoginUITest.testLoginPageLoads" duration-ms="273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterLinkNavigates -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginUITest@3da05287]" started-at="2026-04-22T22:02:07 CDT" name="tearDown" finished-at="2026-04-22T22:02:07 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRegisterLinkNavigates status=SUCCESS method=LoginUITest.testRegisterLinkNavigates()[pri:6, instance:com.parabank.ui.LoginUITest@3da05287] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.ui.LoginUITest -->
+    </test> <!-- Login UI Tests -->
+    <test started-at="2026-04-22T22:02:07 CDT" name="Login Positive Tests" finished-at="2026-04-22T22:02:13 CDT" duration-ms="6592">
+      <class name="com.parabank.ui.LoginPositiveTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:07 CDT" name="setUp" finished-at="2026-04-22T22:02:07 CDT" duration-ms="575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:07 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:08 CDT" duration-ms="509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testValidLogin()[pri:1, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:08 CDT" name="testValidLogin" description="Valid user can log in successfully" finished-at="2026-04-22T22:02:09 CDT" duration-ms="846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:09 CDT" name="tearDown" finished-at="2026-04-22T22:02:09 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginPositiveTest.testValidLogin()[pri:1, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:09 CDT" name="setUp" finished-at="2026-04-22T22:02:09 CDT" duration-ms="516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:09 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:10 CDT" duration-ms="577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testLogout()[pri:2, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:10 CDT" name="testLogout" description="Logged in user can log out successfully" finished-at="2026-04-22T22:02:11 CDT" depends-on-methods="com.parabank.ui.LoginPositiveTest.testValidLogin" duration-ms="954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:11 CDT" name="tearDown" finished-at="2026-04-22T22:02:11 CDT" duration-ms="89" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLogout status=SUCCESS method=LoginPositiveTest.testLogout()[pri:2, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:11 CDT" name="setUp" finished-at="2026-04-22T22:02:11 CDT" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="verifyEnvironment()[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:11 CDT" name="verifyEnvironment" finished-at="2026-04-22T22:02:12 CDT" duration-ms="505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEnvironment -->
+        <test-method signature="testLoginAfterLogout()[pri:3, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:12 CDT" name="testLoginAfterLogout" description="User can log in again after logging out" finished-at="2026-04-22T22:02:13 CDT" depends-on-methods="com.parabank.ui.LoginPositiveTest.testLogout" duration-ms="1294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginAfterLogout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8]" started-at="2026-04-22T22:02:13 CDT" name="tearDown" finished-at="2026-04-22T22:02:13 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginAfterLogout status=SUCCESS method=LoginPositiveTest.testLoginAfterLogout()[pri:3, instance:com.parabank.ui.LoginPositiveTest@1f6c9cd8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.ui.LoginPositiveTest -->
+    </test> <!-- Login Positive Tests -->
+    <test started-at="2026-04-22T22:02:13 CDT" name="Login Negative Tests" finished-at="2026-04-22T22:02:33 CDT" duration-ms="20034">
+      <class name="com.parabank.ui.LoginNegativeTest">
+        <test-method is-config="true" signature="logSuiteInfo()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:13 CDT" name="logSuiteInfo" finished-at="2026-04-22T22:02:13 CDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logSuiteInfo -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:13 CDT" name="setUp" finished-at="2026-04-22T22:02:14 CDT" duration-ms="495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:14 CDT" name="testEmptyCredentials" description="Empty fields are correctly rejected" data-provider="emptyCredentials" finished-at="2026-04-22T22:02:15 CDT" duration-ms="920" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Empty username]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:15 CDT" name="tearDown" finished-at="2026-04-22T22:02:15 CDT" duration-ms="81" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyCredentials status=SUCCESS method=LoginNegativeTest.testEmptyCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:15 CDT" name="setUp" finished-at="2026-04-22T22:02:15 CDT" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:15 CDT" name="testEmptyCredentials" description="Empty fields are correctly rejected" data-provider="emptyCredentials" finished-at="2026-04-22T22:02:16 CDT" duration-ms="983" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Empty password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:16 CDT" name="tearDown" finished-at="2026-04-22T22:02:17 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyCredentials status=SUCCESS method=LoginNegativeTest.testEmptyCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:17 CDT" name="setUp" finished-at="2026-04-22T22:02:17 CDT" duration-ms="576" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:17 CDT" name="testEmptyCredentials" description="Empty fields are correctly rejected" data-provider="emptyCredentials" finished-at="2026-04-22T22:02:18 CDT" duration-ms="875" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Both fields empty]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:18 CDT" name="tearDown" finished-at="2026-04-22T22:02:18 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyCredentials status=SUCCESS method=LoginNegativeTest.testEmptyCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:18 CDT" name="setUp" finished-at="2026-04-22T22:02:19 CDT" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:19 CDT" name="testInvalidCredentials" description="Invalid credentials are correctly rejected" data-provider="invalidCredentials" finished-at="2026-04-22T22:02:19 CDT" duration-ms="720" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrongUser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongPass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid username and password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:19 CDT" name="tearDown" finished-at="2026-04-22T22:02:19 CDT" duration-ms="81" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidCredentials status=SUCCESS method=LoginNegativeTest.testInvalidCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:19 CDT" name="setUp" finished-at="2026-04-22T22:02:20 CDT" duration-ms="496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:20 CDT" name="testInvalidCredentials" description="Invalid credentials are correctly rejected" data-provider="invalidCredentials" finished-at="2026-04-22T22:02:21 CDT" duration-ms="980" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrong]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Wrong username valid password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:21 CDT" name="tearDown" finished-at="2026-04-22T22:02:21 CDT" duration-ms="94" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidCredentials status=SUCCESS method=LoginNegativeTest.testInvalidCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:21 CDT" name="setUp" finished-at="2026-04-22T22:02:22 CDT" duration-ms="562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:22 CDT" name="testInvalidCredentials" description="Invalid credentials are correctly rejected" data-provider="invalidCredentials" finished-at="2026-04-22T22:02:22 CDT" duration-ms="939" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrong]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Valid username wrong password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:22 CDT" name="tearDown" finished-at="2026-04-22T22:02:23 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidCredentials status=SUCCESS method=LoginNegativeTest.testInvalidCredentials(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:23 CDT" name="setUp" finished-at="2026-04-22T22:02:23 CDT" duration-ms="518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:23 CDT" name="testBoundaryInputs" description="Boundary inputs are handled correctly" data-provider="boundaryInputs" finished-at="2026-04-22T22:02:24 CDT" duration-ms="1011" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john doe]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Username with spaces]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:24 CDT" name="tearDown" finished-at="2026-04-22T22:02:24 CDT" duration-ms="90" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryInputs status=SUCCESS method=LoginNegativeTest.testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:24 CDT" name="setUp" finished-at="2026-04-22T22:02:25 CDT" duration-ms="535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:25 CDT" name="testBoundaryInputs" description="Boundary inputs are handled correctly" data-provider="boundaryInputs" finished-at="2026-04-22T22:02:26 CDT" duration-ms="932" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Very long username (100 chars)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:26 CDT" name="tearDown" finished-at="2026-04-22T22:02:26 CDT" duration-ms="82" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryInputs status=SUCCESS method=LoginNegativeTest.testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:26 CDT" name="setUp" finished-at="2026-04-22T22:02:26 CDT" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:26 CDT" name="testBoundaryInputs" description="Boundary inputs are handled correctly" data-provider="boundaryInputs" finished-at="2026-04-22T22:02:27 CDT" duration-ms="1001" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Very long password (100 chars)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:27 CDT" name="tearDown" finished-at="2026-04-22T22:02:27 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryInputs status=SUCCESS method=LoginNegativeTest.testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:27 CDT" name="setUp" finished-at="2026-04-22T22:02:28 CDT" duration-ms="543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:28 CDT" name="testBoundaryInputs" description="Boundary inputs are handled correctly" data-provider="boundaryInputs" finished-at="2026-04-22T22:02:29 CDT" duration-ms="1079" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[JOHN]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Uppercase username]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:29 CDT" name="tearDown" finished-at="2026-04-22T22:02:29 CDT" duration-ms="98" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryInputs status=SUCCESS method=LoginNegativeTest.testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:29 CDT" name="setUp" finished-at="2026-04-22T22:02:30 CDT" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:30 CDT" name="testBoundaryInputs" description="Boundary inputs are handled correctly" data-provider="boundaryInputs" finished-at="2026-04-22T22:02:30 CDT" duration-ms="768" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john123!]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Username with special chars]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:30 CDT" name="tearDown" finished-at="2026-04-22T22:02:30 CDT" duration-ms="83" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryInputs status=SUCCESS method=LoginNegativeTest.testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:30 CDT" name="setUp" finished-at="2026-04-22T22:02:31 CDT" duration-ms="516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:31 CDT" name="testBoundaryInputs" description="Boundary inputs are handled correctly" data-provider="boundaryInputs" finished-at="2026-04-22T22:02:32 CDT" duration-ms="992" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[   ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Whitespace only username]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:32 CDT" name="tearDown" finished-at="2026-04-22T22:02:32 CDT" duration-ms="94" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryInputs status=SUCCESS method=LoginNegativeTest.testBoundaryInputs(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:32 CDT" name="setUp" finished-at="2026-04-22T22:02:33 CDT" duration-ms="546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAuthenticationBypassBug()[pri:4, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:33 CDT" name="testAuthenticationBypassBug" description="BUG-003 Fix Verification: Authentication bypass is fixed" finished-at="2026-04-22T22:02:33 CDT" duration-ms="719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthenticationBypassBug -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginNegativeTest@3016fd5e]" started-at="2026-04-22T22:02:33 CDT" name="tearDown" finished-at="2026-04-22T22:02:33 CDT" duration-ms="83" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAuthenticationBypassBug status=SUCCESS method=LoginNegativeTest.testAuthenticationBypassBug()[pri:4, instance:com.parabank.ui.LoginNegativeTest@3016fd5e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.ui.LoginNegativeTest -->
+    </test> <!-- Login Negative Tests -->
+    <test started-at="2026-04-22T22:02:33 CDT" name="Login Security Tests" finished-at="2026-04-22T22:02:45 CDT" duration-ms="11860">
+      <class name="com.parabank.ui.LoginSecurityTest">
+        <test-method is-config="true" signature="logSecurityNotice()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:33 CDT" name="logSecurityNotice" finished-at="2026-04-22T22:02:33 CDT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logSecurityNotice -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:33 CDT" name="setUp" finished-at="2026-04-22T22:02:34 CDT" duration-ms="486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:34 CDT" name="testSecurityInputs" description="BUG-003: Documents security attack behavior" data-provider="securityInputs" finished-at="2026-04-22T22:02:35 CDT" duration-ms="742" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[' OR '1'='1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SQL injection username]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSecurityInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:35 CDT" name="tearDown" finished-at="2026-04-22T22:02:35 CDT" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSecurityInputs status=SUCCESS method=LoginSecurityTest.testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:35 CDT" name="setUp" finished-at="2026-04-22T22:02:35 CDT" duration-ms="524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:35 CDT" name="testSecurityInputs" description="BUG-003: Documents security attack behavior" data-provider="securityInputs" finished-at="2026-04-22T22:02:36 CDT" duration-ms="749" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[' OR '1'='1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SQL injection password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSecurityInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:36 CDT" name="tearDown" finished-at="2026-04-22T22:02:36 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSecurityInputs status=SUCCESS method=LoginSecurityTest.testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:36 CDT" name="setUp" finished-at="2026-04-22T22:02:37 CDT" duration-ms="481" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:37 CDT" name="testSecurityInputs" description="BUG-003: Documents security attack behavior" data-provider="securityInputs" finished-at="2026-04-22T22:02:38 CDT" duration-ms="921" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[!@#$%^&*()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Special characters]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSecurityInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:38 CDT" name="tearDown" finished-at="2026-04-22T22:02:38 CDT" duration-ms="90" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSecurityInputs status=SUCCESS method=LoginSecurityTest.testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:38 CDT" name="setUp" finished-at="2026-04-22T22:02:38 CDT" duration-ms="538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:38 CDT" name="testSecurityInputs" description="BUG-003: Documents security attack behavior" data-provider="securityInputs" finished-at="2026-04-22T22:02:39 CDT" duration-ms="805" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[<script>alert('xss')</script>]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[XSS attempt]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSecurityInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:39 CDT" name="tearDown" finished-at="2026-04-22T22:02:39 CDT" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSecurityInputs status=SUCCESS method=LoginSecurityTest.testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:39 CDT" name="setUp" finished-at="2026-04-22T22:02:40 CDT" duration-ms="478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:40 CDT" name="testSecurityInputs" description="BUG-003: Documents security attack behavior" data-provider="securityInputs" finished-at="2026-04-22T22:02:41 CDT" duration-ms="1023" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1=1; DROP TABLE users;--]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SQL drop table]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSecurityInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:41 CDT" name="tearDown" finished-at="2026-04-22T22:02:41 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSecurityInputs status=SUCCESS method=LoginSecurityTest.testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:41 CDT" name="setUp" finished-at="2026-04-22T22:02:41 CDT" duration-ms="547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:41 CDT" name="testSecurityInputs" description="BUG-003: Documents security attack behavior" data-provider="securityInputs" finished-at="2026-04-22T22:02:42 CDT" duration-ms="721" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[../../../etc/passwd]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Path traversal]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSecurityInputs -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:42 CDT" name="tearDown" finished-at="2026-04-22T22:02:42 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSecurityInputs status=SUCCESS method=LoginSecurityTest.testSecurityInputs(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.LoginSecurityTest@61f05988] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:42 CDT" name="setUp" finished-at="2026-04-22T22:02:42 CDT" duration-ms="492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBackButtonAfterLogout()[pri:2, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:42 CDT" name="testBackButtonAfterLogout" description="BUG-004: Documents session management vulnerability" finished-at="2026-04-22T22:02:44 CDT" duration-ms="1268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBackButtonAfterLogout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:44 CDT" name="tearDown" finished-at="2026-04-22T22:02:44 CDT" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBackButtonAfterLogout status=SUCCESS method=LoginSecurityTest.testBackButtonAfterLogout()[pri:2, instance:com.parabank.ui.LoginSecurityTest@61f05988] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:44 CDT" name="setUp" finished-at="2026-04-22T22:02:44 CDT" duration-ms="528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testForgotLoginLinkWorks()[pri:3, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:44 CDT" name="testForgotLoginLinkWorks" description="Forgot login info link navigates correctly" finished-at="2026-04-22T22:02:45 CDT" duration-ms="852" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testForgotLoginLinkWorks -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.LoginSecurityTest@61f05988]" started-at="2026-04-22T22:02:45 CDT" name="tearDown" finished-at="2026-04-22T22:02:45 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testForgotLoginLinkWorks status=SUCCESS method=LoginSecurityTest.testForgotLoginLinkWorks()[pri:3, instance:com.parabank.ui.LoginSecurityTest@61f05988] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.ui.LoginSecurityTest -->
+    </test> <!-- Login Security Tests -->
+    <test started-at="2026-04-22T22:02:45 CDT" name="Transfer Core Tests" finished-at="2026-04-22T22:03:01 CDT" duration-ms="15521">
+      <class name="com.parabank.ui.TransferFundsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:45 CDT" name="setUp" finished-at="2026-04-22T22:02:46 CDT" duration-ms="495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:46 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:02:47 CDT" duration-ms="1160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testTransferPageLoads()[pri:1, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:47 CDT" name="testTransferPageLoads" description="Transfer funds page loads successfully" finished-at="2026-04-22T22:02:47 CDT" duration-ms="162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferPageLoads -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:47 CDT" name="tearDown" finished-at="2026-04-22T22:02:47 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTransferPageLoads status=SUCCESS method=TransferFundsTest.testTransferPageLoads()[pri:1, instance:com.parabank.ui.TransferFundsTest@2807bdeb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:47 CDT" name="setUp" finished-at="2026-04-22T22:02:48 CDT" duration-ms="559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:48 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:02:49 CDT" duration-ms="1113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testTransferFormElementsExist()[pri:2, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:49 CDT" name="testTransferFormElementsExist" description="All transfer form elements are visible" finished-at="2026-04-22T22:02:49 CDT" depends-on-methods="com.parabank.ui.TransferFundsTest.testTransferPageLoads" duration-ms="199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferFormElementsExist -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:49 CDT" name="tearDown" finished-at="2026-04-22T22:02:49 CDT" duration-ms="81" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTransferFormElementsExist status=SUCCESS method=TransferFundsTest.testTransferFormElementsExist()[pri:2, instance:com.parabank.ui.TransferFundsTest@2807bdeb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:49 CDT" name="setUp" finished-at="2026-04-22T22:02:50 CDT" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:50 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:02:51 CDT" duration-ms="1214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testTransferAccessibleFromMenu()[pri:3, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:51 CDT" name="testTransferAccessibleFromMenu" description="Transfer funds accessible from navigation menu" finished-at="2026-04-22T22:02:51 CDT" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferAccessibleFromMenu -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:51 CDT" name="tearDown" finished-at="2026-04-22T22:02:51 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTransferAccessibleFromMenu status=SUCCESS method=TransferFundsTest.testTransferAccessibleFromMenu()[pri:3, instance:com.parabank.ui.TransferFundsTest@2807bdeb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:51 CDT" name="setUp" finished-at="2026-04-22T22:02:52 CDT" duration-ms="526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:52 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:02:53 CDT" duration-ms="1222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testValidTransfer()[pri:4, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:53 CDT" name="testValidTransfer" description="Valid transfer of $100 completes successfully" finished-at="2026-04-22T22:02:54 CDT" depends-on-methods="com.parabank.ui.TransferFundsTest.testTransferPageLoads" duration-ms="1422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidTransfer -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:54 CDT" name="tearDown" finished-at="2026-04-22T22:02:54 CDT" duration-ms="106" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidTransfer status=SUCCESS method=TransferFundsTest.testValidTransfer()[pri:4, instance:com.parabank.ui.TransferFundsTest@2807bdeb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:54 CDT" name="setUp" finished-at="2026-04-22T22:02:55 CDT" duration-ms="669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:55 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:02:56 CDT" duration-ms="1159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testTransferResultMessage()[pri:5, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:56 CDT" name="testTransferResultMessage" description="Transfer result message says Transfer Complete" finished-at="2026-04-22T22:02:57 CDT" depends-on-methods="com.parabank.ui.TransferFundsTest.testTransferPageLoads" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferResultMessage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:57 CDT" name="tearDown" finished-at="2026-04-22T22:02:57 CDT" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTransferResultMessage status=SUCCESS method=TransferFundsTest.testTransferResultMessage()[pri:5, instance:com.parabank.ui.TransferFundsTest@2807bdeb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:57 CDT" name="setUp" finished-at="2026-04-22T22:02:57 CDT" duration-ms="588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:57 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:02:58 CDT" duration-ms="1117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testBalanceUpdatesAfterTransfer()[pri:6, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:58 CDT" name="testBalanceUpdatesAfterTransfer" description="Account balance updates correctly after transfer" finished-at="2026-04-22T22:02:59 CDT" depends-on-methods="com.parabank.ui.TransferFundsTest.testValidTransfer" duration-ms="449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBalanceUpdatesAfterTransfer -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:59 CDT" name="tearDown" finished-at="2026-04-22T22:02:59 CDT" duration-ms="82" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBalanceUpdatesAfterTransfer status=SUCCESS method=TransferFundsTest.testBalanceUpdatesAfterTransfer()[pri:6, instance:com.parabank.ui.TransferFundsTest@2807bdeb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:59 CDT" name="setUp" finished-at="2026-04-22T22:02:59 CDT" duration-ms="588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:02:59 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:01 CDT" duration-ms="1069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testTransferResponseTime()[pri:7, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:03:01 CDT" name="testTransferResponseTime" description="Transfer completes within 5 second time limit" finished-at="2026-04-22T22:03:01 CDT" depends-on-methods="com.parabank.ui.TransferFundsTest.testTransferPageLoads" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferResponseTime -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsTest@2807bdeb]" started-at="2026-04-22T22:03:01 CDT" name="tearDown" finished-at="2026-04-22T22:03:01 CDT" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTransferResponseTime status=SUCCESS method=TransferFundsTest.testTransferResponseTime()[pri:7, instance:com.parabank.ui.TransferFundsTest@2807bdeb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.ui.TransferFundsTest -->
+    </test> <!-- Transfer Core Tests -->
+    <test started-at="2026-04-22T22:03:01 CDT" name="Transfer Negative Tests" finished-at="2026-04-22T22:03:51 CDT" duration-ms="49975">
+      <class name="com.parabank.ui.TransferFundsNegativeTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:01 CDT" name="setUp" finished-at="2026-04-22T22:03:01 CDT" duration-ms="532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:01 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:03 CDT" duration-ms="1137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:03 CDT" name="testValidAmounts" description="Valid transfer amounts complete successfully" data-provider="validAmounts" finished-at="2026-04-22T22:03:03 CDT" duration-ms="364" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[100]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Standard amount]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:03 CDT" name="tearDown" finished-at="2026-04-22T22:03:03 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidAmounts status=SUCCESS method=TransferFundsNegativeTest.testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:03 CDT" name="setUp" finished-at="2026-04-22T22:03:04 CDT" duration-ms="499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:04 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:05 CDT" duration-ms="1177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:05 CDT" name="testValidAmounts" description="Valid transfer amounts complete successfully" data-provider="validAmounts" finished-at="2026-04-22T22:03:05 CDT" duration-ms="366" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[50.50]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Decimal amount]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:05 CDT" name="tearDown" finished-at="2026-04-22T22:03:05 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidAmounts status=SUCCESS method=TransferFundsNegativeTest.testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:05 CDT" name="setUp" finished-at="2026-04-22T22:03:06 CDT" duration-ms="536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:06 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:07 CDT" duration-ms="1083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:07 CDT" name="testValidAmounts" description="Valid transfer amounts complete successfully" data-provider="validAmounts" finished-at="2026-04-22T22:03:07 CDT" duration-ms="360" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Minimum valid amount]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:07 CDT" name="tearDown" finished-at="2026-04-22T22:03:07 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidAmounts status=SUCCESS method=TransferFundsNegativeTest.testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:07 CDT" name="setUp" finished-at="2026-04-22T22:03:08 CDT" duration-ms="502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:08 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:09 CDT" duration-ms="1134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:09 CDT" name="testValidAmounts" description="Valid transfer amounts complete successfully" data-provider="validAmounts" finished-at="2026-04-22T22:03:09 CDT" duration-ms="371" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[500]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Large valid amount]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:09 CDT" name="tearDown" finished-at="2026-04-22T22:03:09 CDT" duration-ms="81" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidAmounts status=SUCCESS method=TransferFundsNegativeTest.testValidAmounts(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:09 CDT" name="setUp" finished-at="2026-04-22T22:03:10 CDT" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:10 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:11 CDT" duration-ms="1156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:11 CDT" name="testInvalidTransferAmounts" description="BUG-005: Documents invalid amount behavior" data-provider="invalidAmounts" finished-at="2026-04-22T22:03:11 CDT" duration-ms="261" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Zero amount]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidTransferAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:11 CDT" name="tearDown" finished-at="2026-04-22T22:03:11 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidTransferAmounts status=SUCCESS method=TransferFundsNegativeTest.testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:11 CDT" name="setUp" finished-at="2026-04-22T22:03:12 CDT" duration-ms="540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:12 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:13 CDT" duration-ms="1157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:13 CDT" name="testInvalidTransferAmounts" description="BUG-005: Documents invalid amount behavior" data-provider="invalidAmounts" finished-at="2026-04-22T22:03:13 CDT" duration-ms="257" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-100]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Negative amount]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidTransferAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:13 CDT" name="tearDown" finished-at="2026-04-22T22:03:13 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidTransferAmounts status=SUCCESS method=TransferFundsNegativeTest.testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:13 CDT" name="setUp" finished-at="2026-04-22T22:03:14 CDT" duration-ms="530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:14 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:15 CDT" duration-ms="1158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:15 CDT" name="testInvalidTransferAmounts" description="BUG-005: Documents invalid amount behavior" data-provider="invalidAmounts" finished-at="2026-04-22T22:03:15 CDT" duration-ms="257" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Letters instead of numbers]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidTransferAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:15 CDT" name="tearDown" finished-at="2026-04-22T22:03:15 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidTransferAmounts status=SUCCESS method=TransferFundsNegativeTest.testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:15 CDT" name="setUp" finished-at="2026-04-22T22:03:16 CDT" duration-ms="510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:16 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:17 CDT" duration-ms="1217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:17 CDT" name="testInvalidTransferAmounts" description="BUG-005: Documents invalid amount behavior" data-provider="invalidAmounts" finished-at="2026-04-22T22:03:17 CDT" duration-ms="252" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Empty amount]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidTransferAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:17 CDT" name="tearDown" finished-at="2026-04-22T22:03:17 CDT" duration-ms="83" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidTransferAmounts status=SUCCESS method=TransferFundsNegativeTest.testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:17 CDT" name="setUp" finished-at="2026-04-22T22:03:18 CDT" duration-ms="570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:18 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:19 CDT" duration-ms="1136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:19 CDT" name="testInvalidTransferAmounts" description="BUG-005: Documents invalid amount behavior" data-provider="invalidAmounts" finished-at="2026-04-22T22:03:19 CDT" duration-ms="260" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[!@#$]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Special characters]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidTransferAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:19 CDT" name="tearDown" finished-at="2026-04-22T22:03:20 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidTransferAmounts status=SUCCESS method=TransferFundsNegativeTest.testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:20 CDT" name="setUp" finished-at="2026-04-22T22:03:20 CDT" duration-ms="517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:20 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:21 CDT" duration-ms="1132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:21 CDT" name="testInvalidTransferAmounts" description="BUG-005: Documents invalid amount behavior" data-provider="invalidAmounts" finished-at="2026-04-22T22:03:21 CDT" duration-ms="252" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[99999999]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Amount exceeding balance]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidTransferAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:21 CDT" name="tearDown" finished-at="2026-04-22T22:03:22 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidTransferAmounts status=SUCCESS method=TransferFundsNegativeTest.testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:22 CDT" name="setUp" finished-at="2026-04-22T22:03:22 CDT" duration-ms="525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:22 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:23 CDT" duration-ms="1139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:23 CDT" name="testInvalidTransferAmounts" description="BUG-005: Documents invalid amount behavior" data-provider="invalidAmounts" finished-at="2026-04-22T22:03:23 CDT" duration-ms="284" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[   ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Whitespace only]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidTransferAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:23 CDT" name="tearDown" finished-at="2026-04-22T22:03:24 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidTransferAmounts status=SUCCESS method=TransferFundsNegativeTest.testInvalidTransferAmounts(java.lang.String,java.lang.String)[pri:2, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:24 CDT" name="setUp" finished-at="2026-04-22T22:03:24 CDT" duration-ms="508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:24 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:25 CDT" duration-ms="1165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:25 CDT" name="testBoundaryAmounts" description="Boundary amounts are handled gracefully" data-provider="boundaryAmounts" finished-at="2026-04-22T22:03:25 CDT" duration-ms="251" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0.01]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Minimum cent]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:25 CDT" name="tearDown" finished-at="2026-04-22T22:03:26 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryAmounts status=SUCCESS method=TransferFundsNegativeTest.testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:26 CDT" name="setUp" finished-at="2026-04-22T22:03:26 CDT" duration-ms="540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:26 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:27 CDT" duration-ms="1246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:27 CDT" name="testBoundaryAmounts" description="Boundary amounts are handled gracefully" data-provider="boundaryAmounts" finished-at="2026-04-22T22:03:28 CDT" duration-ms="250" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0.99]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Just under a dollar]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:28 CDT" name="tearDown" finished-at="2026-04-22T22:03:28 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryAmounts status=SUCCESS method=TransferFundsNegativeTest.testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:28 CDT" name="setUp" finished-at="2026-04-22T22:03:28 CDT" duration-ms="493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:28 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:29 CDT" duration-ms="1216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:29 CDT" name="testBoundaryAmounts" description="Boundary amounts are handled gracefully" data-provider="boundaryAmounts" finished-at="2026-04-22T22:03:30 CDT" duration-ms="264" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1.00]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Exactly one dollar]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:30 CDT" name="tearDown" finished-at="2026-04-22T22:03:30 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryAmounts status=SUCCESS method=TransferFundsNegativeTest.testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:30 CDT" name="setUp" finished-at="2026-04-22T22:03:30 CDT" duration-ms="582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:30 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:32 CDT" duration-ms="1242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:32 CDT" name="testBoundaryAmounts" description="Boundary amounts are handled gracefully" data-provider="boundaryAmounts" finished-at="2026-04-22T22:03:32 CDT" duration-ms="266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[100.00]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Standard with cents]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:32 CDT" name="tearDown" finished-at="2026-04-22T22:03:32 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryAmounts status=SUCCESS method=TransferFundsNegativeTest.testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:32 CDT" name="setUp" finished-at="2026-04-22T22:03:32 CDT" duration-ms="504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:32 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:34 CDT" duration-ms="1165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:34 CDT" name="testBoundaryAmounts" description="Boundary amounts are handled gracefully" data-provider="boundaryAmounts" finished-at="2026-04-22T22:03:34 CDT" duration-ms="247" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[999.99]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Large with cents]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBoundaryAmounts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:34 CDT" name="tearDown" finished-at="2026-04-22T22:03:34 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBoundaryAmounts status=SUCCESS method=TransferFundsNegativeTest.testBoundaryAmounts(java.lang.String,java.lang.String)[pri:3, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:34 CDT" name="setUp" finished-at="2026-04-22T22:03:34 CDT" duration-ms="551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:34 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:36 CDT" duration-ms="1145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testErrorMessageContent()[pri:4, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:36 CDT" name="testErrorMessageContent" description="Documents error message behavior for invalid input" finished-at="2026-04-22T22:03:36 CDT" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testErrorMessageContent -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:36 CDT" name="tearDown" finished-at="2026-04-22T22:03:36 CDT" duration-ms="90" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testErrorMessageContent status=SUCCESS method=TransferFundsNegativeTest.testErrorMessageContent()[pri:4, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:36 CDT" name="setUp" finished-at="2026-04-22T22:03:37 CDT" duration-ms="519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:37 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:38 CDT" duration-ms="1158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:38 CDT" name="testDecimalPrecision" description="Decimal precision handling is documented" data-provider="decimalAmounts" finished-at="2026-04-22T22:03:38 CDT" duration-ms="353" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[100.1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[One decimal place]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDecimalPrecision -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:38 CDT" name="tearDown" finished-at="2026-04-22T22:03:38 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDecimalPrecision status=SUCCESS method=TransferFundsNegativeTest.testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:38 CDT" name="setUp" finished-at="2026-04-22T22:03:39 CDT" duration-ms="639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:39 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:40 CDT" duration-ms="1127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:40 CDT" name="testDecimalPrecision" description="Decimal precision handling is documented" data-provider="decimalAmounts" finished-at="2026-04-22T22:03:40 CDT" duration-ms="388" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[100.12]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Two decimal places]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDecimalPrecision -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:40 CDT" name="tearDown" finished-at="2026-04-22T22:03:40 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDecimalPrecision status=SUCCESS method=TransferFundsNegativeTest.testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:40 CDT" name="setUp" finished-at="2026-04-22T22:03:41 CDT" duration-ms="510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:41 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:42 CDT" duration-ms="1088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:42 CDT" name="testDecimalPrecision" description="Decimal precision handling is documented" data-provider="decimalAmounts" finished-at="2026-04-22T22:03:42 CDT" duration-ms="370" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[100.123]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Three decimal places]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDecimalPrecision -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:42 CDT" name="tearDown" finished-at="2026-04-22T22:03:42 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDecimalPrecision status=SUCCESS method=TransferFundsNegativeTest.testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:42 CDT" name="setUp" finished-at="2026-04-22T22:03:43 CDT" duration-ms="526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:43 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:44 CDT" duration-ms="1228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:44 CDT" name="testDecimalPrecision" description="Decimal precision handling is documented" data-provider="decimalAmounts" finished-at="2026-04-22T22:03:45 CDT" duration-ms="351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[100.00]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Explicit zero cents]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDecimalPrecision -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:45 CDT" name="tearDown" finished-at="2026-04-22T22:03:45 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDecimalPrecision status=SUCCESS method=TransferFundsNegativeTest.testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:45 CDT" name="setUp" finished-at="2026-04-22T22:03:45 CDT" duration-ms="541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:45 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:46 CDT" duration-ms="1164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:46 CDT" name="testDecimalPrecision" description="Decimal precision handling is documented" data-provider="decimalAmounts" finished-at="2026-04-22T22:03:47 CDT" duration-ms="367" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[.50]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[No leading zero]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDecimalPrecision -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:47 CDT" name="tearDown" finished-at="2026-04-22T22:03:47 CDT" duration-ms="87" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDecimalPrecision status=SUCCESS method=TransferFundsNegativeTest.testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:47 CDT" name="setUp" finished-at="2026-04-22T22:03:47 CDT" duration-ms="477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:47 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:48 CDT" duration-ms="1103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:48 CDT" name="testDecimalPrecision" description="Decimal precision handling is documented" data-provider="decimalAmounts" finished-at="2026-04-22T22:03:49 CDT" duration-ms="360" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0.001]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Very small decimal]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDecimalPrecision -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:49 CDT" name="tearDown" finished-at="2026-04-22T22:03:49 CDT" duration-ms="82" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDecimalPrecision status=SUCCESS method=TransferFundsNegativeTest.testDecimalPrecision(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:49 CDT" name="setUp" finished-at="2026-04-22T22:03:49 CDT" duration-ms="541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:49 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:50 CDT" duration-ms="1072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testTransferToSameAccount()[pri:6, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:50 CDT" name="testTransferToSameAccount" description="Same account transfer is handled gracefully" finished-at="2026-04-22T22:03:51 CDT" duration-ms="380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferToSameAccount -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1]" started-at="2026-04-22T22:03:51 CDT" name="tearDown" finished-at="2026-04-22T22:03:51 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTransferToSameAccount status=SUCCESS method=TransferFundsNegativeTest.testTransferToSameAccount()[pri:6, instance:com.parabank.ui.TransferFundsNegativeTest@24d09c1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.ui.TransferFundsNegativeTest -->
+    </test> <!-- Transfer Negative Tests -->
+    <test started-at="2026-04-22T22:03:51 CDT" name="Transfer Security Tests" finished-at="2026-04-22T22:04:09 CDT" duration-ms="17754">
+      <class name="com.parabank.ui.TransferFundsSecurityTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:51 CDT" name="setUp" finished-at="2026-04-22T22:03:51 CDT" duration-ms="538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:51 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:52 CDT" duration-ms="1052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:52 CDT" name="testMaliciousAmountInput" description="BUG-005: Documents malicious input behavior in amount field" data-provider="maliciousInputs" finished-at="2026-04-22T22:03:53 CDT" duration-ms="277" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[<script>alert('xss')</script>]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[XSS in amount field]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMaliciousAmountInput -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:53 CDT" name="tearDown" finished-at="2026-04-22T22:03:53 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMaliciousAmountInput status=SUCCESS method=TransferFundsSecurityTest.testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:53 CDT" name="setUp" finished-at="2026-04-22T22:03:53 CDT" duration-ms="502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:53 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:54 CDT" duration-ms="1105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:54 CDT" name="testMaliciousAmountInput" description="BUG-005: Documents malicious input behavior in amount field" data-provider="maliciousInputs" finished-at="2026-04-22T22:03:55 CDT" duration-ms="270" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[' OR '1'='1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[SQL injection in amount]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMaliciousAmountInput -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:55 CDT" name="tearDown" finished-at="2026-04-22T22:03:55 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMaliciousAmountInput status=SUCCESS method=TransferFundsSecurityTest.testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:55 CDT" name="setUp" finished-at="2026-04-22T22:03:55 CDT" duration-ms="560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:55 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:57 CDT" duration-ms="1139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:57 CDT" name="testMaliciousAmountInput" description="BUG-005: Documents malicious input behavior in amount field" data-provider="maliciousInputs" finished-at="2026-04-22T22:03:57 CDT" duration-ms="266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[100; DROP TABLE accounts;]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[SQL drop table attempt]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMaliciousAmountInput -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:57 CDT" name="tearDown" finished-at="2026-04-22T22:03:57 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMaliciousAmountInput status=SUCCESS method=TransferFundsSecurityTest.testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:57 CDT" name="setUp" finished-at="2026-04-22T22:03:57 CDT" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:57 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:03:58 CDT" duration-ms="1033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:58 CDT" name="testMaliciousAmountInput" description="BUG-005: Documents malicious input behavior in amount field" data-provider="maliciousInputs" finished-at="2026-04-22T22:03:59 CDT" duration-ms="248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[../../../etc/passwd]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Path traversal attempt]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMaliciousAmountInput -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:59 CDT" name="tearDown" finished-at="2026-04-22T22:03:59 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMaliciousAmountInput status=SUCCESS method=TransferFundsSecurityTest.testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:59 CDT" name="setUp" finished-at="2026-04-22T22:03:59 CDT" duration-ms="600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:03:59 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:00 CDT" duration-ms="1080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:00 CDT" name="testMaliciousAmountInput" description="BUG-005: Documents malicious input behavior in amount field" data-provider="maliciousInputs" finished-at="2026-04-22T22:04:01 CDT" duration-ms="283" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[${7*7}]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Template injection attempt]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMaliciousAmountInput -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:01 CDT" name="tearDown" finished-at="2026-04-22T22:04:01 CDT" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMaliciousAmountInput status=SUCCESS method=TransferFundsSecurityTest.testMaliciousAmountInput(java.lang.String,java.lang.String)[pri:1, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:01 CDT" name="setUp" finished-at="2026-04-22T22:04:01 CDT" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:01 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:02 CDT" duration-ms="1121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testTransferWithExpiredSession()[pri:2, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:02 CDT" name="testTransferWithExpiredSession" description="Expired session cannot complete transfer" finished-at="2026-04-22T22:04:03 CDT" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferWithExpiredSession -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:03 CDT" name="tearDown" finished-at="2026-04-22T22:04:03 CDT" duration-ms="93" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTransferWithExpiredSession status=SUCCESS method=TransferFundsSecurityTest.testTransferWithExpiredSession()[pri:2, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:03 CDT" name="setUp" finished-at="2026-04-22T22:04:03 CDT" duration-ms="594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:03 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:05 CDT" duration-ms="1067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testAmountNotInUrl()[pri:3, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:05 CDT" name="testAmountNotInUrl" description="Transfer amount not exposed in URL" finished-at="2026-04-22T22:04:05 CDT" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAmountNotInUrl -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:05 CDT" name="tearDown" finished-at="2026-04-22T22:04:05 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAmountNotInUrl status=SUCCESS method=TransferFundsSecurityTest.testAmountNotInUrl()[pri:3, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:05 CDT" name="setUp" finished-at="2026-04-22T22:04:05 CDT" duration-ms="502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:05 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:06 CDT" duration-ms="1025" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testCsrfProtection()[pri:4, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:06 CDT" name="testCsrfProtection" description="CSRF token check — documents BUG-002" finished-at="2026-04-22T22:04:07 CDT" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCsrfProtection -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:07 CDT" name="tearDown" finished-at="2026-04-22T22:04:07 CDT" duration-ms="81" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCsrfProtection status=SUCCESS method=TransferFundsSecurityTest.testCsrfProtection()[pri:4, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:07 CDT" name="setUp" finished-at="2026-04-22T22:04:07 CDT" duration-ms="549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:07 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:08 CDT" duration-ms="1036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testTransferAuditTrail()[pri:5, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:08 CDT" name="testTransferAuditTrail" description="Transfer is recorded in system for audit trail" finished-at="2026-04-22T22:04:09 CDT" duration-ms="358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransferAuditTrail -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094]" started-at="2026-04-22T22:04:09 CDT" name="tearDown" finished-at="2026-04-22T22:04:09 CDT" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTransferAuditTrail status=SUCCESS method=TransferFundsSecurityTest.testTransferAuditTrail()[pri:5, instance:com.parabank.ui.TransferFundsSecurityTest@acdb094] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.ui.TransferFundsSecurityTest -->
+    </test> <!-- Transfer Security Tests -->
+    <test started-at="2026-04-22T22:04:09 CDT" name="Transfer Concurrency Tests" finished-at="2026-04-22T22:04:57 CDT" duration-ms="48510">
+      <class name="com.parabank.ui.TransferFundsConcurrencyTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:09 CDT" name="setUp" finished-at="2026-04-22T22:04:09 CDT" duration-ms="626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:09 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:11 CDT" duration-ms="1101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testRapidSequentialTransfers()[pri:1, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:11 CDT" name="testRapidSequentialTransfers" description="3 rapid sequential transfers handled correctly" finished-at="2026-04-22T22:04:44 CDT" duration-ms="32921" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRapidSequentialTransfers -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:44 CDT" name="tearDown" finished-at="2026-04-22T22:04:45 CDT" duration-ms="1497" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRapidSequentialTransfers status=SUCCESS method=TransferFundsConcurrencyTest.testRapidSequentialTransfers()[pri:1, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:45 CDT" name="setUp" finished-at="2026-04-22T22:04:46 CDT" duration-ms="659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:46 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:47 CDT" duration-ms="1114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testConcurrentTransfers()[pri:2, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:47 CDT" name="testConcurrentTransfers" description="3 concurrent threads each complete a transfer" finished-at="2026-04-22T22:04:50 CDT" duration-ms="3322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConcurrentTransfers -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:50 CDT" name="tearDown" finished-at="2026-04-22T22:04:50 CDT" duration-ms="92" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testConcurrentTransfers status=SUCCESS method=TransferFundsConcurrencyTest.testConcurrentTransfers()[pri:2, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:50 CDT" name="setUp" finished-at="2026-04-22T22:04:51 CDT" duration-ms="607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:51 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:52 CDT" duration-ms="1091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testStressTransfers()[pri:3, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:52 CDT" name="testStressTransfers" description="5 rapid transfers all handled without undefined states" finished-at="2026-04-22T22:04:55 CDT" duration-ms="3369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStressTransfers -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:55 CDT" name="tearDown" finished-at="2026-04-22T22:04:55 CDT" duration-ms="101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testStressTransfers status=SUCCESS method=TransferFundsConcurrencyTest.testStressTransfers()[pri:3, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:55 CDT" name="setUp" finished-at="2026-04-22T22:04:56 CDT" duration-ms="517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeEachTest()[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:56 CDT" name="loginBeforeEachTest" finished-at="2026-04-22T22:04:57 CDT" duration-ms="1143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeEachTest -->
+        <test-method signature="testDoubleClickTransferPrevention()[pri:4, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:57 CDT" name="testDoubleClickTransferPrevention" description="Double-click transfer handled gracefully" finished-at="2026-04-22T22:04:57 CDT" duration-ms="256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDoubleClickTransferPrevention -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e]" started-at="2026-04-22T22:04:57 CDT" name="tearDown" finished-at="2026-04-22T22:04:57 CDT" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDoubleClickTransferPrevention status=SUCCESS method=TransferFundsConcurrencyTest.testDoubleClickTransferPrevention()[pri:4, instance:com.parabank.ui.TransferFundsConcurrencyTest@23fb172e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.ui.TransferFundsConcurrencyTest -->
+    </test> <!-- Transfer Concurrency Tests -->
+    <test started-at="2026-04-22T22:04:57 CDT" name="API Tests" finished-at="2026-04-22T22:05:04 CDT" duration-ms="6763">
+      <class name="com.parabank.api.AccountApiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:04:57 CDT" name="setUp" finished-at="2026-04-22T22:04:58 CDT" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidAuthentication()[pri:1, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:04:58 CDT" name="testValidAuthentication" description="Valid credentials return 200 for customer accounts" finished-at="2026-04-22T22:04:58 CDT" duration-ms="919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidAuthentication -->
+        <test-method signature="testUnauthorizedAccess()[pri:2, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:04:58 CDT" name="testUnauthorizedAccess" description="BUG-006: Documents API unauthorized access behavior" finished-at="2026-04-22T22:04:59 CDT" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUnauthorizedAccess -->
+        <test-method signature="testGetCustomerAccounts()[pri:3, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:04:59 CDT" name="testGetCustomerAccounts" description="GET customer accounts returns account data" finished-at="2026-04-22T22:04:59 CDT" duration-ms="450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCustomerAccounts -->
+        <test-method signature="testCustomerAccountsSchema()[pri:4, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:04:59 CDT" name="testCustomerAccountsSchema" description="Customer accounts response contains required fields" finished-at="2026-04-22T22:05:00 CDT" duration-ms="382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCustomerAccountsSchema -->
+        <test-method signature="testInvalidCustomerIds(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:00 CDT" name="testInvalidCustomerIds" description="Invalid customer IDs return error response" data-provider="invalidCustomerIds" finished-at="2026-04-22T22:05:00 CDT" duration-ms="248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[999999999]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Non-existent customer ID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCustomerIds -->
+        <test-method signature="testInvalidCustomerIds(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:00 CDT" name="testInvalidCustomerIds" description="Invalid customer IDs return error response" data-provider="invalidCustomerIds" finished-at="2026-04-22T22:05:00 CDT" duration-ms="381" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Zero customer ID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCustomerIds -->
+        <test-method signature="testInvalidCustomerIds(java.lang.String,java.lang.String)[pri:5, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:00 CDT" name="testInvalidCustomerIds" description="Invalid customer IDs return error response" data-provider="invalidCustomerIds" finished-at="2026-04-22T22:05:00 CDT" duration-ms="246" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Negative customer ID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCustomerIds -->
+        <test-method signature="testGetAccountById()[pri:6, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:00 CDT" name="testGetAccountById" description="GET account by ID returns account details" finished-at="2026-04-22T22:05:01 CDT" duration-ms="747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAccountById -->
+        <test-method signature="testInvalidAccountIds(java.lang.String,java.lang.String)[pri:7, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:01 CDT" name="testInvalidAccountIds" description="Invalid account IDs return error response" data-provider="invalidAccountIds" finished-at="2026-04-22T22:05:02 CDT" duration-ms="415" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[999999999]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Non-existent account ID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidAccountIds -->
+        <test-method signature="testInvalidAccountIds(java.lang.String,java.lang.String)[pri:7, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:02 CDT" name="testInvalidAccountIds" description="Invalid account IDs return error response" data-provider="invalidAccountIds" finished-at="2026-04-22T22:05:02 CDT" duration-ms="227" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Zero account ID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidAccountIds -->
+        <test-method signature="testInvalidAccountIds(java.lang.String,java.lang.String)[pri:7, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:02 CDT" name="testInvalidAccountIds" description="Invalid account IDs return error response" data-provider="invalidAccountIds" finished-at="2026-04-22T22:05:02 CDT" duration-ms="223" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Negative account ID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidAccountIds -->
+        <test-method signature="testGetAccountTransactions()[pri:8, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:02 CDT" name="testGetAccountTransactions" description="GET account transactions returns 200" finished-at="2026-04-22T22:05:03 CDT" duration-ms="702" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAccountTransactions -->
+        <test-method signature="testTransactionSchema()[pri:9, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:03 CDT" name="testTransactionSchema" description="Transaction response contains required fields" finished-at="2026-04-22T22:05:03 CDT" duration-ms="605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransactionSchema -->
+        <test-method signature="testApiResponseTime()[pri:10, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:03 CDT" name="testApiResponseTime" description="API response time within 3 seconds" finished-at="2026-04-22T22:05:04 CDT" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApiResponseTime -->
+        <test-method signature="testAccountBalancePresent()[pri:11, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:04 CDT" name="testAccountBalancePresent" description="Account balance is present in response" finished-at="2026-04-22T22:05:04 CDT" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAccountBalancePresent -->
+        <test-method signature="testAccountTypeIsValid()[pri:12, instance:com.parabank.api.AccountApiTest@3300f4fd]" started-at="2026-04-22T22:05:04 CDT" name="testAccountTypeIsValid" description="Account type is CHECKING or SAVINGS" finished-at="2026-04-22T22:05:04 CDT" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAccountTypeIsValid -->
+      </class> <!-- com.parabank.api.AccountApiTest -->
+    </test> <!-- API Tests -->
+  </suite> <!-- ParaBank Test Suite -->
+</testng-results>

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.parabank.ui.TransferFundsTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.76 s -- in com.parabank.ui.TransferFundsTest

@@ -1,0 +1,1279 @@
+2026-04-22 22:01:57 INFO  ==============================================
+2026-04-22 22:01:57 INFO    Extent Report initialized
+2026-04-22 22:01:57 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:01:57 INFO  ==============================================
+2026-04-22 22:01:59 INFO  >>> Browser opened - chrome
+2026-04-22 22:01:59 INFO  ==============================================
+2026-04-22 22:01:59 INFO           LOGIN UI TEST SUITE                 
+2026-04-22 22:01:59 INFO  ==============================================
+2026-04-22 22:01:59 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:00 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=AD662B4294DC90BC8E1B8F4EB54DD78B
+2026-04-22 22:02:00 INFO  ----------------------------------------------
+2026-04-22 22:02:00 INFO  >>> TEST-1: Login page loads successfully
+2026-04-22 22:02:00 INFO  [PASS] Login page loaded - URL: https://parabank.parasoft.com/parabank/index.htm
+2026-04-22 22:02:00 INFO  [PASS] testLoginPageLoads
+2026-04-22 22:02:00 INFO  [PASS] testLoginPageLoads
+2026-04-22 22:02:00 INFO  >>> Browser closed
+2026-04-22 22:02:01 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:01 INFO  ==============================================
+2026-04-22 22:02:01 INFO           LOGIN UI TEST SUITE                 
+2026-04-22 22:02:01 INFO  ==============================================
+2026-04-22 22:02:01 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:01 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=6F23DAECF679A6227C26246E2E40A859
+2026-04-22 22:02:01 INFO  ----------------------------------------------
+2026-04-22 22:02:01 INFO  >>> TEST-2: Login page title is correct
+2026-04-22 22:02:01 INFO  [PASS] Page title correct - 'ParaBank | Welcome | Online Banking'
+2026-04-22 22:02:01 INFO  [PASS] testLoginPageTitle
+2026-04-22 22:02:01 INFO  [PASS] testLoginPageTitle
+2026-04-22 22:02:01 INFO  >>> Browser closed
+2026-04-22 22:02:02 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:02 INFO  ==============================================
+2026-04-22 22:02:02 INFO           LOGIN UI TEST SUITE                 
+2026-04-22 22:02:02 INFO  ==============================================
+2026-04-22 22:02:02 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:03 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=46ADFA90D7CCE2CF18A5762D3BD494AA
+2026-04-22 22:02:03 INFO  ----------------------------------------------
+2026-04-22 22:02:03 INFO  >>> TEST-3: Login page URL is correct
+2026-04-22 22:02:03 INFO  [PASS] Page URL correct - 'https://parabank.parasoft.com/parabank/index.htm'
+2026-04-22 22:02:03 INFO  [PASS] testLoginPageUrl
+2026-04-22 22:02:03 INFO  [PASS] testLoginPageUrl
+2026-04-22 22:02:03 INFO  >>> Browser closed
+2026-04-22 22:02:03 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:03 INFO  ==============================================
+2026-04-22 22:02:03 INFO           LOGIN UI TEST SUITE                 
+2026-04-22 22:02:03 INFO  ==============================================
+2026-04-22 22:02:03 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:04 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=AA97038A0786BEB09DBDA408DE684F87
+2026-04-22 22:02:04 INFO  ----------------------------------------------
+2026-04-22 22:02:04 INFO  >>> TEST-4: All login form elements visible
+2026-04-22 22:02:04 INFO    [OK] Username field: VISIBLE
+2026-04-22 22:02:04 INFO    [OK] Password field: VISIBLE
+2026-04-22 22:02:04 INFO    [OK] Login button: VISIBLE
+2026-04-22 22:02:04 INFO    [OK] Register link: VISIBLE
+2026-04-22 22:02:04 INFO    [OK] Forgot login link: VISIBLE
+2026-04-22 22:02:04 INFO  [PASS] All form elements are visible
+2026-04-22 22:02:04 INFO  [PASS] testLoginFormElementsExist
+2026-04-22 22:02:04 INFO  [PASS] testLoginFormElementsExist
+2026-04-22 22:02:04 INFO  >>> Browser closed
+2026-04-22 22:02:05 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:05 INFO  ==============================================
+2026-04-22 22:02:05 INFO           LOGIN UI TEST SUITE                 
+2026-04-22 22:02:05 INFO  ==============================================
+2026-04-22 22:02:05 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:05 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=C1C5CC597E26745C971DCA9E98E7190B
+2026-04-22 22:02:05 INFO  ----------------------------------------------
+2026-04-22 22:02:05 INFO  >>> TEST-5: Password field masks input
+2026-04-22 22:02:05 INFO    Password field type: 'password'
+2026-04-22 22:02:05 INFO  [PASS] Password field correctly masked
+2026-04-22 22:02:05 INFO  [PASS] testPasswordFieldMasked
+2026-04-22 22:02:05 INFO  [PASS] testPasswordFieldMasked
+2026-04-22 22:02:05 INFO  >>> Browser closed
+2026-04-22 22:02:06 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:06 INFO  ==============================================
+2026-04-22 22:02:06 INFO           LOGIN UI TEST SUITE                 
+2026-04-22 22:02:06 INFO  ==============================================
+2026-04-22 22:02:06 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:06 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=A6CD0405F3874BECBDCECADB039E1757
+2026-04-22 22:02:06 INFO  ----------------------------------------------
+2026-04-22 22:02:06 INFO  >>> TEST-6: Register link navigates correctly
+2026-04-22 22:02:07 INFO  [PASS] Register link navigated to - 'https://parabank.parasoft.com/parabank/register.htm'
+2026-04-22 22:02:07 INFO  [PASS] testRegisterLinkNavigates
+2026-04-22 22:02:07 INFO  [PASS] testRegisterLinkNavigates
+2026-04-22 22:02:07 INFO  >>> Browser closed
+2026-04-22 22:02:07 INFO  ==============================================
+2026-04-22 22:02:07 INFO    Test Suite Complete
+2026-04-22 22:02:07 INFO    Passed:  6
+2026-04-22 22:02:07 INFO    Failed:  0
+2026-04-22 22:02:07 INFO    Skipped: 0
+2026-04-22 22:02:07 INFO    Report saved to: test-output/reports/
+2026-04-22 22:02:07 INFO  ==============================================
+2026-04-22 22:02:07 INFO  ==============================================
+2026-04-22 22:02:07 INFO    Extent Report initialized
+2026-04-22 22:02:07 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:02:07 INFO  ==============================================
+2026-04-22 22:02:07 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:07 INFO  ==============================================
+2026-04-22 22:02:07 INFO         LOGIN POSITIVE TEST SUITE             
+2026-04-22 22:02:07 INFO  ==============================================
+2026-04-22 22:02:07 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:08 INFO  [OK] ParaBank accessible
+2026-04-22 22:02:08 INFO  ----------------------------------------------
+2026-04-22 22:02:08 INFO  >>> TEST-1: Valid login
+2026-04-22 22:02:08 INFO    Credentials: username='john' password='***'
+2026-04-22 22:02:09 INFO  [PASS] Login successful - URL: https://parabank.parasoft.com/parabank/overview.htm
+2026-04-22 22:02:09 INFO  [PASS] testValidLogin
+2026-04-22 22:02:09 INFO  [PASS] testValidLogin
+2026-04-22 22:02:09 INFO  >>> Browser closed
+2026-04-22 22:02:09 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:09 INFO  ==============================================
+2026-04-22 22:02:09 INFO         LOGIN POSITIVE TEST SUITE             
+2026-04-22 22:02:09 INFO  ==============================================
+2026-04-22 22:02:09 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:10 INFO  [OK] ParaBank accessible
+2026-04-22 22:02:10 INFO  ----------------------------------------------
+2026-04-22 22:02:10 INFO  >>> TEST-2: User can log out
+2026-04-22 22:02:11 INFO  [PASS] Logout successful - redirected to: https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC
+2026-04-22 22:02:11 INFO  [PASS] testLogout
+2026-04-22 22:02:11 INFO  [PASS] testLogout
+2026-04-22 22:02:11 INFO  >>> Browser closed
+2026-04-22 22:02:11 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:11 INFO  ==============================================
+2026-04-22 22:02:11 INFO         LOGIN POSITIVE TEST SUITE             
+2026-04-22 22:02:11 INFO  ==============================================
+2026-04-22 22:02:11 INFO  >>> Verifying ParaBank is accessible...
+2026-04-22 22:02:12 INFO  [OK] ParaBank accessible
+2026-04-22 22:02:12 INFO  ----------------------------------------------
+2026-04-22 22:02:12 INFO  >>> TEST-3: User can re-login after logout
+2026-04-22 22:02:13 INFO  [PASS] Re-login successful
+2026-04-22 22:02:13 INFO  [PASS] testLoginAfterLogout
+2026-04-22 22:02:13 INFO  [PASS] testLoginAfterLogout
+2026-04-22 22:02:13 INFO  >>> Browser closed
+2026-04-22 22:02:13 INFO  ==============================================
+2026-04-22 22:02:13 INFO    Test Suite Complete
+2026-04-22 22:02:13 INFO    Passed:  3
+2026-04-22 22:02:13 INFO    Failed:  0
+2026-04-22 22:02:13 INFO    Skipped: 0
+2026-04-22 22:02:13 INFO    Report saved to: test-output/reports/
+2026-04-22 22:02:13 INFO  ==============================================
+2026-04-22 22:02:13 INFO  ==============================================
+2026-04-22 22:02:13 INFO    Extent Report initialized
+2026-04-22 22:02:13 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:02:13 INFO  ==============================================
+2026-04-22 22:02:13 INFO  ==============================================
+2026-04-22 22:02:13 INFO        LOGIN NEGATIVE TEST SUITE              
+2026-04-22 22:02:13 INFO  ==============================================
+2026-04-22 22:02:13 INFO  >>> BUG-003 STATUS: FIXED as of April 2026
+2026-04-22 22:02:13 INFO  >>> Invalid credentials now correctly rejected
+2026-04-22 22:02:13 INFO  ==============================================
+2026-04-22 22:02:14 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:14 INFO  ----------------------------------------------
+2026-04-22 22:02:14 INFO  >>> TEST: Empty credentials - 'Empty username'
+2026-04-22 22:02:14 INFO    Input: username='(empty)' password='***'
+2026-04-22 22:02:15 INFO    [OK] Empty credentials correctly rejected
+2026-04-22 22:02:15 INFO  [PASS] Empty credential scenario: 'Empty username'
+2026-04-22 22:02:15 INFO  [PASS] testEmptyCredentials
+2026-04-22 22:02:15 INFO  [PASS] testEmptyCredentials
+2026-04-22 22:02:15 INFO  >>> Browser closed
+2026-04-22 22:02:15 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:15 INFO  ----------------------------------------------
+2026-04-22 22:02:15 INFO  >>> TEST: Empty credentials - 'Empty password'
+2026-04-22 22:02:15 INFO    Input: username='john' password='(empty)'
+2026-04-22 22:02:16 INFO    [OK] Empty credentials correctly rejected
+2026-04-22 22:02:16 INFO  [PASS] Empty credential scenario: 'Empty password'
+2026-04-22 22:02:16 INFO  [PASS] testEmptyCredentials
+2026-04-22 22:02:16 INFO  [PASS] testEmptyCredentials
+2026-04-22 22:02:17 INFO  >>> Browser closed
+2026-04-22 22:02:17 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:17 INFO  ----------------------------------------------
+2026-04-22 22:02:17 INFO  >>> TEST: Empty credentials - 'Both fields empty'
+2026-04-22 22:02:17 INFO    Input: username='(empty)' password='(empty)'
+2026-04-22 22:02:18 INFO    [OK] Empty credentials correctly rejected
+2026-04-22 22:02:18 INFO  [PASS] Empty credential scenario: 'Both fields empty'
+2026-04-22 22:02:18 INFO  [PASS] testEmptyCredentials
+2026-04-22 22:02:18 INFO  [PASS] testEmptyCredentials
+2026-04-22 22:02:18 INFO  >>> Browser closed
+2026-04-22 22:02:19 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:19 INFO  ----------------------------------------------
+2026-04-22 22:02:19 INFO  >>> TEST: Invalid credentials - 'Invalid username and password'
+2026-04-22 22:02:19 INFO    Input: username='wrongUser' password='***'
+2026-04-22 22:02:19 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/index.htm
+2026-04-22 22:02:19 INFO  [PASS] Invalid credentials correctly rejected: 'Invalid username and password'
+2026-04-22 22:02:19 INFO  [PASS] testInvalidCredentials
+2026-04-22 22:02:19 INFO  [PASS] testInvalidCredentials
+2026-04-22 22:02:19 INFO  >>> Browser closed
+2026-04-22 22:02:20 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:20 INFO  ----------------------------------------------
+2026-04-22 22:02:20 INFO  >>> TEST: Invalid credentials - 'Wrong username valid password'
+2026-04-22 22:02:20 INFO    Input: username='wrong' password='***'
+2026-04-22 22:02:21 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=CB66A77A477C63FA897F4D0881EE0030
+2026-04-22 22:02:21 INFO  [PASS] Invalid credentials correctly rejected: 'Wrong username valid password'
+2026-04-22 22:02:21 INFO  [PASS] testInvalidCredentials
+2026-04-22 22:02:21 INFO  [PASS] testInvalidCredentials
+2026-04-22 22:02:21 INFO  >>> Browser closed
+2026-04-22 22:02:22 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:22 INFO  ----------------------------------------------
+2026-04-22 22:02:22 INFO  >>> TEST: Invalid credentials - 'Valid username wrong password'
+2026-04-22 22:02:22 INFO    Input: username='john' password='***'
+2026-04-22 22:02:22 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=91856221DC431DD7EAB61C7812BD5926
+2026-04-22 22:02:22 INFO  [PASS] Invalid credentials correctly rejected: 'Valid username wrong password'
+2026-04-22 22:02:22 INFO  [PASS] testInvalidCredentials
+2026-04-22 22:02:22 INFO  [PASS] testInvalidCredentials
+2026-04-22 22:02:23 INFO  >>> Browser closed
+2026-04-22 22:02:23 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:23 INFO  ----------------------------------------------
+2026-04-22 22:02:23 INFO  >>> TEST: Boundary input - 'Username with spaces'
+2026-04-22 22:02:23 INFO    Input length: username=8 chars password=4 chars
+2026-04-22 22:02:24 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=8F4CB42B6C06184799F9D9EBCF4F7104
+2026-04-22 22:02:24 INFO  [DOCUMENTED] Boundary behavior for: 'Username with spaces' — REJECTED
+2026-04-22 22:02:24 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:24 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:24 INFO  >>> Browser closed
+2026-04-22 22:02:25 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:25 INFO  ----------------------------------------------
+2026-04-22 22:02:25 INFO  >>> TEST: Boundary input - 'Very long username (100 chars)'
+2026-04-22 22:02:25 INFO    Input length: username=100 chars password=4 chars
+2026-04-22 22:02:26 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=A9C3CC20AEB31AD6DABAFC21B2532FD5
+2026-04-22 22:02:26 INFO  [DOCUMENTED] Boundary behavior for: 'Very long username (100 chars)' — REJECTED
+2026-04-22 22:02:26 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:26 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:26 INFO  >>> Browser closed
+2026-04-22 22:02:26 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:26 INFO  ----------------------------------------------
+2026-04-22 22:02:26 INFO  >>> TEST: Boundary input - 'Very long password (100 chars)'
+2026-04-22 22:02:26 INFO    Input length: username=4 chars password=100 chars
+2026-04-22 22:02:27 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=5163DFBCBE5F85603D83C231819B4C81
+2026-04-22 22:02:27 INFO  [DOCUMENTED] Boundary behavior for: 'Very long password (100 chars)' — REJECTED
+2026-04-22 22:02:27 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:27 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:27 INFO  >>> Browser closed
+2026-04-22 22:02:28 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:28 INFO  ----------------------------------------------
+2026-04-22 22:02:28 INFO  >>> TEST: Boundary input - 'Uppercase username'
+2026-04-22 22:02:28 INFO    Input length: username=4 chars password=4 chars
+2026-04-22 22:02:29 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=637DAB944C751A8FFB1F206FF766BB18
+2026-04-22 22:02:29 INFO  [DOCUMENTED] Boundary behavior for: 'Uppercase username' — REJECTED
+2026-04-22 22:02:29 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:29 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:29 INFO  >>> Browser closed
+2026-04-22 22:02:30 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:30 INFO  ----------------------------------------------
+2026-04-22 22:02:30 INFO  >>> TEST: Boundary input - 'Username with special chars'
+2026-04-22 22:02:30 INFO    Input length: username=8 chars password=4 chars
+2026-04-22 22:02:30 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/index.htm
+2026-04-22 22:02:30 INFO  [DOCUMENTED] Boundary behavior for: 'Username with special chars' — REJECTED
+2026-04-22 22:02:30 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:30 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:30 INFO  >>> Browser closed
+2026-04-22 22:02:31 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:31 INFO  ----------------------------------------------
+2026-04-22 22:02:31 INFO  >>> TEST: Boundary input - 'Whitespace only username'
+2026-04-22 22:02:31 INFO    Input length: username=3 chars password=4 chars
+2026-04-22 22:02:32 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=42371320A28CF43779E46349628769F6
+2026-04-22 22:02:32 INFO  [DOCUMENTED] Boundary behavior for: 'Whitespace only username' — REJECTED
+2026-04-22 22:02:32 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:32 INFO  [PASS] testBoundaryInputs
+2026-04-22 22:02:32 INFO  >>> Browser closed
+2026-04-22 22:02:33 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:33 INFO  ----------------------------------------------
+2026-04-22 22:02:33 INFO  >>> TEST: BUG-003 Fix Verification
+2026-04-22 22:02:33 INFO    PURPOSE: Verify authentication bypass is FIXED
+2026-04-22 22:02:33 WARN    If this test FAILS — BUG-003 has returned!
+2026-04-22 22:02:33 INFO    Attempting login with random credentials:
+2026-04-22 22:02:33 INFO    Username: 'randomuser_1776913353127'
+2026-04-22 22:02:33 INFO    Password: 'randompass_1776913353127'
+2026-04-22 22:02:33 INFO    Authentication result: SECURE (fix is working)
+2026-04-22 22:02:33 INFO    URL after attempt: 'https://parabank.parasoft.com/parabank/index.htm'
+2026-04-22 22:02:33 INFO    [OK] BUG-003 fix is working correctly
+2026-04-22 22:02:33 INFO    [OK] Random credentials correctly rejected
+2026-04-22 22:02:33 INFO  [PASS] BUG-003 fix verified — authentication is secure
+2026-04-22 22:02:33 INFO  [PASS] testAuthenticationBypassBug
+2026-04-22 22:02:33 INFO  [PASS] testAuthenticationBypassBug
+2026-04-22 22:02:33 INFO  >>> Browser closed
+2026-04-22 22:02:33 INFO  ==============================================
+2026-04-22 22:02:33 INFO    Test Suite Complete
+2026-04-22 22:02:33 INFO    Passed:  13
+2026-04-22 22:02:33 INFO    Failed:  0
+2026-04-22 22:02:33 INFO    Skipped: 0
+2026-04-22 22:02:33 INFO    Report saved to: test-output/reports/
+2026-04-22 22:02:33 INFO  ==============================================
+2026-04-22 22:02:33 INFO  ==============================================
+2026-04-22 22:02:33 INFO    Extent Report initialized
+2026-04-22 22:02:33 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:02:33 INFO  ==============================================
+2026-04-22 22:02:33 WARN  ==============================================
+2026-04-22 22:02:33 WARN        LOGIN SECURITY TEST SUITE              
+2026-04-22 22:02:33 WARN  ==============================================
+2026-04-22 22:02:33 WARN  !! BUG-003 NOTICE: Authentication Bypass
+2026-04-22 22:02:33 WARN  !! BUG-004 NOTICE: Session Not Invalidated
+2026-04-22 22:02:33 WARN  Tests below document actual security behavior.
+2026-04-22 22:02:33 WARN  ==============================================
+2026-04-22 22:02:34 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:34 INFO  ----------------------------------------------
+2026-04-22 22:02:34 INFO  >>> TEST: Security attack - scenario: 'SQL injection username'
+2026-04-22 22:02:35 WARN    Expected: Attack rejected, error displayed
+2026-04-22 22:02:35 WARN    Actual:   Login SUCCEEDED (BUG-003) | URL: https://parabank.parasoft.com/parabank/index.htm
+2026-04-22 22:02:35 WARN    !! BUG-003 CONFIRMED: 'SQL injection username' accepted!
+2026-04-22 22:02:35 WARN    !! Severity: CRITICAL
+2026-04-22 22:02:35 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'SQL injection username'
+2026-04-22 22:02:35 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:35 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:35 INFO  >>> Browser closed
+2026-04-22 22:02:35 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:35 INFO  ----------------------------------------------
+2026-04-22 22:02:35 INFO  >>> TEST: Security attack - scenario: 'SQL injection password'
+2026-04-22 22:02:36 WARN    Expected: Attack rejected, error displayed
+2026-04-22 22:02:36 WARN    Actual:   Login SUCCEEDED (BUG-003) | URL: https://parabank.parasoft.com/parabank/index.htm
+2026-04-22 22:02:36 WARN    !! BUG-003 CONFIRMED: 'SQL injection password' accepted!
+2026-04-22 22:02:36 WARN    !! Severity: CRITICAL
+2026-04-22 22:02:36 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'SQL injection password'
+2026-04-22 22:02:36 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:36 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:36 INFO  >>> Browser closed
+2026-04-22 22:02:37 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:37 INFO  ----------------------------------------------
+2026-04-22 22:02:37 INFO  >>> TEST: Security attack - scenario: 'Special characters'
+2026-04-22 22:02:38 WARN    Expected: Attack rejected, error displayed
+2026-04-22 22:02:38 WARN    Actual:   Login rejected | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=B7DA57D0629195C1EF9D7432DB902B73
+2026-04-22 22:02:38 INFO    [OK] Attack correctly rejected
+2026-04-22 22:02:38 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'Special characters'
+2026-04-22 22:02:38 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:38 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:38 INFO  >>> Browser closed
+2026-04-22 22:02:38 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:38 INFO  ----------------------------------------------
+2026-04-22 22:02:38 INFO  >>> TEST: Security attack - scenario: 'XSS attempt'
+2026-04-22 22:02:39 WARN    Expected: Attack rejected, error displayed
+2026-04-22 22:02:39 WARN    Actual:   Login SUCCEEDED (BUG-003) | URL: https://parabank.parasoft.com/parabank/index.htm
+2026-04-22 22:02:39 WARN    !! BUG-003 CONFIRMED: 'XSS attempt' accepted!
+2026-04-22 22:02:39 WARN    !! Severity: CRITICAL
+2026-04-22 22:02:39 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'XSS attempt'
+2026-04-22 22:02:39 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:39 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:39 INFO  >>> Browser closed
+2026-04-22 22:02:40 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:40 INFO  ----------------------------------------------
+2026-04-22 22:02:40 INFO  >>> TEST: Security attack - scenario: 'SQL drop table'
+2026-04-22 22:02:41 WARN    Expected: Attack rejected, error displayed
+2026-04-22 22:02:41 WARN    Actual:   Login rejected | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=7E4206AC346CAF9943F4E6DBE34E7AEA
+2026-04-22 22:02:41 INFO    [OK] Attack correctly rejected
+2026-04-22 22:02:41 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'SQL drop table'
+2026-04-22 22:02:41 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:41 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:41 INFO  >>> Browser closed
+2026-04-22 22:02:41 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:41 INFO  ----------------------------------------------
+2026-04-22 22:02:41 INFO  >>> TEST: Security attack - scenario: 'Path traversal'
+2026-04-22 22:02:42 WARN    Expected: Attack rejected, error displayed
+2026-04-22 22:02:42 WARN    Actual:   Login SUCCEEDED (BUG-003) | URL: https://parabank.parasoft.com/parabank/index.htm
+2026-04-22 22:02:42 WARN    !! BUG-003 CONFIRMED: 'Path traversal' accepted!
+2026-04-22 22:02:42 WARN    !! Severity: CRITICAL
+2026-04-22 22:02:42 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'Path traversal'
+2026-04-22 22:02:42 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:42 INFO  [PASS] testSecurityInputs
+2026-04-22 22:02:42 INFO  >>> Browser closed
+2026-04-22 22:02:42 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:42 INFO  ----------------------------------------------
+2026-04-22 22:02:42 INFO  >>> TEST: BUG-004 Session Management Verification
+2026-04-22 22:02:42 WARN    Testing known session management vulnerability
+2026-04-22 22:02:44 INFO    Logged out - pressing browser back button...
+2026-04-22 22:02:44 INFO    URL after back button: 'https://parabank.parasoft.com/parabank/overview.htm'
+2026-04-22 22:02:44 WARN    ==========================================
+2026-04-22 22:02:44 WARN    BUG-004 CONFIRMED: Session not invalidated
+2026-04-22 22:02:44 WARN    Back button after logout shows account page
+2026-04-22 22:02:44 WARN    Severity: HIGH
+2026-04-22 22:02:44 WARN    Impact: Anyone can access account after
+2026-04-22 22:02:44 WARN    user walks away from computer
+2026-04-22 22:02:44 WARN    Recommendation: Implement proper server-side
+2026-04-22 22:02:44 WARN    session invalidation on logout
+2026-04-22 22:02:44 WARN    ==========================================
+2026-04-22 22:02:44 INFO  [PASS] BUG-004 confirmed and documented
+2026-04-22 22:02:44 INFO  [PASS] testBackButtonAfterLogout
+2026-04-22 22:02:44 INFO  [PASS] testBackButtonAfterLogout
+2026-04-22 22:02:44 INFO  >>> Browser closed
+2026-04-22 22:02:44 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:44 INFO  ----------------------------------------------
+2026-04-22 22:02:44 INFO  >>> TEST: Forgot login info link works
+2026-04-22 22:02:45 INFO    Navigated to: 'https://parabank.parasoft.com/parabank/lookup.htm;jsessionid=B4BAEA21E7C92C778687ED5961590E6D'
+2026-04-22 22:02:45 INFO  [PASS] Forgot login link works correctly
+2026-04-22 22:02:45 INFO  [PASS] testForgotLoginLinkWorks
+2026-04-22 22:02:45 INFO  [PASS] testForgotLoginLinkWorks
+2026-04-22 22:02:45 INFO  >>> Browser closed
+2026-04-22 22:02:45 INFO  ==============================================
+2026-04-22 22:02:45 INFO    Test Suite Complete
+2026-04-22 22:02:45 INFO    Passed:  8
+2026-04-22 22:02:45 INFO    Failed:  0
+2026-04-22 22:02:45 INFO    Skipped: 0
+2026-04-22 22:02:45 INFO    Report saved to: test-output/reports/
+2026-04-22 22:02:45 INFO  ==============================================
+2026-04-22 22:02:45 INFO  ==============================================
+2026-04-22 22:02:45 INFO    Extent Report initialized
+2026-04-22 22:02:45 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:02:45 INFO  ==============================================
+2026-04-22 22:02:46 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:46 INFO  ==============================================
+2026-04-22 22:02:46 INFO        TRANSFER FUNDS TEST SUITE              
+2026-04-22 22:02:46 INFO  ==============================================
+2026-04-22 22:02:46 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:02:47 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:02:47 INFO  ----------------------------------------------
+2026-04-22 22:02:47 INFO  >>> TEST: Transfer page loads successfully
+2026-04-22 22:02:47 INFO  [PASS] Transfer page loaded - URL: https://parabank.parasoft.com/parabank/transfer.htm
+2026-04-22 22:02:47 INFO  [PASS] testTransferPageLoads
+2026-04-22 22:02:47 INFO  [PASS] testTransferPageLoads
+2026-04-22 22:02:47 INFO  >>> Browser closed
+2026-04-22 22:02:48 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:48 INFO  ==============================================
+2026-04-22 22:02:48 INFO        TRANSFER FUNDS TEST SUITE              
+2026-04-22 22:02:48 INFO  ==============================================
+2026-04-22 22:02:48 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:02:49 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:02:49 INFO  ----------------------------------------------
+2026-04-22 22:02:49 INFO  >>> TEST: Transfer form elements are visible
+2026-04-22 22:02:49 INFO    [OK] Amount field: VISIBLE
+2026-04-22 22:02:49 INFO    [OK] From account dropdown: VISIBLE
+2026-04-22 22:02:49 INFO    [OK] To account dropdown: VISIBLE
+2026-04-22 22:02:49 INFO    [OK] Transfer button: VISIBLE
+2026-04-22 22:02:49 INFO  [PASS] All form elements visible
+2026-04-22 22:02:49 INFO  [PASS] testTransferFormElementsExist
+2026-04-22 22:02:49 INFO  [PASS] testTransferFormElementsExist
+2026-04-22 22:02:49 INFO  >>> Browser closed
+2026-04-22 22:02:50 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:50 INFO  ==============================================
+2026-04-22 22:02:50 INFO        TRANSFER FUNDS TEST SUITE              
+2026-04-22 22:02:50 INFO  ==============================================
+2026-04-22 22:02:50 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:02:51 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:02:51 INFO  ----------------------------------------------
+2026-04-22 22:02:51 INFO  >>> TEST: Transfer accessible from navigation menu
+2026-04-22 22:02:51 INFO  [PASS] Transfer accessible from menu - URL: https://parabank.parasoft.com/parabank/transfer.htm
+2026-04-22 22:02:51 INFO  [PASS] testTransferAccessibleFromMenu
+2026-04-22 22:02:51 INFO  [PASS] testTransferAccessibleFromMenu
+2026-04-22 22:02:51 INFO  >>> Browser closed
+2026-04-22 22:02:52 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:52 INFO  ==============================================
+2026-04-22 22:02:52 INFO        TRANSFER FUNDS TEST SUITE              
+2026-04-22 22:02:52 INFO  ==============================================
+2026-04-22 22:02:52 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:02:53 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:02:53 INFO  ----------------------------------------------
+2026-04-22 22:02:53 INFO  >>> TEST: Valid transfer of $100
+2026-04-22 22:02:54 INFO    Transfer result: 'Transfer Funds'
+2026-04-22 22:02:54 INFO  [PASS] Transfer completed successfully
+2026-04-22 22:02:54 INFO  [PASS] testValidTransfer
+2026-04-22 22:02:54 INFO  [PASS] testValidTransfer
+2026-04-22 22:02:54 INFO  >>> Browser closed
+2026-04-22 22:02:55 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:55 INFO  ==============================================
+2026-04-22 22:02:55 INFO        TRANSFER FUNDS TEST SUITE              
+2026-04-22 22:02:55 INFO  ==============================================
+2026-04-22 22:02:55 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:02:56 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:02:56 INFO  ----------------------------------------------
+2026-04-22 22:02:56 INFO  >>> TEST: Transfer result message is correct
+2026-04-22 22:02:57 INFO    Result message: 'Transfer Funds'
+2026-04-22 22:02:57 INFO    Transfer successful: true
+2026-04-22 22:02:57 INFO  [PASS] Transfer result message is correct
+2026-04-22 22:02:57 INFO  [PASS] testTransferResultMessage
+2026-04-22 22:02:57 INFO  [PASS] testTransferResultMessage
+2026-04-22 22:02:57 INFO  >>> Browser closed
+2026-04-22 22:02:57 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:57 INFO  ==============================================
+2026-04-22 22:02:57 INFO        TRANSFER FUNDS TEST SUITE              
+2026-04-22 22:02:57 INFO  ==============================================
+2026-04-22 22:02:57 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:02:58 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:02:58 INFO  ----------------------------------------------
+2026-04-22 22:02:58 INFO  >>> TEST: Balance updates after transfer
+2026-04-22 22:02:59 INFO    Transfer complete - navigating to overview...
+2026-04-22 22:02:59 INFO  [PASS] Balance verified - accounts still accessible
+2026-04-22 22:02:59 INFO  [PASS] testBalanceUpdatesAfterTransfer
+2026-04-22 22:02:59 INFO  [PASS] testBalanceUpdatesAfterTransfer
+2026-04-22 22:02:59 INFO  >>> Browser closed
+2026-04-22 22:02:59 INFO  >>> Browser opened - chrome
+2026-04-22 22:02:59 INFO  ==============================================
+2026-04-22 22:02:59 INFO        TRANSFER FUNDS TEST SUITE              
+2026-04-22 22:02:59 INFO  ==============================================
+2026-04-22 22:02:59 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:01 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:01 INFO  ----------------------------------------------
+2026-04-22 22:03:01 INFO  >>> TEST: Transfer response time within 5 seconds
+2026-04-22 22:03:01 INFO    Starting transfer timer...
+2026-04-22 22:03:01 INFO    Transfer response time: 44ms (limit: 5000ms)
+2026-04-22 22:03:01 INFO  [PASS] Transfer completed in 44ms - within limit
+2026-04-22 22:03:01 INFO  [PASS] testTransferResponseTime
+2026-04-22 22:03:01 INFO  [PASS] testTransferResponseTime
+2026-04-22 22:03:01 INFO  >>> Browser closed
+2026-04-22 22:03:01 INFO  ==============================================
+2026-04-22 22:03:01 INFO    Test Suite Complete
+2026-04-22 22:03:01 INFO    Passed:  7
+2026-04-22 22:03:01 INFO    Failed:  0
+2026-04-22 22:03:01 INFO    Skipped: 0
+2026-04-22 22:03:01 INFO    Report saved to: test-output/reports/
+2026-04-22 22:03:01 INFO  ==============================================
+2026-04-22 22:03:01 INFO  ==============================================
+2026-04-22 22:03:01 INFO    Extent Report initialized
+2026-04-22 22:03:01 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:03:01 INFO  ==============================================
+2026-04-22 22:03:01 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:01 INFO  ==============================================
+2026-04-22 22:03:01 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:01 INFO  ==============================================
+2026-04-22 22:03:01 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:03 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:03 INFO  ----------------------------------------------
+2026-04-22 22:03:03 INFO  >>> TEST: Valid amount - 'Standard amount'
+2026-04-22 22:03:03 INFO    Amount: 100
+2026-04-22 22:03:03 INFO    Transfer result: SUCCESS
+2026-04-22 22:03:03 INFO  [PASS] Valid amount transferred: Standard amount
+2026-04-22 22:03:03 INFO  [PASS] testValidAmounts
+2026-04-22 22:03:03 INFO  [PASS] testValidAmounts
+2026-04-22 22:03:03 INFO  >>> Browser closed
+2026-04-22 22:03:04 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:04 INFO  ==============================================
+2026-04-22 22:03:04 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:04 INFO  ==============================================
+2026-04-22 22:03:04 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:05 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:05 INFO  ----------------------------------------------
+2026-04-22 22:03:05 INFO  >>> TEST: Valid amount - 'Decimal amount'
+2026-04-22 22:03:05 INFO    Amount: 50.50
+2026-04-22 22:03:05 INFO    Transfer result: SUCCESS
+2026-04-22 22:03:05 INFO  [PASS] Valid amount transferred: Decimal amount
+2026-04-22 22:03:05 INFO  [PASS] testValidAmounts
+2026-04-22 22:03:05 INFO  [PASS] testValidAmounts
+2026-04-22 22:03:05 INFO  >>> Browser closed
+2026-04-22 22:03:06 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:06 INFO  ==============================================
+2026-04-22 22:03:06 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:06 INFO  ==============================================
+2026-04-22 22:03:06 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:07 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:07 INFO  ----------------------------------------------
+2026-04-22 22:03:07 INFO  >>> TEST: Valid amount - 'Minimum valid amount'
+2026-04-22 22:03:07 INFO    Amount: 1
+2026-04-22 22:03:07 INFO    Transfer result: SUCCESS
+2026-04-22 22:03:07 INFO  [PASS] Valid amount transferred: Minimum valid amount
+2026-04-22 22:03:07 INFO  [PASS] testValidAmounts
+2026-04-22 22:03:07 INFO  [PASS] testValidAmounts
+2026-04-22 22:03:07 INFO  >>> Browser closed
+2026-04-22 22:03:08 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:08 INFO  ==============================================
+2026-04-22 22:03:08 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:08 INFO  ==============================================
+2026-04-22 22:03:08 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:09 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:09 INFO  ----------------------------------------------
+2026-04-22 22:03:09 INFO  >>> TEST: Valid amount - 'Large valid amount'
+2026-04-22 22:03:09 INFO    Amount: 500
+2026-04-22 22:03:09 INFO    Transfer result: SUCCESS
+2026-04-22 22:03:09 INFO  [PASS] Valid amount transferred: Large valid amount
+2026-04-22 22:03:09 INFO  [PASS] testValidAmounts
+2026-04-22 22:03:09 INFO  [PASS] testValidAmounts
+2026-04-22 22:03:09 INFO  >>> Browser closed
+2026-04-22 22:03:10 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:10 INFO  ==============================================
+2026-04-22 22:03:10 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:10 INFO  ==============================================
+2026-04-22 22:03:10 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:11 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:11 INFO  ----------------------------------------------
+2026-04-22 22:03:11 INFO  >>> TEST: Invalid amount - 'Zero amount'
+2026-04-22 22:03:11 INFO    Amount: '0'
+2026-04-22 22:03:11 WARN    Expected: Transfer rejected with error
+2026-04-22 22:03:11 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+2026-04-22 22:03:11 WARN    !! BUG-005: 'Zero amount' was accepted!
+2026-04-22 22:03:11 WARN    !! Amount '0' should be rejected
+2026-04-22 22:03:11 WARN    !! Severity: Medium
+2026-04-22 22:03:11 INFO  [DOCUMENTED] BUG-005 behavior for: 'Zero amount'
+2026-04-22 22:03:11 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:11 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:11 INFO  >>> Browser closed
+2026-04-22 22:03:12 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:12 INFO  ==============================================
+2026-04-22 22:03:12 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:12 INFO  ==============================================
+2026-04-22 22:03:12 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:13 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:13 INFO  ----------------------------------------------
+2026-04-22 22:03:13 INFO  >>> TEST: Invalid amount - 'Negative amount'
+2026-04-22 22:03:13 INFO    Amount: '-100'
+2026-04-22 22:03:13 WARN    Expected: Transfer rejected with error
+2026-04-22 22:03:13 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+2026-04-22 22:03:13 WARN    !! BUG-005: 'Negative amount' was accepted!
+2026-04-22 22:03:13 WARN    !! Amount '-100' should be rejected
+2026-04-22 22:03:13 WARN    !! Severity: Medium
+2026-04-22 22:03:13 INFO  [DOCUMENTED] BUG-005 behavior for: 'Negative amount'
+2026-04-22 22:03:13 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:13 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:13 INFO  >>> Browser closed
+2026-04-22 22:03:14 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:14 INFO  ==============================================
+2026-04-22 22:03:14 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:14 INFO  ==============================================
+2026-04-22 22:03:14 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:15 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:15 INFO  ----------------------------------------------
+2026-04-22 22:03:15 INFO  >>> TEST: Invalid amount - 'Letters instead of numbers'
+2026-04-22 22:03:15 INFO    Amount: 'abc'
+2026-04-22 22:03:15 WARN    Expected: Transfer rejected with error
+2026-04-22 22:03:15 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+2026-04-22 22:03:15 WARN    !! BUG-005: 'Letters instead of numbers' was accepted!
+2026-04-22 22:03:15 WARN    !! Amount 'abc' should be rejected
+2026-04-22 22:03:15 WARN    !! Severity: Medium
+2026-04-22 22:03:15 INFO  [DOCUMENTED] BUG-005 behavior for: 'Letters instead of numbers'
+2026-04-22 22:03:15 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:15 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:15 INFO  >>> Browser closed
+2026-04-22 22:03:16 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:16 INFO  ==============================================
+2026-04-22 22:03:16 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:16 INFO  ==============================================
+2026-04-22 22:03:16 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:17 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:17 INFO  ----------------------------------------------
+2026-04-22 22:03:17 INFO  >>> TEST: Invalid amount - 'Empty amount'
+2026-04-22 22:03:17 INFO    Amount: ''
+2026-04-22 22:03:17 WARN    Expected: Transfer rejected with error
+2026-04-22 22:03:17 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+2026-04-22 22:03:17 WARN    !! BUG-005: 'Empty amount' was accepted!
+2026-04-22 22:03:17 WARN    !! Amount '' should be rejected
+2026-04-22 22:03:17 WARN    !! Severity: Medium
+2026-04-22 22:03:17 INFO  [DOCUMENTED] BUG-005 behavior for: 'Empty amount'
+2026-04-22 22:03:17 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:17 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:17 INFO  >>> Browser closed
+2026-04-22 22:03:18 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:18 INFO  ==============================================
+2026-04-22 22:03:18 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:18 INFO  ==============================================
+2026-04-22 22:03:18 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:19 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:19 INFO  ----------------------------------------------
+2026-04-22 22:03:19 INFO  >>> TEST: Invalid amount - 'Special characters'
+2026-04-22 22:03:19 INFO    Amount: '!@#$'
+2026-04-22 22:03:19 WARN    Expected: Transfer rejected with error
+2026-04-22 22:03:19 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+2026-04-22 22:03:19 WARN    !! BUG-005: 'Special characters' was accepted!
+2026-04-22 22:03:19 WARN    !! Amount '!@#$' should be rejected
+2026-04-22 22:03:19 WARN    !! Severity: Medium
+2026-04-22 22:03:19 INFO  [DOCUMENTED] BUG-005 behavior for: 'Special characters'
+2026-04-22 22:03:19 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:19 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:20 INFO  >>> Browser closed
+2026-04-22 22:03:20 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:20 INFO  ==============================================
+2026-04-22 22:03:20 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:20 INFO  ==============================================
+2026-04-22 22:03:20 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:21 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:21 INFO  ----------------------------------------------
+2026-04-22 22:03:21 INFO  >>> TEST: Invalid amount - 'Amount exceeding balance'
+2026-04-22 22:03:21 INFO    Amount: '99999999'
+2026-04-22 22:03:21 WARN    Expected: Transfer rejected with error
+2026-04-22 22:03:21 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+2026-04-22 22:03:21 WARN    !! BUG-005: 'Amount exceeding balance' was accepted!
+2026-04-22 22:03:21 WARN    !! Amount '99999999' should be rejected
+2026-04-22 22:03:21 WARN    !! Severity: Medium
+2026-04-22 22:03:21 INFO  [DOCUMENTED] BUG-005 behavior for: 'Amount exceeding balance'
+2026-04-22 22:03:21 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:21 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:22 INFO  >>> Browser closed
+2026-04-22 22:03:22 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:22 INFO  ==============================================
+2026-04-22 22:03:22 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:22 INFO  ==============================================
+2026-04-22 22:03:22 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:23 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:23 INFO  ----------------------------------------------
+2026-04-22 22:03:23 INFO  >>> TEST: Invalid amount - 'Whitespace only'
+2026-04-22 22:03:23 INFO    Amount: '   '
+2026-04-22 22:03:23 WARN    Expected: Transfer rejected with error
+2026-04-22 22:03:23 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+2026-04-22 22:03:23 WARN    !! BUG-005: 'Whitespace only' was accepted!
+2026-04-22 22:03:23 WARN    !! Amount '   ' should be rejected
+2026-04-22 22:03:23 WARN    !! Severity: Medium
+2026-04-22 22:03:23 INFO  [DOCUMENTED] BUG-005 behavior for: 'Whitespace only'
+2026-04-22 22:03:23 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:23 INFO  [PASS] testInvalidTransferAmounts
+2026-04-22 22:03:24 INFO  >>> Browser closed
+2026-04-22 22:03:24 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:24 INFO  ==============================================
+2026-04-22 22:03:24 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:24 INFO  ==============================================
+2026-04-22 22:03:24 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:25 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:25 INFO  ----------------------------------------------
+2026-04-22 22:03:25 INFO  >>> TEST: Boundary amount - 'Minimum cent'
+2026-04-22 22:03:25 INFO    Amount: 0.01
+2026-04-22 22:03:25 INFO    Result: SUCCESS | Amount: 0.01
+2026-04-22 22:03:25 INFO  [DOCUMENTED] Boundary behavior for: 'Minimum cent' — ACCEPTED
+2026-04-22 22:03:25 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:25 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:26 INFO  >>> Browser closed
+2026-04-22 22:03:26 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:26 INFO  ==============================================
+2026-04-22 22:03:26 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:26 INFO  ==============================================
+2026-04-22 22:03:26 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:27 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:27 INFO  ----------------------------------------------
+2026-04-22 22:03:27 INFO  >>> TEST: Boundary amount - 'Just under a dollar'
+2026-04-22 22:03:27 INFO    Amount: 0.99
+2026-04-22 22:03:28 INFO    Result: SUCCESS | Amount: 0.99
+2026-04-22 22:03:28 INFO  [DOCUMENTED] Boundary behavior for: 'Just under a dollar' — ACCEPTED
+2026-04-22 22:03:28 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:28 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:28 INFO  >>> Browser closed
+2026-04-22 22:03:28 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:28 INFO  ==============================================
+2026-04-22 22:03:28 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:28 INFO  ==============================================
+2026-04-22 22:03:28 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:29 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:29 INFO  ----------------------------------------------
+2026-04-22 22:03:29 INFO  >>> TEST: Boundary amount - 'Exactly one dollar'
+2026-04-22 22:03:29 INFO    Amount: 1.00
+2026-04-22 22:03:30 INFO    Result: SUCCESS | Amount: 1.00
+2026-04-22 22:03:30 INFO  [DOCUMENTED] Boundary behavior for: 'Exactly one dollar' — ACCEPTED
+2026-04-22 22:03:30 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:30 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:30 INFO  >>> Browser closed
+2026-04-22 22:03:30 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:30 INFO  ==============================================
+2026-04-22 22:03:30 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:30 INFO  ==============================================
+2026-04-22 22:03:30 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:32 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:32 INFO  ----------------------------------------------
+2026-04-22 22:03:32 INFO  >>> TEST: Boundary amount - 'Standard with cents'
+2026-04-22 22:03:32 INFO    Amount: 100.00
+2026-04-22 22:03:32 INFO    Result: SUCCESS | Amount: 100.00
+2026-04-22 22:03:32 INFO  [DOCUMENTED] Boundary behavior for: 'Standard with cents' — ACCEPTED
+2026-04-22 22:03:32 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:32 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:32 INFO  >>> Browser closed
+2026-04-22 22:03:32 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:32 INFO  ==============================================
+2026-04-22 22:03:32 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:32 INFO  ==============================================
+2026-04-22 22:03:32 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:34 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:34 INFO  ----------------------------------------------
+2026-04-22 22:03:34 INFO  >>> TEST: Boundary amount - 'Large with cents'
+2026-04-22 22:03:34 INFO    Amount: 999.99
+2026-04-22 22:03:34 INFO    Result: SUCCESS | Amount: 999.99
+2026-04-22 22:03:34 INFO  [DOCUMENTED] Boundary behavior for: 'Large with cents' — ACCEPTED
+2026-04-22 22:03:34 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:34 INFO  [PASS] testBoundaryAmounts
+2026-04-22 22:03:34 INFO  >>> Browser closed
+2026-04-22 22:03:34 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:34 INFO  ==============================================
+2026-04-22 22:03:34 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:34 INFO  ==============================================
+2026-04-22 22:03:34 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:36 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:36 INFO  ----------------------------------------------
+2026-04-22 22:03:36 INFO  >>> TEST: Error message content for invalid input
+2026-04-22 22:03:36 WARN    NOTE: ParaBank may not show error for invalid amounts
+2026-04-22 22:03:36 WARN    This documents actual behavior (BUG-005)
+2026-04-22 22:03:36 INFO    Error shown: true
+2026-04-22 22:03:36 INFO    Transfer completed: true
+2026-04-22 22:03:36 INFO    [OK] Error correctly displayed for zero amount
+2026-04-22 22:03:36 INFO  [DOCUMENTED] Error message behavior recorded
+2026-04-22 22:03:36 INFO  [PASS] testErrorMessageContent
+2026-04-22 22:03:36 INFO  [PASS] testErrorMessageContent
+2026-04-22 22:03:36 INFO  >>> Browser closed
+2026-04-22 22:03:37 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:37 INFO  ==============================================
+2026-04-22 22:03:37 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:37 INFO  ==============================================
+2026-04-22 22:03:37 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:38 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:38 INFO  ----------------------------------------------
+2026-04-22 22:03:38 INFO  >>> TEST: Decimal precision - 'One decimal place'
+2026-04-22 22:03:38 INFO    Amount: 100.1
+2026-04-22 22:03:38 INFO    Result: ACCEPTED | Amount: 100.1
+2026-04-22 22:03:38 INFO  [DOCUMENTED] Decimal behavior for 'One decimal place': ACCEPTED
+2026-04-22 22:03:38 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:38 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:38 INFO  >>> Browser closed
+2026-04-22 22:03:39 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:39 INFO  ==============================================
+2026-04-22 22:03:39 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:39 INFO  ==============================================
+2026-04-22 22:03:39 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:40 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:40 INFO  ----------------------------------------------
+2026-04-22 22:03:40 INFO  >>> TEST: Decimal precision - 'Two decimal places'
+2026-04-22 22:03:40 INFO    Amount: 100.12
+2026-04-22 22:03:40 INFO    Result: ACCEPTED | Amount: 100.12
+2026-04-22 22:03:40 INFO  [DOCUMENTED] Decimal behavior for 'Two decimal places': ACCEPTED
+2026-04-22 22:03:40 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:40 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:40 INFO  >>> Browser closed
+2026-04-22 22:03:41 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:41 INFO  ==============================================
+2026-04-22 22:03:41 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:41 INFO  ==============================================
+2026-04-22 22:03:41 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:42 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:42 INFO  ----------------------------------------------
+2026-04-22 22:03:42 INFO  >>> TEST: Decimal precision - 'Three decimal places'
+2026-04-22 22:03:42 INFO    Amount: 100.123
+2026-04-22 22:03:42 INFO    Result: ACCEPTED | Amount: 100.123
+2026-04-22 22:03:42 INFO  [DOCUMENTED] Decimal behavior for 'Three decimal places': ACCEPTED
+2026-04-22 22:03:42 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:42 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:42 INFO  >>> Browser closed
+2026-04-22 22:03:43 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:43 INFO  ==============================================
+2026-04-22 22:03:43 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:43 INFO  ==============================================
+2026-04-22 22:03:43 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:44 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:44 INFO  ----------------------------------------------
+2026-04-22 22:03:44 INFO  >>> TEST: Decimal precision - 'Explicit zero cents'
+2026-04-22 22:03:44 INFO    Amount: 100.00
+2026-04-22 22:03:44 INFO    Result: ACCEPTED | Amount: 100.00
+2026-04-22 22:03:45 INFO  [DOCUMENTED] Decimal behavior for 'Explicit zero cents': ACCEPTED
+2026-04-22 22:03:45 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:45 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:45 INFO  >>> Browser closed
+2026-04-22 22:03:45 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:45 INFO  ==============================================
+2026-04-22 22:03:45 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:45 INFO  ==============================================
+2026-04-22 22:03:45 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:46 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:46 INFO  ----------------------------------------------
+2026-04-22 22:03:46 INFO  >>> TEST: Decimal precision - 'No leading zero'
+2026-04-22 22:03:46 INFO    Amount: .50
+2026-04-22 22:03:47 INFO    Result: ACCEPTED | Amount: .50
+2026-04-22 22:03:47 INFO  [DOCUMENTED] Decimal behavior for 'No leading zero': ACCEPTED
+2026-04-22 22:03:47 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:47 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:47 INFO  >>> Browser closed
+2026-04-22 22:03:47 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:47 INFO  ==============================================
+2026-04-22 22:03:47 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:47 INFO  ==============================================
+2026-04-22 22:03:47 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:48 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:48 INFO  ----------------------------------------------
+2026-04-22 22:03:48 INFO  >>> TEST: Decimal precision - 'Very small decimal'
+2026-04-22 22:03:48 INFO    Amount: 0.001
+2026-04-22 22:03:49 INFO    Result: ACCEPTED | Amount: 0.001
+2026-04-22 22:03:49 INFO  [DOCUMENTED] Decimal behavior for 'Very small decimal': ACCEPTED
+2026-04-22 22:03:49 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:49 INFO  [PASS] testDecimalPrecision
+2026-04-22 22:03:49 INFO  >>> Browser closed
+2026-04-22 22:03:49 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:49 INFO  ==============================================
+2026-04-22 22:03:49 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+2026-04-22 22:03:49 INFO  ==============================================
+2026-04-22 22:03:49 INFO  >>> Setting up: logging in before test...
+2026-04-22 22:03:50 INFO  [OK] Setup complete - accounts: 12
+2026-04-22 22:03:50 INFO  ----------------------------------------------
+2026-04-22 22:03:50 INFO  >>> TEST: Transfer to same account
+2026-04-22 22:03:51 INFO    Attempting transfer to same account: 12345
+2026-04-22 22:03:51 INFO    Result: ACCEPTED | Error shown: true
+2026-04-22 22:03:51 INFO  [DOCUMENTED] Same account transfer: ACCEPTED (no validation)
+2026-04-22 22:03:51 INFO  [PASS] testTransferToSameAccount
+2026-04-22 22:03:51 INFO  [PASS] testTransferToSameAccount
+2026-04-22 22:03:51 INFO  >>> Browser closed
+2026-04-22 22:03:51 INFO  ==============================================
+2026-04-22 22:03:51 INFO    Test Suite Complete
+2026-04-22 22:03:51 INFO    Passed:  24
+2026-04-22 22:03:51 INFO    Failed:  0
+2026-04-22 22:03:51 INFO    Skipped: 0
+2026-04-22 22:03:51 INFO    Report saved to: test-output/reports/
+2026-04-22 22:03:51 INFO  ==============================================
+2026-04-22 22:03:51 INFO  ==============================================
+2026-04-22 22:03:51 INFO    Extent Report initialized
+2026-04-22 22:03:51 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:03:51 INFO  ==============================================
+2026-04-22 22:03:51 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:51 INFO  ==============================================
+2026-04-22 22:03:51 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:03:51 INFO  ==============================================
+2026-04-22 22:03:51 INFO  >>> Setting up: logging in...
+2026-04-22 22:03:52 INFO  [OK] Setup complete
+2026-04-22 22:03:52 INFO  ----------------------------------------------
+2026-04-22 22:03:52 INFO  >>> TEST: Malicious amount - scenario: 'XSS in amount field'
+2026-04-22 22:03:52 INFO    Input: '<script>alert('xss')</script>'
+2026-04-22 22:03:52 INFO    NOTE: Testing ALL input fields - attackers probe
+2026-04-22 22:03:52 INFO    every field, not just username/password
+2026-04-22 22:03:53 INFO    Transfer rejected: false
+2026-04-22 22:03:53 INFO    System stable: true
+2026-04-22 22:03:53 INFO    XSS not in page source: true
+2026-04-22 22:03:53 WARN    !! BUG-005: 'XSS in amount field' was accepted in amount field!
+2026-04-22 22:03:53 WARN    !! Severity: Medium
+2026-04-22 22:03:53 INFO  [DOCUMENTED] BUG-005 behavior for: 'XSS in amount field'
+2026-04-22 22:03:53 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:03:53 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:03:53 INFO  >>> Browser closed
+2026-04-22 22:03:53 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:53 INFO  ==============================================
+2026-04-22 22:03:53 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:03:53 INFO  ==============================================
+2026-04-22 22:03:53 INFO  >>> Setting up: logging in...
+2026-04-22 22:03:54 INFO  [OK] Setup complete
+2026-04-22 22:03:54 INFO  ----------------------------------------------
+2026-04-22 22:03:54 INFO  >>> TEST: Malicious amount - scenario: 'SQL injection in amount'
+2026-04-22 22:03:54 INFO    Input: '' OR '1'='1'
+2026-04-22 22:03:54 INFO    NOTE: Testing ALL input fields - attackers probe
+2026-04-22 22:03:54 INFO    every field, not just username/password
+2026-04-22 22:03:55 INFO    Transfer rejected: false
+2026-04-22 22:03:55 INFO    System stable: true
+2026-04-22 22:03:55 INFO    XSS not in page source: true
+2026-04-22 22:03:55 WARN    !! BUG-005: 'SQL injection in amount' was accepted in amount field!
+2026-04-22 22:03:55 WARN    !! Severity: Medium
+2026-04-22 22:03:55 INFO  [DOCUMENTED] BUG-005 behavior for: 'SQL injection in amount'
+2026-04-22 22:03:55 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:03:55 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:03:55 INFO  >>> Browser closed
+2026-04-22 22:03:55 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:55 INFO  ==============================================
+2026-04-22 22:03:55 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:03:55 INFO  ==============================================
+2026-04-22 22:03:55 INFO  >>> Setting up: logging in...
+2026-04-22 22:03:57 INFO  [OK] Setup complete
+2026-04-22 22:03:57 INFO  ----------------------------------------------
+2026-04-22 22:03:57 INFO  >>> TEST: Malicious amount - scenario: 'SQL drop table attempt'
+2026-04-22 22:03:57 INFO    Input: '100; DROP TABLE accounts;'
+2026-04-22 22:03:57 INFO    NOTE: Testing ALL input fields - attackers probe
+2026-04-22 22:03:57 INFO    every field, not just username/password
+2026-04-22 22:03:57 INFO    Transfer rejected: false
+2026-04-22 22:03:57 INFO    System stable: true
+2026-04-22 22:03:57 INFO    XSS not in page source: true
+2026-04-22 22:03:57 WARN    !! BUG-005: 'SQL drop table attempt' was accepted in amount field!
+2026-04-22 22:03:57 WARN    !! Severity: Medium
+2026-04-22 22:03:57 INFO  [DOCUMENTED] BUG-005 behavior for: 'SQL drop table attempt'
+2026-04-22 22:03:57 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:03:57 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:03:57 INFO  >>> Browser closed
+2026-04-22 22:03:57 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:57 INFO  ==============================================
+2026-04-22 22:03:57 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:03:57 INFO  ==============================================
+2026-04-22 22:03:57 INFO  >>> Setting up: logging in...
+2026-04-22 22:03:58 INFO  [OK] Setup complete
+2026-04-22 22:03:58 INFO  ----------------------------------------------
+2026-04-22 22:03:58 INFO  >>> TEST: Malicious amount - scenario: 'Path traversal attempt'
+2026-04-22 22:03:58 INFO    Input: '../../../etc/passwd'
+2026-04-22 22:03:58 INFO    NOTE: Testing ALL input fields - attackers probe
+2026-04-22 22:03:58 INFO    every field, not just username/password
+2026-04-22 22:03:59 INFO    Transfer rejected: false
+2026-04-22 22:03:59 INFO    System stable: true
+2026-04-22 22:03:59 INFO    XSS not in page source: true
+2026-04-22 22:03:59 WARN    !! BUG-005: 'Path traversal attempt' was accepted in amount field!
+2026-04-22 22:03:59 WARN    !! Severity: Medium
+2026-04-22 22:03:59 INFO  [DOCUMENTED] BUG-005 behavior for: 'Path traversal attempt'
+2026-04-22 22:03:59 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:03:59 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:03:59 INFO  >>> Browser closed
+2026-04-22 22:03:59 INFO  >>> Browser opened - chrome
+2026-04-22 22:03:59 INFO  ==============================================
+2026-04-22 22:03:59 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:03:59 INFO  ==============================================
+2026-04-22 22:03:59 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:00 INFO  [OK] Setup complete
+2026-04-22 22:04:00 INFO  ----------------------------------------------
+2026-04-22 22:04:00 INFO  >>> TEST: Malicious amount - scenario: 'Template injection attempt'
+2026-04-22 22:04:00 INFO    Input: '${7*7}'
+2026-04-22 22:04:00 INFO    NOTE: Testing ALL input fields - attackers probe
+2026-04-22 22:04:00 INFO    every field, not just username/password
+2026-04-22 22:04:01 INFO    Transfer rejected: false
+2026-04-22 22:04:01 INFO    System stable: true
+2026-04-22 22:04:01 INFO    XSS not in page source: true
+2026-04-22 22:04:01 WARN    !! BUG-005: 'Template injection attempt' was accepted in amount field!
+2026-04-22 22:04:01 WARN    !! Severity: Medium
+2026-04-22 22:04:01 INFO  [DOCUMENTED] BUG-005 behavior for: 'Template injection attempt'
+2026-04-22 22:04:01 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:04:01 INFO  [PASS] testMaliciousAmountInput
+2026-04-22 22:04:01 INFO  >>> Browser closed
+2026-04-22 22:04:01 INFO  >>> Browser opened - chrome
+2026-04-22 22:04:01 INFO  ==============================================
+2026-04-22 22:04:01 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:04:01 INFO  ==============================================
+2026-04-22 22:04:01 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:02 INFO  [OK] Setup complete
+2026-04-22 22:04:02 INFO  ----------------------------------------------
+2026-04-22 22:04:02 INFO  >>> TEST: Expired session cannot complete transfer
+2026-04-22 22:04:02 INFO    Simulating user walking away from computer
+2026-04-22 22:04:02 INFO    Session expires - another person tries to transfer
+2026-04-22 22:04:02 INFO    Clearing session cookies to simulate expiry...
+2026-04-22 22:04:02 INFO    [OK] Cookies cleared - session expired
+2026-04-22 22:04:02 INFO    Attempting transfer without valid session...
+2026-04-22 22:04:03 INFO    URL after expired session attempt: 'https://parabank.parasoft.com/parabank/transfer.htm'
+2026-04-22 22:04:03 INFO  [PASS] Expired session cannot complete transfer
+2026-04-22 22:04:03 INFO  [PASS] testTransferWithExpiredSession
+2026-04-22 22:04:03 INFO  [PASS] testTransferWithExpiredSession
+2026-04-22 22:04:03 INFO  >>> Browser closed
+2026-04-22 22:04:03 INFO  >>> Browser opened - chrome
+2026-04-22 22:04:03 INFO  ==============================================
+2026-04-22 22:04:03 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:04:03 INFO  ==============================================
+2026-04-22 22:04:03 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:05 INFO  [OK] Setup complete
+2026-04-22 22:04:05 INFO  ----------------------------------------------
+2026-04-22 22:04:05 INFO  >>> TEST: Amount not exposed in URL
+2026-04-22 22:04:05 INFO    Sensitive financial data should never appear in URL
+2026-04-22 22:04:05 INFO    URLs are logged in server logs and browser history
+2026-04-22 22:04:05 INFO    URL after transfer: 'https://parabank.parasoft.com/parabank/transfer.htm'
+2026-04-22 22:04:05 INFO    Amount '100' in URL: false
+2026-04-22 22:04:05 INFO  [PASS] Amount not exposed in URL - data is secure
+2026-04-22 22:04:05 INFO  [PASS] testAmountNotInUrl
+2026-04-22 22:04:05 INFO  [PASS] testAmountNotInUrl
+2026-04-22 22:04:05 INFO  >>> Browser closed
+2026-04-22 22:04:05 INFO  >>> Browser opened - chrome
+2026-04-22 22:04:05 INFO  ==============================================
+2026-04-22 22:04:05 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:04:05 INFO  ==============================================
+2026-04-22 22:04:05 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:06 INFO  [OK] Setup complete
+2026-04-22 22:04:06 INFO  ----------------------------------------------
+2026-04-22 22:04:06 INFO  >>> TEST: CSRF token verification
+2026-04-22 22:04:06 INFO    CSRF tokens prevent unauthorized form submissions
+2026-04-22 22:04:06 INFO    from malicious external websites
+2026-04-22 22:04:07 INFO    CSRF token detected: false
+2026-04-22 22:04:07 WARN    [WARN] CSRF token NOT detected - potential vulnerability
+2026-04-22 22:04:07 WARN      Recommendation: Implement CSRF tokens on all forms
+2026-04-22 22:04:07 INFO    Security status: REVIEW NEEDED
+2026-04-22 22:04:07 INFO  [PASS] testCsrfProtection
+2026-04-22 22:04:07 INFO  [PASS] testCsrfProtection
+2026-04-22 22:04:07 INFO  [PASS] testCsrfProtection
+2026-04-22 22:04:07 INFO  >>> Browser closed
+2026-04-22 22:04:07 INFO  >>> Browser opened - chrome
+2026-04-22 22:04:07 INFO  ==============================================
+2026-04-22 22:04:07 INFO      TRANSFER SECURITY TEST SUITE             
+2026-04-22 22:04:07 INFO  ==============================================
+2026-04-22 22:04:07 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:08 INFO  [OK] Setup complete
+2026-04-22 22:04:08 INFO  ----------------------------------------------
+2026-04-22 22:04:08 INFO  >>> TEST: Transfer audit trail verification
+2026-04-22 22:04:08 INFO    In regulated environments every transaction must
+2026-04-22 22:04:08 INFO    be recorded for compliance and audit purposes
+2026-04-22 22:04:08 INFO    Transfer recorded in system: true
+2026-04-22 22:04:08 INFO    Transfer complete - verifying audit trail...
+2026-04-22 22:04:09 INFO  [PASS] Transfer audit trail verified
+2026-04-22 22:04:09 INFO  [PASS] testTransferAuditTrail
+2026-04-22 22:04:09 INFO  [PASS] testTransferAuditTrail
+2026-04-22 22:04:09 INFO  >>> Browser closed
+2026-04-22 22:04:09 INFO  ==============================================
+2026-04-22 22:04:09 INFO    Test Suite Complete
+2026-04-22 22:04:09 INFO    Passed:  9
+2026-04-22 22:04:09 INFO    Failed:  0
+2026-04-22 22:04:09 INFO    Skipped: 0
+2026-04-22 22:04:09 INFO    Report saved to: test-output/reports/
+2026-04-22 22:04:09 INFO  ==============================================
+2026-04-22 22:04:09 INFO  ==============================================
+2026-04-22 22:04:09 INFO    Extent Report initialized
+2026-04-22 22:04:09 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:04:09 INFO  ==============================================
+2026-04-22 22:04:09 INFO  >>> Browser opened - chrome
+2026-04-22 22:04:09 INFO  ==============================================
+2026-04-22 22:04:09 INFO      TRANSFER CONCURRENCY TEST SUITE          
+2026-04-22 22:04:09 INFO  ==============================================
+2026-04-22 22:04:09 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:11 INFO  [OK] Setup complete
+2026-04-22 22:04:11 INFO  ----------------------------------------------
+2026-04-22 22:04:11 INFO  >>> TEST: 3 rapid sequential transfers
+2026-04-22 22:04:11 INFO    --- Transfer 1 of 3 ---
+2026-04-22 22:04:21 INFO    [OK] Transfer 1 - SUCCESS
+2026-04-22 22:04:22 INFO    --- Transfer 2 of 3 ---
+2026-04-22 22:04:32 INFO    [OK] Transfer 2 - SUCCESS
+2026-04-22 22:04:33 INFO    --- Transfer 3 of 3 ---
+2026-04-22 22:04:43 INFO    [OK] Transfer 3 - SUCCESS
+2026-04-22 22:04:44 INFO    Results: 3 success | 0 rejected | 0 undefined
+2026-04-22 22:04:44 INFO  [PASS] All 3 sequential transfers handled correctly
+2026-04-22 22:04:44 INFO  [PASS] testRapidSequentialTransfers
+2026-04-22 22:04:44 INFO  [PASS] testRapidSequentialTransfers
+2026-04-22 22:04:45 INFO  >>> Browser closed
+2026-04-22 22:04:46 INFO  >>> Browser opened - chrome
+2026-04-22 22:04:46 INFO  ==============================================
+2026-04-22 22:04:46 INFO      TRANSFER CONCURRENCY TEST SUITE          
+2026-04-22 22:04:46 INFO  ==============================================
+2026-04-22 22:04:46 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:47 INFO  [OK] Setup complete
+2026-04-22 22:04:47 INFO  ----------------------------------------------
+2026-04-22 22:04:47 INFO  >>> TEST: 3 concurrent simultaneous transfers
+2026-04-22 22:04:47 INFO    NOTE: Based on real concurrency bug in blockchain
+2026-04-22 22:04:47 INFO    payment system — race condition risked fund loss
+2026-04-22 22:04:47 INFO    Starting all 3 threads simultaneously...
+2026-04-22 22:04:47 INFO    [Thread 3] Starting...
+2026-04-22 22:04:47 INFO    [Thread 2] Starting...
+2026-04-22 22:04:47 INFO    [Thread 1] Starting...
+2026-04-22 22:04:50 INFO    [Thread 2] Stale element — page navigated during concurrent access (expected in multi-thread)
+2026-04-22 22:04:50 INFO    [Thread 3] Stale element — page navigated during concurrent access (expected in multi-thread)
+2026-04-22 22:04:50 INFO    [Thread 1] Stale element — page navigated during concurrent access (expected in multi-thread)
+2026-04-22 22:04:50 INFO    All threads completed - verifying results...
+2026-04-22 22:04:50 INFO    [Thread 1] Final: HANDLED | Handled — stale element during navigation
+2026-04-22 22:04:50 INFO    [Thread 2] Final: HANDLED | Handled — stale element during navigation
+2026-04-22 22:04:50 INFO    [Thread 3] Final: HANDLED | Handled — stale element during navigation
+2026-04-22 22:04:50 INFO  [PASS] All 3 concurrent transfers handled
+2026-04-22 22:04:50 INFO  [PASS] testConcurrentTransfers
+2026-04-22 22:04:50 INFO  [PASS] testConcurrentTransfers
+2026-04-22 22:04:50 INFO  >>> Browser closed
+2026-04-22 22:04:51 INFO  >>> Browser opened - chrome
+2026-04-22 22:04:51 INFO  ==============================================
+2026-04-22 22:04:51 INFO      TRANSFER CONCURRENCY TEST SUITE          
+2026-04-22 22:04:51 INFO  ==============================================
+2026-04-22 22:04:51 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:52 INFO  [OK] Setup complete
+2026-04-22 22:04:52 INFO  ----------------------------------------------
+2026-04-22 22:04:52 INFO  >>> TEST: Stress test - 5 rapid transfers
+2026-04-22 22:04:52 INFO    --- Stress transfer 1 of 5 ---
+2026-04-22 22:04:52 INFO    [OK] Transfer 1 - SUCCESS
+2026-04-22 22:04:53 INFO    --- Stress transfer 2 of 5 ---
+2026-04-22 22:04:53 INFO    [OK] Transfer 2 - SUCCESS
+2026-04-22 22:04:53 INFO    --- Stress transfer 3 of 5 ---
+2026-04-22 22:04:54 INFO    [OK] Transfer 3 - SUCCESS
+2026-04-22 22:04:54 INFO    --- Stress transfer 4 of 5 ---
+2026-04-22 22:04:54 INFO    [OK] Transfer 4 - SUCCESS
+2026-04-22 22:04:55 INFO    --- Stress transfer 5 of 5 ---
+2026-04-22 22:04:55 INFO    [OK] Transfer 5 - SUCCESS
+2026-04-22 22:04:55 INFO    Stress results:
+2026-04-22 22:04:55 INFO    SUCCESS:   5/5
+2026-04-22 22:04:55 INFO    REJECTED:  0/5
+2026-04-22 22:04:55 INFO    UNDEFINED: 0/5
+2026-04-22 22:04:55 INFO  [PASS] Stress test - 0 undefined states
+2026-04-22 22:04:55 INFO  [PASS] testStressTransfers
+2026-04-22 22:04:55 INFO  [PASS] testStressTransfers
+2026-04-22 22:04:55 INFO  >>> Browser closed
+2026-04-22 22:04:56 INFO  >>> Browser opened - chrome
+2026-04-22 22:04:56 INFO  ==============================================
+2026-04-22 22:04:56 INFO      TRANSFER CONCURRENCY TEST SUITE          
+2026-04-22 22:04:56 INFO  ==============================================
+2026-04-22 22:04:56 INFO  >>> Setting up: logging in...
+2026-04-22 22:04:57 INFO  [OK] Setup complete
+2026-04-22 22:04:57 INFO  ----------------------------------------------
+2026-04-22 22:04:57 INFO  >>> TEST: Double-click transfer prevention
+2026-04-22 22:04:57 INFO    Simulating impatient user clicking Transfer twice
+2026-04-22 22:04:57 INFO    First click - initiating transfer...
+2026-04-22 22:04:57 INFO    Second click - attempting duplicate...
+2026-04-22 22:04:57 INFO    Second click accepted by UI
+2026-04-22 22:04:57 INFO  [PASS] Double-click handled gracefully - URL: https://parabank.parasoft.com/parabank/transfer.htm
+2026-04-22 22:04:57 INFO  [PASS] testDoubleClickTransferPrevention
+2026-04-22 22:04:57 INFO  [PASS] testDoubleClickTransferPrevention
+2026-04-22 22:04:57 INFO  >>> Browser closed
+2026-04-22 22:04:57 INFO  ==============================================
+2026-04-22 22:04:57 INFO    Test Suite Complete
+2026-04-22 22:04:57 INFO    Passed:  4
+2026-04-22 22:04:57 INFO    Failed:  0
+2026-04-22 22:04:57 INFO    Skipped: 0
+2026-04-22 22:04:57 INFO    Report saved to: test-output/reports/
+2026-04-22 22:04:57 INFO  ==============================================
+2026-04-22 22:04:57 INFO  ==============================================
+2026-04-22 22:04:57 INFO    Extent Report initialized
+2026-04-22 22:04:57 INFO    Report path: test-output/reports/ParaBankTestReport.html
+2026-04-22 22:04:57 INFO  ==============================================
+2026-04-22 22:04:58 INFO  ==============================================
+2026-04-22 22:04:58 INFO           API TEST SUITE STARTING             
+2026-04-22 22:04:58 INFO  ==============================================
+2026-04-22 22:04:58 INFO  >>> Base URI: https://parabank.parasoft.com/parabank/services/bank
+2026-04-22 22:04:58 INFO  >>> Format: XML (ParaBank default)
+2026-04-22 22:04:58 INFO  >>> Customer ID: 12212
+2026-04-22 22:04:58 INFO  ----------------------------------------------
+2026-04-22 22:04:58 INFO  >>> TEST: Valid authentication
+2026-04-22 22:04:58 INFO    Credentials: username='john' password='***'
+2026-04-22 22:04:58 INFO    Status: 200
+2026-04-22 22:04:58 INFO    Response preview: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId
+2026-04-22 22:04:58 INFO  [PASS] Valid authentication returned 200
+2026-04-22 22:04:58 INFO  [PASS] testValidAuthentication
+2026-04-22 22:04:58 INFO  ----------------------------------------------
+2026-04-22 22:04:58 INFO  >>> TEST: Unauthorized access (no credentials)
+2026-04-22 22:04:58 WARN    NOTE: ParaBank API may not require authentication
+2026-04-22 22:04:58 WARN    This documents actual behavior — BUG-006
+2026-04-22 22:04:59 INFO    Status code: 200
+2026-04-22 22:04:59 WARN    !! BUG-006 CONFIRMED: API accessible without credentials
+2026-04-22 22:04:59 WARN    !! Expected: 401 or 403
+2026-04-22 22:04:59 WARN    !! Actual: 200 OK
+2026-04-22 22:04:59 WARN    !! Severity: High
+2026-04-22 22:04:59 WARN    !! API endpoint returns data without authentication
+2026-04-22 22:04:59 INFO  [DOCUMENTED] API auth behavior: HTTP 200
+2026-04-22 22:04:59 INFO  [PASS] testUnauthorizedAccess
+2026-04-22 22:04:59 INFO  ----------------------------------------------
+2026-04-22 22:04:59 INFO  >>> TEST: GET customer accounts
+2026-04-22 22:04:59 INFO    URL: /customers/12212/accounts
+2026-04-22 22:04:59 INFO    Status: 200
+2026-04-22 22:04:59 INFO    Contains account data: true
+2026-04-22 22:04:59 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</balance></account><account><id>12456</id><customerId>12212<
+2026-04-22 22:04:59 INFO  [PASS] Customer accounts returned successfully
+2026-04-22 22:04:59 INFO  [PASS] testGetCustomerAccounts
+2026-04-22 22:04:59 INFO  ----------------------------------------------
+2026-04-22 22:04:59 INFO  >>> TEST: Customer accounts schema validation
+2026-04-22 22:05:00 INFO    [OK] <id> field present: true
+2026-04-22 22:05:00 INFO    [OK] <type> field present: true
+2026-04-22 22:05:00 INFO    [OK] <balance> field present: true
+2026-04-22 22:05:00 INFO    [OK] <customerId> field present: true
+2026-04-22 22:05:00 INFO  [PASS] Schema validation passed
+2026-04-22 22:05:00 INFO  [PASS] testCustomerAccountsSchema
+2026-04-22 22:05:00 INFO  ----------------------------------------------
+2026-04-22 22:05:00 INFO  >>> TEST: Invalid customer ID
+2026-04-22 22:05:00 INFO    Scenario: 'Non-existent customer ID'
+2026-04-22 22:05:00 INFO    Customer ID: '999999999'
+2026-04-22 22:05:00 INFO    Status code: 400 (should NOT be 200)
+2026-04-22 22:05:00 INFO  [PASS] Invalid customer ID correctly rejected
+2026-04-22 22:05:00 INFO  [PASS] testInvalidCustomerIds
+2026-04-22 22:05:00 INFO  ----------------------------------------------
+2026-04-22 22:05:00 INFO  >>> TEST: Invalid customer ID
+2026-04-22 22:05:00 INFO    Scenario: 'Zero customer ID'
+2026-04-22 22:05:00 INFO    Customer ID: '0'
+2026-04-22 22:05:00 INFO    Status code: 400 (should NOT be 200)
+2026-04-22 22:05:00 INFO  [PASS] Invalid customer ID correctly rejected
+2026-04-22 22:05:00 INFO  [PASS] testInvalidCustomerIds
+2026-04-22 22:05:00 INFO  ----------------------------------------------
+2026-04-22 22:05:00 INFO  >>> TEST: Invalid customer ID
+2026-04-22 22:05:00 INFO    Scenario: 'Negative customer ID'
+2026-04-22 22:05:00 INFO    Customer ID: '-1'
+2026-04-22 22:05:00 INFO    Status code: 400 (should NOT be 200)
+2026-04-22 22:05:00 INFO  [PASS] Invalid customer ID correctly rejected
+2026-04-22 22:05:00 INFO  [PASS] testInvalidCustomerIds
+2026-04-22 22:05:00 INFO  ----------------------------------------------
+2026-04-22 22:05:00 INFO  >>> TEST: GET account by ID
+2026-04-22 22:05:00 INFO    Step 1: Getting accounts list...
+2026-04-22 22:05:01 INFO    Step 2: Testing with account ID: '12345'
+2026-04-22 22:05:01 INFO    Account response: <?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</ba
+2026-04-22 22:05:01 INFO  [PASS] GET account by ID successful
+2026-04-22 22:05:01 INFO  [PASS] testGetAccountById
+2026-04-22 22:05:01 INFO  ----------------------------------------------
+2026-04-22 22:05:01 INFO  >>> TEST: Invalid account ID
+2026-04-22 22:05:01 INFO    Scenario: 'Non-existent account ID'
+2026-04-22 22:05:01 INFO    Account ID: '999999999'
+2026-04-22 22:05:02 INFO    Status code: 400 (should NOT be 200)
+2026-04-22 22:05:02 INFO  [PASS] Invalid account ID correctly rejected
+2026-04-22 22:05:02 INFO  [PASS] testInvalidAccountIds
+2026-04-22 22:05:02 INFO  ----------------------------------------------
+2026-04-22 22:05:02 INFO  >>> TEST: Invalid account ID
+2026-04-22 22:05:02 INFO    Scenario: 'Zero account ID'
+2026-04-22 22:05:02 INFO    Account ID: '0'
+2026-04-22 22:05:02 INFO    Status code: 400 (should NOT be 200)
+2026-04-22 22:05:02 INFO  [PASS] Invalid account ID correctly rejected
+2026-04-22 22:05:02 INFO  [PASS] testInvalidAccountIds
+2026-04-22 22:05:02 INFO  ----------------------------------------------
+2026-04-22 22:05:02 INFO  >>> TEST: Invalid account ID
+2026-04-22 22:05:02 INFO    Scenario: 'Negative account ID'
+2026-04-22 22:05:02 INFO    Account ID: '-1'
+2026-04-22 22:05:02 INFO    Status code: 400 (should NOT be 200)
+2026-04-22 22:05:02 INFO  [PASS] Invalid account ID correctly rejected
+2026-04-22 22:05:02 INFO  [PASS] testInvalidAccountIds
+2026-04-22 22:05:02 INFO  ----------------------------------------------
+2026-04-22 22:05:02 INFO  >>> TEST: GET account transactions
+2026-04-22 22:05:02 INFO    Getting transactions for account: '12345'
+2026-04-22 22:05:03 INFO    Status: 200
+2026-04-22 22:05:03 INFO    Has transactions: true
+2026-04-22 22:05:03 INFO  [PASS] GET transactions returned 200
+2026-04-22 22:05:03 INFO  [PASS] testGetAccountTransactions
+2026-04-22 22:05:03 INFO  ----------------------------------------------
+2026-04-22 22:05:03 INFO  >>> TEST: Transaction schema validation
+2026-04-22 22:05:03 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>12145</id><accountId>12345</accountId><type>Credit</type><date>2025-12-11T00:00:00.000Z</date><amount>300.00</amount><description>C
+2026-04-22 22:05:03 INFO    [OK] <id> present: true
+2026-04-22 22:05:03 INFO    [OK] <amount> present: true
+2026-04-22 22:05:03 INFO    [OK] <type> present: true
+2026-04-22 22:05:03 INFO  [PASS] Transaction schema validation passed
+2026-04-22 22:05:03 INFO  [PASS] testTransactionSchema
+2026-04-22 22:05:03 INFO  ----------------------------------------------
+2026-04-22 22:05:03 INFO  >>> TEST: API response time within 3 seconds
+2026-04-22 22:05:04 INFO    Response time: 216ms (limit: 3000ms)
+2026-04-22 22:05:04 INFO  [PASS] API responded in 216ms - within limit
+2026-04-22 22:05:04 INFO  [PASS] testApiResponseTime
+2026-04-22 22:05:04 INFO  ----------------------------------------------
+2026-04-22 22:05:04 INFO  >>> TEST: Account balance is present
+2026-04-22 22:05:04 INFO    Balance tag present: true
+2026-04-22 22:05:04 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</balance></account><account><id>12456</id><customerId>12212<
+2026-04-22 22:05:04 INFO  [PASS] Account balance is present
+2026-04-22 22:05:04 INFO  [PASS] testAccountBalancePresent
+2026-04-22 22:05:04 INFO  ----------------------------------------------
+2026-04-22 22:05:04 INFO  >>> TEST: Account type is CHECKING or SAVINGS
+2026-04-22 22:05:04 INFO    CHECKING type found: true
+2026-04-22 22:05:04 INFO    SAVINGS type found: true
+2026-04-22 22:05:04 INFO  [PASS] Account type is valid
+2026-04-22 22:05:04 INFO  [PASS] testAccountTypeIsValid
+2026-04-22 22:05:04 INFO  ==============================================
+2026-04-22 22:05:04 INFO    Test Suite Complete
+2026-04-22 22:05:04 INFO    Passed:  16
+2026-04-22 22:05:04 INFO    Failed:  0
+2026-04-22 22:05:04 INFO    Skipped: 0
+2026-04-22 22:05:04 INFO    Report saved to: test-output/reports/
+2026-04-22 22:05:04 INFO  ==============================================

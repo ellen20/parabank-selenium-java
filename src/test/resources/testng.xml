@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ParaBank Test Suite"
+       parallel="none"
+       thread-count="1"
+       verbose="1">
+
+    <listeners>
+        <listener class-name="com.parabank.utils.TestListener"/>
+    </listeners>
+
+    <test name="Login UI Tests">
+        <classes>
+            <class name="com.parabank.ui.LoginUITest"/>
+        </classes>
+    </test>
+
+    <test name="Login Positive Tests">
+        <classes>
+            <class name="com.parabank.ui.LoginPositiveTest"/>
+        </classes>
+    </test>
+
+    <test name="Login Negative Tests">
+        <classes>
+            <class name="com.parabank.ui.LoginNegativeTest"/>
+        </classes>
+    </test>
+
+    <test name="Login Security Tests">
+        <classes>
+            <class name="com.parabank.ui.LoginSecurityTest"/>
+        </classes>
+    </test>
+
+    <test name="Transfer Core Tests">
+        <classes>
+            <class name="com.parabank.ui.TransferFundsTest"/>
+        </classes>
+    </test>
+
+    <test name="Transfer Negative Tests">
+        <classes>
+            <class name="com.parabank.ui.TransferFundsNegativeTest"/>
+        </classes>
+    </test>
+
+    <test name="Transfer Security Tests">
+        <classes>
+            <class name="com.parabank.ui.TransferFundsSecurityTest"/>
+        </classes>
+    </test>
+
+    <test name="Transfer Concurrency Tests">
+        <classes>
+            <class name="com.parabank.ui.TransferFundsConcurrencyTest"/>
+        </classes>
+    </test>
+
+    <test name="API Tests">
+        <classes>
+            <class name="com.parabank.api.AccountApiTest"/>
+        </classes>
+    </test>
+
+</suite>

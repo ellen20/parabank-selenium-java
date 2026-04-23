@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.parabank.ui.LoginNegativeTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.29 s -- in com.parabank.ui.LoginNegativeTest

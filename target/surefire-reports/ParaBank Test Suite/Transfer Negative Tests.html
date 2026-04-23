@@ -1,0 +1,200 @@
+<html>
+<head>
+<title>TestNG:  Transfer Negative Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Transfer Negative Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>24/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Apr 22 22:03:01 CDT 2026</td>
+</tr>
+<tr><td>Total time:</td><td>49 seconds (49975 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testBoundaryAmounts()'><b>testBoundaryAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Boundary amounts are handled gracefully<br>Parameters: 100.00, Standard with cents</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testInvalidTransferAmounts()'><b>testInvalidTransferAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: BUG-005: Documents invalid amount behavior<br>Parameters: , Empty amount</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testValidAmounts()'><b>testValidAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Valid transfer amounts complete successfully<br>Parameters: 500, Large valid amount</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testDecimalPrecision()'><b>testDecimalPrecision</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Decimal precision handling is documented<br>Parameters: 100.12, Two decimal places</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testValidAmounts()'><b>testValidAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Valid transfer amounts complete successfully<br>Parameters: 100, Standard amount</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testDecimalPrecision()'><b>testDecimalPrecision</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Decimal precision handling is documented<br>Parameters: 0.001, Very small decimal</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testInvalidTransferAmounts()'><b>testInvalidTransferAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: BUG-005: Documents invalid amount behavior<br>Parameters: 99999999, Amount exceeding balance</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testInvalidTransferAmounts()'><b>testInvalidTransferAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: BUG-005: Documents invalid amount behavior<br>Parameters: !@#$, Special characters</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testDecimalPrecision()'><b>testDecimalPrecision</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Decimal precision handling is documented<br>Parameters: 100.1, One decimal place</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testDecimalPrecision()'><b>testDecimalPrecision</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Decimal precision handling is documented<br>Parameters: 100.123, Three decimal places</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testDecimalPrecision()'><b>testDecimalPrecision</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Decimal precision handling is documented<br>Parameters: 100.00, Explicit zero cents</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testErrorMessageContent()'><b>testErrorMessageContent</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Documents error message behavior for invalid input</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testValidAmounts()'><b>testValidAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Valid transfer amounts complete successfully<br>Parameters: 50.50, Decimal amount</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testValidAmounts()'><b>testValidAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Valid transfer amounts complete successfully<br>Parameters: 1, Minimum valid amount</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testInvalidTransferAmounts()'><b>testInvalidTransferAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: BUG-005: Documents invalid amount behavior<br>Parameters: 0, Zero amount</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testTransferToSameAccount()'><b>testTransferToSameAccount</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Same account transfer is handled gracefully</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testBoundaryAmounts()'><b>testBoundaryAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Boundary amounts are handled gracefully<br>Parameters: 1.00, Exactly one dollar</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testInvalidTransferAmounts()'><b>testInvalidTransferAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: BUG-005: Documents invalid amount behavior<br>Parameters:    , Whitespace only</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testBoundaryAmounts()'><b>testBoundaryAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Boundary amounts are handled gracefully<br>Parameters: 0.99, Just under a dollar</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testInvalidTransferAmounts()'><b>testInvalidTransferAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: BUG-005: Documents invalid amount behavior<br>Parameters: abc, Letters instead of numbers</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testBoundaryAmounts()'><b>testBoundaryAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Boundary amounts are handled gracefully<br>Parameters: 999.99, Large with cents</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testBoundaryAmounts()'><b>testBoundaryAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Boundary amounts are handled gracefully<br>Parameters: 0.01, Minimum cent</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testInvalidTransferAmounts()'><b>testInvalidTransferAmounts</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: BUG-005: Documents invalid amount behavior<br>Parameters: -100, Negative amount</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+<tr>
+<td title='com.parabank.ui.TransferFundsNegativeTest.testDecimalPrecision()'><b>testDecimalPrecision</b><br>Test class: com.parabank.ui.TransferFundsNegativeTest<br>Test method: Decimal precision handling is documented<br>Parameters: .50, No leading zero</td>
+<td></td>
+<td>0</td>
+<td>com.parabank.ui.TransferFundsNegativeTest@24d09c1</td></tr>
+</table><p>
+</body>
+</html>

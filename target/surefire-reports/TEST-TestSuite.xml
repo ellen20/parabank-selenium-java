@@ -1,0 +1,1991 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="187.786" tests="90" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="webdriver.chrome.driver" value="/Users/hujin/.cache/selenium/chromedriver/mac-arm64/147.0.7727.117/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/test-classes:/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/classes:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-java/4.18.1/selenium-java-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-api/4.18.1/selenium-api-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.18.1/selenium-chrome-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.18.1/selenium-chromium-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-json/4.18.1/selenium-json-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.18.1/selenium-manager-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v120/4.18.1/selenium-devtools-v120-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v121/4.18.1/selenium-devtools-v121-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v122/4.18.1/selenium-devtools-v122-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.18.1/selenium-devtools-v85-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.18.1/selenium-edge-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.18.1/selenium-firefox-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-http/4.18.1/selenium-http-4.18.1.jar:/Users/hujin/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.18.1/selenium-ie-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.18.1/selenium-remote-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar:/Users/hujin/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/hujin/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hujin/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/hujin/.m2/repository/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar:/Users/hujin/.m2/repository/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar:/Users/hujin/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/hujin/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.23.1-alpha/opentelemetry-semconv-1.23.1-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api/1.35.0/opentelemetry-api-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-context/1.35.0/opentelemetry-context-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.35.0/opentelemetry-exporter-logging-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.35.0/opentelemetry-sdk-common-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.35.0/opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.35.0/opentelemetry-sdk-extension-autoconfigure-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.35.0-alpha/opentelemetry-api-events-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.35.0/opentelemetry-sdk-trace-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.35.0-alpha/opentelemetry-extension-incubator-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.35.0/opentelemetry-sdk-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.35.0/opentelemetry-sdk-metrics-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.35.0/opentelemetry-sdk-logs-1.35.0.jar:/Users/hujin/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-os/4.18.1/selenium-os-4.18.1.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.18.1/selenium-safari-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-support/4.18.1/selenium-support-4.18.1.jar:/Users/hujin/.m2/repository/io/github/bonigarcia/webdrivermanager/5.7.0/webdrivermanager-5.7.0.jar:/Users/hujin/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/hujin/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java/3.3.5/docker-java-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-core/3.3.5/docker-java-core-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-api/3.3.5/docker-java-api-3.3.5.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.5/docker-java-transport-httpclient5-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport/3.3.5/docker-java-transport-3.3.5.jar:/Users/hujin/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/hujin/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar:/Users/hujin/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/hujin/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/hujin/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hujin/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/hujin/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/hujin/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/hujin/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/hujin/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/hujin/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/hujin/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/hujin/.m2/repository/com/aventstack/extentreports/5.1.1/extentreports-5.1.1.jar:/Users/hujin/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/hujin/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/hujin/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/hujin/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar:/Users/hujin/.m2/repository/com/github/javafaker/javafaker/1.0.2/javafaker-1.0.2.jar:/Users/hujin/.m2/repository/org/yaml/snakeyaml/1.23/snakeyaml-1.23-android.jar:/Users/hujin/.m2/repository/com/github/mifmif/generex/1.0.2/generex-1.0.2.jar:/Users/hujin/.m2/repository/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="America/Chicago"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/25/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire/surefirebooter-20260422220156820_3.jar /Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire 2026-04-22T22-01-56_776-jvmRun1 surefire-20260422220156820_1tmp surefire_0-20260422220156820_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/test-classes:/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/classes:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-java/4.18.1/selenium-java-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-api/4.18.1/selenium-api-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.18.1/selenium-chrome-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.18.1/selenium-chromium-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-json/4.18.1/selenium-json-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.18.1/selenium-manager-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v120/4.18.1/selenium-devtools-v120-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v121/4.18.1/selenium-devtools-v121-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v122/4.18.1/selenium-devtools-v122-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.18.1/selenium-devtools-v85-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.18.1/selenium-edge-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.18.1/selenium-firefox-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-http/4.18.1/selenium-http-4.18.1.jar:/Users/hujin/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.18.1/selenium-ie-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.18.1/selenium-remote-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar:/Users/hujin/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/hujin/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hujin/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/hujin/.m2/repository/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar:/Users/hujin/.m2/repository/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar:/Users/hujin/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/hujin/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.23.1-alpha/opentelemetry-semconv-1.23.1-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api/1.35.0/opentelemetry-api-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-context/1.35.0/opentelemetry-context-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.35.0/opentelemetry-exporter-logging-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.35.0/opentelemetry-sdk-common-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.35.0/opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.35.0/opentelemetry-sdk-extension-autoconfigure-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.35.0-alpha/opentelemetry-api-events-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.35.0/opentelemetry-sdk-trace-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.35.0-alpha/opentelemetry-extension-incubator-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.35.0/opentelemetry-sdk-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.35.0/opentelemetry-sdk-metrics-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.35.0/opentelemetry-sdk-logs-1.35.0.jar:/Users/hujin/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-os/4.18.1/selenium-os-4.18.1.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.18.1/selenium-safari-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-support/4.18.1/selenium-support-4.18.1.jar:/Users/hujin/.m2/repository/io/github/bonigarcia/webdrivermanager/5.7.0/webdrivermanager-5.7.0.jar:/Users/hujin/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/hujin/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java/3.3.5/docker-java-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-core/3.3.5/docker-java-core-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-api/3.3.5/docker-java-api-3.3.5.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.5/docker-java-transport-httpclient5-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport/3.3.5/docker-java-transport-3.3.5.jar:/Users/hujin/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/hujin/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar:/Users/hujin/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/hujin/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/hujin/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hujin/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/hujin/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/hujin/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/hujin/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/hujin/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/hujin/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/hujin/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/hujin/.m2/repository/com/aventstack/extentreports/5.1.1/extentreports-5.1.1.jar:/Users/hujin/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/hujin/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/hujin/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/hujin/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar:/Users/hujin/.m2/repository/com/github/javafaker/javafaker/1.0.2/javafaker-1.0.2.jar:/Users/hujin/.m2/repository/org/yaml/snakeyaml/1.23/snakeyaml-1.23-android.jar:/Users/hujin/.m2/repository/com/github/mifmif/generex/1.0.2/generex-1.0.2.jar:/Users/hujin/.m2/repository/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/hujin"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-09-16"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/25/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire/surefirebooter-20260422220156820_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25"/>
+    <property name="user.name" value="hujin"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="14.2.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/hujin/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/_0/bp1j82yx57dfjphlj0jk3gwr0000gn/T/"/>
+    <property name="java.version" value="25"/>
+    <property name="user.dir" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/hujin/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="25"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testLoginPageLoads" classname="com.parabank.ui.LoginUITest" time="0.131">
+    <system-out><![CDATA[22:01:57 INFO  ==============================================
+22:01:57 INFO    Extent Report initialized
+22:01:57 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:01:57 INFO  ==============================================
+22:01:59 INFO  >>> Browser opened - chrome
+22:01:59 INFO  ==============================================
+22:01:59 INFO           LOGIN UI TEST SUITE                 
+22:01:59 INFO  ==============================================
+22:01:59 INFO  >>> Verifying ParaBank is accessible...
+22:02:00 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=AD662B4294DC90BC8E1B8F4EB54DD78B
+22:02:00 INFO  ----------------------------------------------
+22:02:00 INFO  >>> TEST-1: Login page loads successfully
+22:02:00 INFO  [PASS] Login page loaded - URL: https://parabank.parasoft.com/parabank/index.htm
+22:02:00 INFO  [PASS] testLoginPageLoads
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Apr 22, 2026 10:01:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:01:59 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testLoginPageTitle" classname="com.parabank.ui.LoginUITest" time="0.111">
+    <system-out><![CDATA[22:02:00 INFO  [PASS] testLoginPageLoads
+22:02:00 INFO  >>> Browser closed
+22:02:01 INFO  >>> Browser opened - chrome
+22:02:01 INFO  ==============================================
+22:02:01 INFO           LOGIN UI TEST SUITE                 
+22:02:01 INFO  ==============================================
+22:02:01 INFO  >>> Verifying ParaBank is accessible...
+22:02:01 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=6F23DAECF679A6227C26246E2E40A859
+22:02:01 INFO  ----------------------------------------------
+22:02:01 INFO  >>> TEST-2: Login page title is correct
+22:02:01 INFO  [PASS] Page title correct - 'ParaBank | Welcome | Online Banking'
+22:02:01 INFO  [PASS] testLoginPageTitle
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:01 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:01 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testLoginPageUrl" classname="com.parabank.ui.LoginUITest" time="0.095">
+    <system-out><![CDATA[22:02:01 INFO  [PASS] testLoginPageTitle
+22:02:01 INFO  >>> Browser closed
+22:02:02 INFO  >>> Browser opened - chrome
+22:02:02 INFO  ==============================================
+22:02:02 INFO           LOGIN UI TEST SUITE                 
+22:02:02 INFO  ==============================================
+22:02:02 INFO  >>> Verifying ParaBank is accessible...
+22:02:03 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=46ADFA90D7CCE2CF18A5762D3BD494AA
+22:02:03 INFO  ----------------------------------------------
+22:02:03 INFO  >>> TEST-3: Login page URL is correct
+22:02:03 INFO  [PASS] Page URL correct - 'https://parabank.parasoft.com/parabank/index.htm'
+22:02:03 INFO  [PASS] testLoginPageUrl
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:02 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:02 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testLoginFormElementsExist" classname="com.parabank.ui.LoginUITest" time="0.178">
+    <system-out><![CDATA[22:02:03 INFO  [PASS] testLoginPageUrl
+22:02:03 INFO  >>> Browser closed
+22:02:03 INFO  >>> Browser opened - chrome
+22:02:03 INFO  ==============================================
+22:02:03 INFO           LOGIN UI TEST SUITE                 
+22:02:03 INFO  ==============================================
+22:02:03 INFO  >>> Verifying ParaBank is accessible...
+22:02:04 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=AA97038A0786BEB09DBDA408DE684F87
+22:02:04 INFO  ----------------------------------------------
+22:02:04 INFO  >>> TEST-4: All login form elements visible
+22:02:04 INFO    [OK] Username field: VISIBLE
+22:02:04 INFO    [OK] Password field: VISIBLE
+22:02:04 INFO    [OK] Login button: VISIBLE
+22:02:04 INFO    [OK] Register link: VISIBLE
+22:02:04 INFO    [OK] Forgot login link: VISIBLE
+22:02:04 INFO  [PASS] All form elements are visible
+22:02:04 INFO  [PASS] testLoginFormElementsExist
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:03 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testPasswordFieldMasked" classname="com.parabank.ui.LoginUITest" time="0.117">
+    <system-out><![CDATA[22:02:04 INFO  [PASS] testLoginFormElementsExist
+22:02:04 INFO  >>> Browser closed
+22:02:05 INFO  >>> Browser opened - chrome
+22:02:05 INFO  ==============================================
+22:02:05 INFO           LOGIN UI TEST SUITE                 
+22:02:05 INFO  ==============================================
+22:02:05 INFO  >>> Verifying ParaBank is accessible...
+22:02:05 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=C1C5CC597E26745C971DCA9E98E7190B
+22:02:05 INFO  ----------------------------------------------
+22:02:05 INFO  >>> TEST-5: Password field masks input
+22:02:05 INFO    Password field type: 'password'
+22:02:05 INFO  [PASS] Password field correctly masked
+22:02:05 INFO  [PASS] testPasswordFieldMasked
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testRegisterLinkNavigates" classname="com.parabank.ui.LoginUITest" time="0.272">
+    <system-out><![CDATA[22:02:05 INFO  [PASS] testPasswordFieldMasked
+22:02:05 INFO  >>> Browser closed
+22:02:06 INFO  >>> Browser opened - chrome
+22:02:06 INFO  ==============================================
+22:02:06 INFO           LOGIN UI TEST SUITE                 
+22:02:06 INFO  ==============================================
+22:02:06 INFO  >>> Verifying ParaBank is accessible...
+22:02:06 INFO  [OK] ParaBank accessible - URL: https://parabank.parasoft.com/parabank/index.htm;jsessionid=A6CD0405F3874BECBDCECADB039E1757
+22:02:06 INFO  ----------------------------------------------
+22:02:06 INFO  >>> TEST-6: Register link navigates correctly
+22:02:07 INFO  [PASS] Register link navigated to - 'https://parabank.parasoft.com/parabank/register.htm'
+22:02:07 INFO  [PASS] testRegisterLinkNavigates
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:06 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidLogin" classname="com.parabank.ui.LoginPositiveTest" time="0.845">
+    <system-out><![CDATA[22:02:07 INFO  [PASS] testRegisterLinkNavigates
+22:02:07 INFO  >>> Browser closed
+22:02:07 INFO  ==============================================
+22:02:07 INFO    Test Suite Complete
+22:02:07 INFO    Passed:  6
+22:02:07 INFO    Failed:  0
+22:02:07 INFO    Skipped: 0
+22:02:07 INFO    Report saved to: test-output/reports/
+22:02:07 INFO  ==============================================
+22:02:07 INFO  ==============================================
+22:02:07 INFO    Extent Report initialized
+22:02:07 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:02:07 INFO  ==============================================
+22:02:07 INFO  >>> Browser opened - chrome
+22:02:07 INFO  ==============================================
+22:02:07 INFO         LOGIN POSITIVE TEST SUITE             
+22:02:07 INFO  ==============================================
+22:02:07 INFO  >>> Verifying ParaBank is accessible...
+22:02:08 INFO  [OK] ParaBank accessible
+22:02:08 INFO  ----------------------------------------------
+22:02:08 INFO  >>> TEST-1: Valid login
+22:02:08 INFO    Credentials: username='john' password='***'
+22:02:09 INFO  [PASS] Login successful - URL: https://parabank.parasoft.com/parabank/overview.htm
+22:02:09 INFO  [PASS] testValidLogin
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testLogout" classname="com.parabank.ui.LoginPositiveTest" time="0.954">
+    <system-out><![CDATA[22:02:09 INFO  [PASS] testValidLogin
+22:02:09 INFO  >>> Browser closed
+22:02:09 INFO  >>> Browser opened - chrome
+22:02:09 INFO  ==============================================
+22:02:09 INFO         LOGIN POSITIVE TEST SUITE             
+22:02:09 INFO  ==============================================
+22:02:09 INFO  >>> Verifying ParaBank is accessible...
+22:02:10 INFO  [OK] ParaBank accessible
+22:02:10 INFO  ----------------------------------------------
+22:02:10 INFO  >>> TEST-2: User can log out
+22:02:11 INFO  [PASS] Logout successful - redirected to: https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC
+22:02:11 INFO  [PASS] testLogout
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:09 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testLoginAfterLogout" classname="com.parabank.ui.LoginPositiveTest" time="1.294">
+    <system-out><![CDATA[22:02:11 INFO  [PASS] testLogout
+22:02:11 INFO  >>> Browser closed
+22:02:11 INFO  >>> Browser opened - chrome
+22:02:11 INFO  ==============================================
+22:02:11 INFO         LOGIN POSITIVE TEST SUITE             
+22:02:11 INFO  ==============================================
+22:02:11 INFO  >>> Verifying ParaBank is accessible...
+22:02:12 INFO  [OK] ParaBank accessible
+22:02:12 INFO  ----------------------------------------------
+22:02:12 INFO  >>> TEST-3: User can re-login after logout
+22:02:13 INFO  [PASS] Re-login successful
+22:02:13 INFO  [PASS] testLoginAfterLogout
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:11 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:11 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyCredentials[, demo, Empty username](1)" classname="com.parabank.ui.LoginNegativeTest" time="0.92">
+    <system-out><![CDATA[22:02:13 INFO  [PASS] testLoginAfterLogout
+22:02:13 INFO  >>> Browser closed
+22:02:13 INFO  ==============================================
+22:02:13 INFO    Test Suite Complete
+22:02:13 INFO    Passed:  3
+22:02:13 INFO    Failed:  0
+22:02:13 INFO    Skipped: 0
+22:02:13 INFO    Report saved to: test-output/reports/
+22:02:13 INFO  ==============================================
+22:02:13 INFO  ==============================================
+22:02:13 INFO    Extent Report initialized
+22:02:13 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:02:13 INFO  ==============================================
+22:02:13 INFO  ==============================================
+22:02:13 INFO        LOGIN NEGATIVE TEST SUITE              
+22:02:13 INFO  ==============================================
+22:02:13 INFO  >>> BUG-003 STATUS: FIXED as of April 2026
+22:02:13 INFO  >>> Invalid credentials now correctly rejected
+22:02:13 INFO  ==============================================
+22:02:14 INFO  >>> Browser opened - chrome
+22:02:14 INFO  ----------------------------------------------
+22:02:14 INFO  >>> TEST: Empty credentials - 'Empty username'
+22:02:14 INFO    Input: username='(empty)' password='***'
+22:02:15 INFO    [OK] Empty credentials correctly rejected
+22:02:15 INFO  [PASS] Empty credential scenario: 'Empty username'
+22:02:15 INFO  [PASS] testEmptyCredentials
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:14 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:14 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyCredentials[john, , Empty password](2)" classname="com.parabank.ui.LoginNegativeTest" time="0.983">
+    <system-out><![CDATA[22:02:15 INFO  [PASS] testEmptyCredentials
+22:02:15 INFO  >>> Browser closed
+22:02:15 INFO  >>> Browser opened - chrome
+22:02:15 INFO  ----------------------------------------------
+22:02:15 INFO  >>> TEST: Empty credentials - 'Empty password'
+22:02:15 INFO    Input: username='john' password='(empty)'
+22:02:16 INFO    [OK] Empty credentials correctly rejected
+22:02:16 INFO  [PASS] Empty credential scenario: 'Empty password'
+22:02:16 INFO  [PASS] testEmptyCredentials
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyCredentials[, , Both fields empty](3)" classname="com.parabank.ui.LoginNegativeTest" time="0.875">
+    <system-out><![CDATA[22:02:16 INFO  [PASS] testEmptyCredentials
+22:02:17 INFO  >>> Browser closed
+22:02:17 INFO  >>> Browser opened - chrome
+22:02:17 INFO  ----------------------------------------------
+22:02:17 INFO  >>> TEST: Empty credentials - 'Both fields empty'
+22:02:17 INFO    Input: username='(empty)' password='(empty)'
+22:02:18 INFO    [OK] Empty credentials correctly rejected
+22:02:18 INFO  [PASS] Empty credential scenario: 'Both fields empty'
+22:02:18 INFO  [PASS] testEmptyCredentials
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidCredentials[wrongUser, wrongPass, Invalid username and password](1)" classname="com.parabank.ui.LoginNegativeTest" time="0.719">
+    <system-out><![CDATA[22:02:18 INFO  [PASS] testEmptyCredentials
+22:02:18 INFO  >>> Browser closed
+22:02:19 INFO  >>> Browser opened - chrome
+22:02:19 INFO  ----------------------------------------------
+22:02:19 INFO  >>> TEST: Invalid credentials - 'Invalid username and password'
+22:02:19 INFO    Input: username='wrongUser' password='***'
+22:02:19 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/index.htm
+22:02:19 INFO  [PASS] Invalid credentials correctly rejected: 'Invalid username and password'
+22:02:19 INFO  [PASS] testInvalidCredentials
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidCredentials[wrong, demo, Wrong username valid password](2)" classname="com.parabank.ui.LoginNegativeTest" time="0.98">
+    <system-out><![CDATA[22:02:19 INFO  [PASS] testInvalidCredentials
+22:02:19 INFO  >>> Browser closed
+22:02:20 INFO  >>> Browser opened - chrome
+22:02:20 INFO  ----------------------------------------------
+22:02:20 INFO  >>> TEST: Invalid credentials - 'Wrong username valid password'
+22:02:20 INFO    Input: username='wrong' password='***'
+22:02:21 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=CB66A77A477C63FA897F4D0881EE0030
+22:02:21 INFO  [PASS] Invalid credentials correctly rejected: 'Wrong username valid password'
+22:02:21 INFO  [PASS] testInvalidCredentials
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:20 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:20 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidCredentials[john, wrong, Valid username wrong password](3)" classname="com.parabank.ui.LoginNegativeTest" time="0.938">
+    <system-out><![CDATA[22:02:21 INFO  [PASS] testInvalidCredentials
+22:02:21 INFO  >>> Browser closed
+22:02:22 INFO  >>> Browser opened - chrome
+22:02:22 INFO  ----------------------------------------------
+22:02:22 INFO  >>> TEST: Invalid credentials - 'Valid username wrong password'
+22:02:22 INFO    Input: username='john' password='***'
+22:02:22 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=91856221DC431DD7EAB61C7812BD5926
+22:02:22 INFO  [PASS] Invalid credentials correctly rejected: 'Valid username wrong password'
+22:02:22 INFO  [PASS] testInvalidCredentials
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:22 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:22 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryInputs[john doe, demo, Username with spaces](1)" classname="com.parabank.ui.LoginNegativeTest" time="1.011">
+    <system-out><![CDATA[22:02:22 INFO  [PASS] testInvalidCredentials
+22:02:23 INFO  >>> Browser closed
+22:02:23 INFO  >>> Browser opened - chrome
+22:02:23 INFO  ----------------------------------------------
+22:02:23 INFO  >>> TEST: Boundary input - 'Username with spaces'
+22:02:23 INFO    Input length: username=8 chars password=4 chars
+22:02:24 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=8F4CB42B6C06184799F9D9EBCF4F7104
+22:02:24 INFO  [DOCUMENTED] Boundary behavior for: 'Username with spaces' — REJECTED
+22:02:24 INFO  [PASS] testBoundaryInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryInputs[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, demo, Very long username (100 chars)](2)" classname="com.parabank.ui.LoginNegativeTest" time="0.932">
+    <system-out><![CDATA[22:02:24 INFO  [PASS] testBoundaryInputs
+22:02:24 INFO  >>> Browser closed
+22:02:25 INFO  >>> Browser opened - chrome
+22:02:25 INFO  ----------------------------------------------
+22:02:25 INFO  >>> TEST: Boundary input - 'Very long username (100 chars)'
+22:02:25 INFO    Input length: username=100 chars password=4 chars
+22:02:26 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=A9C3CC20AEB31AD6DABAFC21B2532FD5
+22:02:26 INFO  [DOCUMENTED] Boundary behavior for: 'Very long username (100 chars)' — REJECTED
+22:02:26 INFO  [PASS] testBoundaryInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:25 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryInputs[john, pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp, Very long password (100 chars)](3)" classname="com.parabank.ui.LoginNegativeTest" time="1.002">
+    <system-out><![CDATA[22:02:26 INFO  [PASS] testBoundaryInputs
+22:02:26 INFO  >>> Browser closed
+22:02:26 INFO  >>> Browser opened - chrome
+22:02:26 INFO  ----------------------------------------------
+22:02:26 INFO  >>> TEST: Boundary input - 'Very long password (100 chars)'
+22:02:26 INFO    Input length: username=4 chars password=100 chars
+22:02:27 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=5163DFBCBE5F85603D83C231819B4C81
+22:02:27 INFO  [DOCUMENTED] Boundary behavior for: 'Very long password (100 chars)' — REJECTED
+22:02:27 INFO  [PASS] testBoundaryInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryInputs[JOHN, demo, Uppercase username](4)" classname="com.parabank.ui.LoginNegativeTest" time="1.084">
+    <system-out><![CDATA[22:02:27 INFO  [PASS] testBoundaryInputs
+22:02:27 INFO  >>> Browser closed
+22:02:28 INFO  >>> Browser opened - chrome
+22:02:28 INFO  ----------------------------------------------
+22:02:28 INFO  >>> TEST: Boundary input - 'Uppercase username'
+22:02:28 INFO    Input length: username=4 chars password=4 chars
+22:02:29 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=637DAB944C751A8FFB1F206FF766BB18
+22:02:29 INFO  [DOCUMENTED] Boundary behavior for: 'Uppercase username' — REJECTED
+22:02:29 INFO  [PASS] testBoundaryInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:28 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:28 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryInputs[john123!, demo, Username with special chars](5)" classname="com.parabank.ui.LoginNegativeTest" time="0.77">
+    <system-out><![CDATA[22:02:29 INFO  [PASS] testBoundaryInputs
+22:02:29 INFO  >>> Browser closed
+22:02:30 INFO  >>> Browser opened - chrome
+22:02:30 INFO  ----------------------------------------------
+22:02:30 INFO  >>> TEST: Boundary input - 'Username with special chars'
+22:02:30 INFO    Input length: username=8 chars password=4 chars
+22:02:30 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/index.htm
+22:02:30 INFO  [DOCUMENTED] Boundary behavior for: 'Username with special chars' — REJECTED
+22:02:30 INFO  [PASS] testBoundaryInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:30 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryInputs[   , demo, Whitespace only username](6)" classname="com.parabank.ui.LoginNegativeTest" time="0.987">
+    <system-out><![CDATA[22:02:30 INFO  [PASS] testBoundaryInputs
+22:02:30 INFO  >>> Browser closed
+22:02:31 INFO  >>> Browser opened - chrome
+22:02:31 INFO  ----------------------------------------------
+22:02:31 INFO  >>> TEST: Boundary input - 'Whitespace only username'
+22:02:31 INFO    Input length: username=3 chars password=4 chars
+22:02:32 INFO    Result: Login rejected (expected) | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=42371320A28CF43779E46349628769F6
+22:02:32 INFO  [DOCUMENTED] Boundary behavior for: 'Whitespace only username' — REJECTED
+22:02:32 INFO  [PASS] testBoundaryInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testAuthenticationBypassBug" classname="com.parabank.ui.LoginNegativeTest" time="0.718">
+    <system-out><![CDATA[22:02:32 INFO  [PASS] testBoundaryInputs
+22:02:32 INFO  >>> Browser closed
+22:02:33 INFO  >>> Browser opened - chrome
+22:02:33 INFO  ----------------------------------------------
+22:02:33 INFO  >>> TEST: BUG-003 Fix Verification
+22:02:33 INFO    PURPOSE: Verify authentication bypass is FIXED
+22:02:33 WARN    If this test FAILS — BUG-003 has returned!
+22:02:33 INFO    Attempting login with random credentials:
+22:02:33 INFO    Username: 'randomuser_1776913353127'
+22:02:33 INFO    Password: 'randompass_1776913353127'
+22:02:33 INFO    Authentication result: SECURE (fix is working)
+22:02:33 INFO    URL after attempt: 'https://parabank.parasoft.com/parabank/index.htm'
+22:02:33 INFO    [OK] BUG-003 fix is working correctly
+22:02:33 INFO    [OK] Random credentials correctly rejected
+22:02:33 INFO  [PASS] BUG-003 fix verified — authentication is secure
+22:02:33 INFO  [PASS] testAuthenticationBypassBug
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:33 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testSecurityInputs[&apos; OR &apos;1&apos;=&apos;1, demo, SQL injection username](1)" classname="com.parabank.ui.LoginSecurityTest" time="0.742">
+    <system-out><![CDATA[22:02:33 INFO  [PASS] testAuthenticationBypassBug
+22:02:33 INFO  >>> Browser closed
+22:02:33 INFO  ==============================================
+22:02:33 INFO    Test Suite Complete
+22:02:33 INFO    Passed:  13
+22:02:33 INFO    Failed:  0
+22:02:33 INFO    Skipped: 0
+22:02:33 INFO    Report saved to: test-output/reports/
+22:02:33 INFO  ==============================================
+22:02:33 INFO  ==============================================
+22:02:33 INFO    Extent Report initialized
+22:02:33 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:02:33 INFO  ==============================================
+22:02:33 WARN  ==============================================
+22:02:33 WARN        LOGIN SECURITY TEST SUITE              
+22:02:33 WARN  ==============================================
+22:02:33 WARN  !! BUG-003 NOTICE: Authentication Bypass
+22:02:33 WARN  !! BUG-004 NOTICE: Session Not Invalidated
+22:02:33 WARN  Tests below document actual security behavior.
+22:02:33 WARN  ==============================================
+22:02:34 INFO  >>> Browser opened - chrome
+22:02:34 INFO  ----------------------------------------------
+22:02:34 INFO  >>> TEST: Security attack - scenario: 'SQL injection username'
+22:02:35 WARN    Expected: Attack rejected, error displayed
+22:02:35 WARN    Actual:   Login SUCCEEDED (BUG-003) | URL: https://parabank.parasoft.com/parabank/index.htm
+22:02:35 WARN    !! BUG-003 CONFIRMED: 'SQL injection username' accepted!
+22:02:35 WARN    !! Severity: CRITICAL
+22:02:35 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'SQL injection username'
+22:02:35 INFO  [PASS] testSecurityInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testSecurityInputs[john, &apos; OR &apos;1&apos;=&apos;1, SQL injection password](2)" classname="com.parabank.ui.LoginSecurityTest" time="0.75">
+    <system-out><![CDATA[22:02:35 INFO  [PASS] testSecurityInputs
+22:02:35 INFO  >>> Browser closed
+22:02:35 INFO  >>> Browser opened - chrome
+22:02:35 INFO  ----------------------------------------------
+22:02:35 INFO  >>> TEST: Security attack - scenario: 'SQL injection password'
+22:02:36 WARN    Expected: Attack rejected, error displayed
+22:02:36 WARN    Actual:   Login SUCCEEDED (BUG-003) | URL: https://parabank.parasoft.com/parabank/index.htm
+22:02:36 WARN    !! BUG-003 CONFIRMED: 'SQL injection password' accepted!
+22:02:36 WARN    !! Severity: CRITICAL
+22:02:36 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'SQL injection password'
+22:02:36 INFO  [PASS] testSecurityInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:35 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:35 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testSecurityInputs[!@#$%^&amp;*(), demo, Special characters](3)" classname="com.parabank.ui.LoginSecurityTest" time="0.92">
+    <system-out><![CDATA[22:02:36 INFO  [PASS] testSecurityInputs
+22:02:36 INFO  >>> Browser closed
+22:02:37 INFO  >>> Browser opened - chrome
+22:02:37 INFO  ----------------------------------------------
+22:02:37 INFO  >>> TEST: Security attack - scenario: 'Special characters'
+22:02:38 WARN    Expected: Attack rejected, error displayed
+22:02:38 WARN    Actual:   Login rejected | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=B7DA57D0629195C1EF9D7432DB902B73
+22:02:38 INFO    [OK] Attack correctly rejected
+22:02:38 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'Special characters'
+22:02:38 INFO  [PASS] testSecurityInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:37 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:37 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testSecurityInputs[&lt;script&gt;alert(&apos;xss&apos;)&lt;/script&gt;, demo, XSS attempt](4)" classname="com.parabank.ui.LoginSecurityTest" time="0.805">
+    <system-out><![CDATA[22:02:38 INFO  [PASS] testSecurityInputs
+22:02:38 INFO  >>> Browser closed
+22:02:38 INFO  >>> Browser opened - chrome
+22:02:38 INFO  ----------------------------------------------
+22:02:38 INFO  >>> TEST: Security attack - scenario: 'XSS attempt'
+22:02:39 WARN    Expected: Attack rejected, error displayed
+22:02:39 WARN    Actual:   Login SUCCEEDED (BUG-003) | URL: https://parabank.parasoft.com/parabank/index.htm
+22:02:39 WARN    !! BUG-003 CONFIRMED: 'XSS attempt' accepted!
+22:02:39 WARN    !! Severity: CRITICAL
+22:02:39 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'XSS attempt'
+22:02:39 INFO  [PASS] testSecurityInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:38 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testSecurityInputs[1=1; DROP TABLE users;--, demo, SQL drop table](5)" classname="com.parabank.ui.LoginSecurityTest" time="1.028">
+    <system-out><![CDATA[22:02:39 INFO  [PASS] testSecurityInputs
+22:02:39 INFO  >>> Browser closed
+22:02:40 INFO  >>> Browser opened - chrome
+22:02:40 INFO  ----------------------------------------------
+22:02:40 INFO  >>> TEST: Security attack - scenario: 'SQL drop table'
+22:02:41 WARN    Expected: Attack rejected, error displayed
+22:02:41 WARN    Actual:   Login rejected | URL: https://parabank.parasoft.com/parabank/login.htm;jsessionid=7E4206AC346CAF9943F4E6DBE34E7AEA
+22:02:41 INFO    [OK] Attack correctly rejected
+22:02:41 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'SQL drop table'
+22:02:41 INFO  [PASS] testSecurityInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testSecurityInputs[../../../etc/passwd, demo, Path traversal](6)" classname="com.parabank.ui.LoginSecurityTest" time="0.723">
+    <system-out><![CDATA[22:02:41 INFO  [PASS] testSecurityInputs
+22:02:41 INFO  >>> Browser closed
+22:02:41 INFO  >>> Browser opened - chrome
+22:02:41 INFO  ----------------------------------------------
+22:02:41 INFO  >>> TEST: Security attack - scenario: 'Path traversal'
+22:02:42 WARN    Expected: Attack rejected, error displayed
+22:02:42 WARN    Actual:   Login SUCCEEDED (BUG-003) | URL: https://parabank.parasoft.com/parabank/index.htm
+22:02:42 WARN    !! BUG-003 CONFIRMED: 'Path traversal' accepted!
+22:02:42 WARN    !! Severity: CRITICAL
+22:02:42 INFO  [DOCUMENTED] BUG-003 behavior recorded for: 'Path traversal'
+22:02:42 INFO  [PASS] testSecurityInputs
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBackButtonAfterLogout" classname="com.parabank.ui.LoginSecurityTest" time="1.266">
+    <system-out><![CDATA[22:02:42 INFO  [PASS] testSecurityInputs
+22:02:42 INFO  >>> Browser closed
+22:02:42 INFO  >>> Browser opened - chrome
+22:02:42 INFO  ----------------------------------------------
+22:02:42 INFO  >>> TEST: BUG-004 Session Management Verification
+22:02:42 WARN    Testing known session management vulnerability
+22:02:44 INFO    Logged out - pressing browser back button...
+22:02:44 INFO    URL after back button: 'https://parabank.parasoft.com/parabank/overview.htm'
+22:02:44 WARN    ==========================================
+22:02:44 WARN    BUG-004 CONFIRMED: Session not invalidated
+22:02:44 WARN    Back button after logout shows account page
+22:02:44 WARN    Severity: HIGH
+22:02:44 WARN    Impact: Anyone can access account after
+22:02:44 WARN    user walks away from computer
+22:02:44 WARN    Recommendation: Implement proper server-side
+22:02:44 WARN    session invalidation on logout
+22:02:44 WARN    ==========================================
+22:02:44 INFO  [PASS] BUG-004 confirmed and documented
+22:02:44 INFO  [PASS] testBackButtonAfterLogout
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:42 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:42 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testForgotLoginLinkWorks" classname="com.parabank.ui.LoginSecurityTest" time="0.852">
+    <system-out><![CDATA[22:02:44 INFO  [PASS] testBackButtonAfterLogout
+22:02:44 INFO  >>> Browser closed
+22:02:44 INFO  >>> Browser opened - chrome
+22:02:44 INFO  ----------------------------------------------
+22:02:44 INFO  >>> TEST: Forgot login info link works
+22:02:45 INFO    Navigated to: 'https://parabank.parasoft.com/parabank/lookup.htm;jsessionid=B4BAEA21E7C92C778687ED5961590E6D'
+22:02:45 INFO  [PASS] Forgot login link works correctly
+22:02:45 INFO  [PASS] testForgotLoginLinkWorks
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:44 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:44 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferPageLoads" classname="com.parabank.ui.TransferFundsTest" time="0.16">
+    <system-out><![CDATA[22:02:45 INFO  [PASS] testForgotLoginLinkWorks
+22:02:45 INFO  >>> Browser closed
+22:02:45 INFO  ==============================================
+22:02:45 INFO    Test Suite Complete
+22:02:45 INFO    Passed:  8
+22:02:45 INFO    Failed:  0
+22:02:45 INFO    Skipped: 0
+22:02:45 INFO    Report saved to: test-output/reports/
+22:02:45 INFO  ==============================================
+22:02:45 INFO  ==============================================
+22:02:45 INFO    Extent Report initialized
+22:02:45 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:02:45 INFO  ==============================================
+22:02:46 INFO  >>> Browser opened - chrome
+22:02:46 INFO  ==============================================
+22:02:46 INFO        TRANSFER FUNDS TEST SUITE              
+22:02:46 INFO  ==============================================
+22:02:46 INFO  >>> Setting up: logging in before test...
+22:02:47 INFO  [OK] Setup complete - accounts: 12
+22:02:47 INFO  ----------------------------------------------
+22:02:47 INFO  >>> TEST: Transfer page loads successfully
+22:02:47 INFO  [PASS] Transfer page loaded - URL: https://parabank.parasoft.com/parabank/transfer.htm
+22:02:47 INFO  [PASS] testTransferPageLoads
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferFormElementsExist" classname="com.parabank.ui.TransferFundsTest" time="0.2">
+    <system-out><![CDATA[22:02:47 INFO  [PASS] testTransferPageLoads
+22:02:47 INFO  >>> Browser closed
+22:02:48 INFO  >>> Browser opened - chrome
+22:02:48 INFO  ==============================================
+22:02:48 INFO        TRANSFER FUNDS TEST SUITE              
+22:02:48 INFO  ==============================================
+22:02:48 INFO  >>> Setting up: logging in before test...
+22:02:49 INFO  [OK] Setup complete - accounts: 12
+22:02:49 INFO  ----------------------------------------------
+22:02:49 INFO  >>> TEST: Transfer form elements are visible
+22:02:49 INFO    [OK] Amount field: VISIBLE
+22:02:49 INFO    [OK] From account dropdown: VISIBLE
+22:02:49 INFO    [OK] To account dropdown: VISIBLE
+22:02:49 INFO    [OK] Transfer button: VISIBLE
+22:02:49 INFO  [PASS] All form elements visible
+22:02:49 INFO  [PASS] testTransferFormElementsExist
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferAccessibleFromMenu" classname="com.parabank.ui.TransferFundsTest" time="0.142">
+    <system-out><![CDATA[22:02:49 INFO  [PASS] testTransferFormElementsExist
+22:02:49 INFO  >>> Browser closed
+22:02:50 INFO  >>> Browser opened - chrome
+22:02:50 INFO  ==============================================
+22:02:50 INFO        TRANSFER FUNDS TEST SUITE              
+22:02:50 INFO  ==============================================
+22:02:50 INFO  >>> Setting up: logging in before test...
+22:02:51 INFO  [OK] Setup complete - accounts: 12
+22:02:51 INFO  ----------------------------------------------
+22:02:51 INFO  >>> TEST: Transfer accessible from navigation menu
+22:02:51 INFO  [PASS] Transfer accessible from menu - URL: https://parabank.parasoft.com/parabank/transfer.htm
+22:02:51 INFO  [PASS] testTransferAccessibleFromMenu
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidTransfer" classname="com.parabank.ui.TransferFundsTest" time="1.425">
+    <system-out><![CDATA[22:02:51 INFO  [PASS] testTransferAccessibleFromMenu
+22:02:51 INFO  >>> Browser closed
+22:02:52 INFO  >>> Browser opened - chrome
+22:02:52 INFO  ==============================================
+22:02:52 INFO        TRANSFER FUNDS TEST SUITE              
+22:02:52 INFO  ==============================================
+22:02:52 INFO  >>> Setting up: logging in before test...
+22:02:53 INFO  [OK] Setup complete - accounts: 12
+22:02:53 INFO  ----------------------------------------------
+22:02:53 INFO  >>> TEST: Valid transfer of $100
+22:02:54 INFO    Transfer result: 'Transfer Funds'
+22:02:54 INFO  [PASS] Transfer completed successfully
+22:02:54 INFO  [PASS] testValidTransfer
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:52 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:52 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferResultMessage" classname="com.parabank.ui.TransferFundsTest" time="0.275">
+    <system-out><![CDATA[22:02:54 INFO  [PASS] testValidTransfer
+22:02:54 INFO  >>> Browser closed
+22:02:55 INFO  >>> Browser opened - chrome
+22:02:55 INFO  ==============================================
+22:02:55 INFO        TRANSFER FUNDS TEST SUITE              
+22:02:55 INFO  ==============================================
+22:02:55 INFO  >>> Setting up: logging in before test...
+22:02:56 INFO  [OK] Setup complete - accounts: 12
+22:02:56 INFO  ----------------------------------------------
+22:02:56 INFO  >>> TEST: Transfer result message is correct
+22:02:57 INFO    Result message: 'Transfer Funds'
+22:02:57 INFO    Transfer successful: true
+22:02:57 INFO  [PASS] Transfer result message is correct
+22:02:57 INFO  [PASS] testTransferResultMessage
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBalanceUpdatesAfterTransfer" classname="com.parabank.ui.TransferFundsTest" time="0.45">
+    <system-out><![CDATA[22:02:57 INFO  [PASS] testTransferResultMessage
+22:02:57 INFO  >>> Browser closed
+22:02:57 INFO  >>> Browser opened - chrome
+22:02:57 INFO  ==============================================
+22:02:57 INFO        TRANSFER FUNDS TEST SUITE              
+22:02:57 INFO  ==============================================
+22:02:57 INFO  >>> Setting up: logging in before test...
+22:02:58 INFO  [OK] Setup complete - accounts: 12
+22:02:58 INFO  ----------------------------------------------
+22:02:58 INFO  >>> TEST: Balance updates after transfer
+22:02:59 INFO    Transfer complete - navigating to overview...
+22:02:59 INFO  [PASS] Balance verified - accounts still accessible
+22:02:59 INFO  [PASS] testBalanceUpdatesAfterTransfer
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:57 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferResponseTime" classname="com.parabank.ui.TransferFundsTest" time="0.252">
+    <system-out><![CDATA[22:02:59 INFO  [PASS] testBalanceUpdatesAfterTransfer
+22:02:59 INFO  >>> Browser closed
+22:02:59 INFO  >>> Browser opened - chrome
+22:02:59 INFO  ==============================================
+22:02:59 INFO        TRANSFER FUNDS TEST SUITE              
+22:02:59 INFO  ==============================================
+22:02:59 INFO  >>> Setting up: logging in before test...
+22:03:01 INFO  [OK] Setup complete - accounts: 12
+22:03:01 INFO  ----------------------------------------------
+22:03:01 INFO  >>> TEST: Transfer response time within 5 seconds
+22:03:01 INFO    Starting transfer timer...
+22:03:01 INFO    Transfer response time: 44ms (limit: 5000ms)
+22:03:01 INFO  [PASS] Transfer completed in 44ms - within limit
+22:03:01 INFO  [PASS] testTransferResponseTime
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:02:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:02:59 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidAmounts[100, Standard amount](1)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.365">
+    <system-out><![CDATA[22:03:01 INFO  [PASS] testTransferResponseTime
+22:03:01 INFO  >>> Browser closed
+22:03:01 INFO  ==============================================
+22:03:01 INFO    Test Suite Complete
+22:03:01 INFO    Passed:  7
+22:03:01 INFO    Failed:  0
+22:03:01 INFO    Skipped: 0
+22:03:01 INFO    Report saved to: test-output/reports/
+22:03:01 INFO  ==============================================
+22:03:01 INFO  ==============================================
+22:03:01 INFO    Extent Report initialized
+22:03:01 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:03:01 INFO  ==============================================
+22:03:01 INFO  >>> Browser opened - chrome
+22:03:01 INFO  ==============================================
+22:03:01 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:01 INFO  ==============================================
+22:03:01 INFO  >>> Setting up: logging in before test...
+22:03:03 INFO  [OK] Setup complete - accounts: 12
+22:03:03 INFO  ----------------------------------------------
+22:03:03 INFO  >>> TEST: Valid amount - 'Standard amount'
+22:03:03 INFO    Amount: 100
+22:03:03 INFO    Transfer result: SUCCESS
+22:03:03 INFO  [PASS] Valid amount transferred: Standard amount
+22:03:03 INFO  [PASS] testValidAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:01 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:01 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidAmounts[50.50, Decimal amount](2)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.366">
+    <system-out><![CDATA[22:03:03 INFO  [PASS] testValidAmounts
+22:03:03 INFO  >>> Browser closed
+22:03:04 INFO  >>> Browser opened - chrome
+22:03:04 INFO  ==============================================
+22:03:04 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:04 INFO  ==============================================
+22:03:04 INFO  >>> Setting up: logging in before test...
+22:03:05 INFO  [OK] Setup complete - accounts: 12
+22:03:05 INFO  ----------------------------------------------
+22:03:05 INFO  >>> TEST: Valid amount - 'Decimal amount'
+22:03:05 INFO    Amount: 50.50
+22:03:05 INFO    Transfer result: SUCCESS
+22:03:05 INFO  [PASS] Valid amount transferred: Decimal amount
+22:03:05 INFO  [PASS] testValidAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:03 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidAmounts[1, Minimum valid amount](3)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.359">
+    <system-out><![CDATA[22:03:05 INFO  [PASS] testValidAmounts
+22:03:05 INFO  >>> Browser closed
+22:03:06 INFO  >>> Browser opened - chrome
+22:03:06 INFO  ==============================================
+22:03:06 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:06 INFO  ==============================================
+22:03:06 INFO  >>> Setting up: logging in before test...
+22:03:07 INFO  [OK] Setup complete - accounts: 12
+22:03:07 INFO  ----------------------------------------------
+22:03:07 INFO  >>> TEST: Valid amount - 'Minimum valid amount'
+22:03:07 INFO    Amount: 1
+22:03:07 INFO    Transfer result: SUCCESS
+22:03:07 INFO  [PASS] Valid amount transferred: Minimum valid amount
+22:03:07 INFO  [PASS] testValidAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:06 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidAmounts[500, Large valid amount](4)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.365">
+    <system-out><![CDATA[22:03:07 INFO  [PASS] testValidAmounts
+22:03:07 INFO  >>> Browser closed
+22:03:08 INFO  >>> Browser opened - chrome
+22:03:08 INFO  ==============================================
+22:03:08 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:08 INFO  ==============================================
+22:03:08 INFO  >>> Setting up: logging in before test...
+22:03:09 INFO  [OK] Setup complete - accounts: 12
+22:03:09 INFO  ----------------------------------------------
+22:03:09 INFO  >>> TEST: Valid amount - 'Large valid amount'
+22:03:09 INFO    Amount: 500
+22:03:09 INFO    Transfer result: SUCCESS
+22:03:09 INFO  [PASS] Valid amount transferred: Large valid amount
+22:03:09 INFO  [PASS] testValidAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:08 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[0, Zero amount](1)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.26">
+    <system-out><![CDATA[22:03:09 INFO  [PASS] testValidAmounts
+22:03:09 INFO  >>> Browser closed
+22:03:10 INFO  >>> Browser opened - chrome
+22:03:10 INFO  ==============================================
+22:03:10 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:10 INFO  ==============================================
+22:03:10 INFO  >>> Setting up: logging in before test...
+22:03:11 INFO  [OK] Setup complete - accounts: 12
+22:03:11 INFO  ----------------------------------------------
+22:03:11 INFO  >>> TEST: Invalid amount - 'Zero amount'
+22:03:11 INFO    Amount: '0'
+22:03:11 WARN    Expected: Transfer rejected with error
+22:03:11 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+22:03:11 WARN    !! BUG-005: 'Zero amount' was accepted!
+22:03:11 WARN    !! Amount '0' should be rejected
+22:03:11 WARN    !! Severity: Medium
+22:03:11 INFO  [DOCUMENTED] BUG-005 behavior for: 'Zero amount'
+22:03:11 INFO  [PASS] testInvalidTransferAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:10 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:10 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[-100, Negative amount](2)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.257">
+    <system-out><![CDATA[22:03:11 INFO  [PASS] testInvalidTransferAmounts
+22:03:11 INFO  >>> Browser closed
+22:03:12 INFO  >>> Browser opened - chrome
+22:03:12 INFO  ==============================================
+22:03:12 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:12 INFO  ==============================================
+22:03:12 INFO  >>> Setting up: logging in before test...
+22:03:13 INFO  [OK] Setup complete - accounts: 12
+22:03:13 INFO  ----------------------------------------------
+22:03:13 INFO  >>> TEST: Invalid amount - 'Negative amount'
+22:03:13 INFO    Amount: '-100'
+22:03:13 WARN    Expected: Transfer rejected with error
+22:03:13 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+22:03:13 WARN    !! BUG-005: 'Negative amount' was accepted!
+22:03:13 WARN    !! Amount '-100' should be rejected
+22:03:13 WARN    !! Severity: Medium
+22:03:13 INFO  [DOCUMENTED] BUG-005 behavior for: 'Negative amount'
+22:03:13 INFO  [PASS] testInvalidTransferAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:12 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:12 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[abc, Letters instead of numbers](3)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.257">
+    <system-out><![CDATA[22:03:13 INFO  [PASS] testInvalidTransferAmounts
+22:03:13 INFO  >>> Browser closed
+22:03:14 INFO  >>> Browser opened - chrome
+22:03:14 INFO  ==============================================
+22:03:14 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:14 INFO  ==============================================
+22:03:14 INFO  >>> Setting up: logging in before test...
+22:03:15 INFO  [OK] Setup complete - accounts: 12
+22:03:15 INFO  ----------------------------------------------
+22:03:15 INFO  >>> TEST: Invalid amount - 'Letters instead of numbers'
+22:03:15 INFO    Amount: 'abc'
+22:03:15 WARN    Expected: Transfer rejected with error
+22:03:15 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+22:03:15 WARN    !! BUG-005: 'Letters instead of numbers' was accepted!
+22:03:15 WARN    !! Amount 'abc' should be rejected
+22:03:15 WARN    !! Severity: Medium
+22:03:15 INFO  [DOCUMENTED] BUG-005 behavior for: 'Letters instead of numbers'
+22:03:15 INFO  [PASS] testInvalidTransferAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:14 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:14 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[, Empty amount](4)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.252">
+    <system-out><![CDATA[22:03:15 INFO  [PASS] testInvalidTransferAmounts
+22:03:15 INFO  >>> Browser closed
+22:03:16 INFO  >>> Browser opened - chrome
+22:03:16 INFO  ==============================================
+22:03:16 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:16 INFO  ==============================================
+22:03:16 INFO  >>> Setting up: logging in before test...
+22:03:17 INFO  [OK] Setup complete - accounts: 12
+22:03:17 INFO  ----------------------------------------------
+22:03:17 INFO  >>> TEST: Invalid amount - 'Empty amount'
+22:03:17 INFO    Amount: ''
+22:03:17 WARN    Expected: Transfer rejected with error
+22:03:17 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+22:03:17 WARN    !! BUG-005: 'Empty amount' was accepted!
+22:03:17 WARN    !! Amount '' should be rejected
+22:03:17 WARN    !! Severity: Medium
+22:03:17 INFO  [DOCUMENTED] BUG-005 behavior for: 'Empty amount'
+22:03:17 INFO  [PASS] testInvalidTransferAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:16 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:16 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[!@#$, Special characters](5)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.257">
+    <system-out><![CDATA[22:03:17 INFO  [PASS] testInvalidTransferAmounts
+22:03:17 INFO  >>> Browser closed
+22:03:18 INFO  >>> Browser opened - chrome
+22:03:18 INFO  ==============================================
+22:03:18 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:18 INFO  ==============================================
+22:03:18 INFO  >>> Setting up: logging in before test...
+22:03:19 INFO  [OK] Setup complete - accounts: 12
+22:03:19 INFO  ----------------------------------------------
+22:03:19 INFO  >>> TEST: Invalid amount - 'Special characters'
+22:03:19 INFO    Amount: '!@#$'
+22:03:19 WARN    Expected: Transfer rejected with error
+22:03:19 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+22:03:19 WARN    !! BUG-005: 'Special characters' was accepted!
+22:03:19 WARN    !! Amount '!@#$' should be rejected
+22:03:19 WARN    !! Severity: Medium
+22:03:19 INFO  [DOCUMENTED] BUG-005 behavior for: 'Special characters'
+22:03:19 INFO  [PASS] testInvalidTransferAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:18 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:18 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[99999999, Amount exceeding balance](6)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.252">
+    <system-out><![CDATA[22:03:19 INFO  [PASS] testInvalidTransferAmounts
+22:03:20 INFO  >>> Browser closed
+22:03:20 INFO  >>> Browser opened - chrome
+22:03:20 INFO  ==============================================
+22:03:20 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:20 INFO  ==============================================
+22:03:20 INFO  >>> Setting up: logging in before test...
+22:03:21 INFO  [OK] Setup complete - accounts: 12
+22:03:21 INFO  ----------------------------------------------
+22:03:21 INFO  >>> TEST: Invalid amount - 'Amount exceeding balance'
+22:03:21 INFO    Amount: '99999999'
+22:03:21 WARN    Expected: Transfer rejected with error
+22:03:21 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+22:03:21 WARN    !! BUG-005: 'Amount exceeding balance' was accepted!
+22:03:21 WARN    !! Amount '99999999' should be rejected
+22:03:21 WARN    !! Severity: Medium
+22:03:21 INFO  [DOCUMENTED] BUG-005 behavior for: 'Amount exceeding balance'
+22:03:21 INFO  [PASS] testInvalidTransferAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:20 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:20 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[   , Whitespace only](7)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.288">
+    <system-out><![CDATA[22:03:21 INFO  [PASS] testInvalidTransferAmounts
+22:03:22 INFO  >>> Browser closed
+22:03:22 INFO  >>> Browser opened - chrome
+22:03:22 INFO  ==============================================
+22:03:22 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:22 INFO  ==============================================
+22:03:22 INFO  >>> Setting up: logging in before test...
+22:03:23 INFO  [OK] Setup complete - accounts: 12
+22:03:23 INFO  ----------------------------------------------
+22:03:23 INFO  >>> TEST: Invalid amount - 'Whitespace only'
+22:03:23 INFO    Amount: '   '
+22:03:23 WARN    Expected: Transfer rejected with error
+22:03:23 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+22:03:23 WARN    !! BUG-005: 'Whitespace only' was accepted!
+22:03:23 WARN    !! Amount '   ' should be rejected
+22:03:23 WARN    !! Severity: Medium
+22:03:23 INFO  [DOCUMENTED] BUG-005 behavior for: 'Whitespace only'
+22:03:23 INFO  [PASS] testInvalidTransferAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:22 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:22 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[0.01, Minimum cent](1)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.251">
+    <system-out><![CDATA[22:03:23 INFO  [PASS] testInvalidTransferAmounts
+22:03:24 INFO  >>> Browser closed
+22:03:24 INFO  >>> Browser opened - chrome
+22:03:24 INFO  ==============================================
+22:03:24 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:24 INFO  ==============================================
+22:03:24 INFO  >>> Setting up: logging in before test...
+22:03:25 INFO  [OK] Setup complete - accounts: 12
+22:03:25 INFO  ----------------------------------------------
+22:03:25 INFO  >>> TEST: Boundary amount - 'Minimum cent'
+22:03:25 INFO    Amount: 0.01
+22:03:25 INFO    Result: SUCCESS | Amount: 0.01
+22:03:25 INFO  [DOCUMENTED] Boundary behavior for: 'Minimum cent' — ACCEPTED
+22:03:25 INFO  [PASS] testBoundaryAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:24 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:24 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[0.99, Just under a dollar](2)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.249">
+    <system-out><![CDATA[22:03:25 INFO  [PASS] testBoundaryAmounts
+22:03:26 INFO  >>> Browser closed
+22:03:26 INFO  >>> Browser opened - chrome
+22:03:26 INFO  ==============================================
+22:03:26 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:26 INFO  ==============================================
+22:03:26 INFO  >>> Setting up: logging in before test...
+22:03:27 INFO  [OK] Setup complete - accounts: 12
+22:03:27 INFO  ----------------------------------------------
+22:03:27 INFO  >>> TEST: Boundary amount - 'Just under a dollar'
+22:03:27 INFO    Amount: 0.99
+22:03:28 INFO    Result: SUCCESS | Amount: 0.99
+22:03:28 INFO  [DOCUMENTED] Boundary behavior for: 'Just under a dollar' — ACCEPTED
+22:03:28 INFO  [PASS] testBoundaryAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[1.00, Exactly one dollar](3)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.264">
+    <system-out><![CDATA[22:03:28 INFO  [PASS] testBoundaryAmounts
+22:03:28 INFO  >>> Browser closed
+22:03:28 INFO  >>> Browser opened - chrome
+22:03:28 INFO  ==============================================
+22:03:28 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:28 INFO  ==============================================
+22:03:28 INFO  >>> Setting up: logging in before test...
+22:03:29 INFO  [OK] Setup complete - accounts: 12
+22:03:29 INFO  ----------------------------------------------
+22:03:29 INFO  >>> TEST: Boundary amount - 'Exactly one dollar'
+22:03:29 INFO    Amount: 1.00
+22:03:30 INFO    Result: SUCCESS | Amount: 1.00
+22:03:30 INFO  [DOCUMENTED] Boundary behavior for: 'Exactly one dollar' — ACCEPTED
+22:03:30 INFO  [PASS] testBoundaryAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:28 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:28 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[100.00, Standard with cents](4)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.266">
+    <system-out><![CDATA[22:03:30 INFO  [PASS] testBoundaryAmounts
+22:03:30 INFO  >>> Browser closed
+22:03:30 INFO  >>> Browser opened - chrome
+22:03:30 INFO  ==============================================
+22:03:30 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:30 INFO  ==============================================
+22:03:30 INFO  >>> Setting up: logging in before test...
+22:03:32 INFO  [OK] Setup complete - accounts: 12
+22:03:32 INFO  ----------------------------------------------
+22:03:32 INFO  >>> TEST: Boundary amount - 'Standard with cents'
+22:03:32 INFO    Amount: 100.00
+22:03:32 INFO    Result: SUCCESS | Amount: 100.00
+22:03:32 INFO  [DOCUMENTED] Boundary behavior for: 'Standard with cents' — ACCEPTED
+22:03:32 INFO  [PASS] testBoundaryAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:30 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[999.99, Large with cents](5)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.246">
+    <system-out><![CDATA[22:03:32 INFO  [PASS] testBoundaryAmounts
+22:03:32 INFO  >>> Browser closed
+22:03:32 INFO  >>> Browser opened - chrome
+22:03:32 INFO  ==============================================
+22:03:32 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:32 INFO  ==============================================
+22:03:32 INFO  >>> Setting up: logging in before test...
+22:03:34 INFO  [OK] Setup complete - accounts: 12
+22:03:34 INFO  ----------------------------------------------
+22:03:34 INFO  >>> TEST: Boundary amount - 'Large with cents'
+22:03:34 INFO    Amount: 999.99
+22:03:34 INFO    Result: SUCCESS | Amount: 999.99
+22:03:34 INFO  [DOCUMENTED] Boundary behavior for: 'Large with cents' — ACCEPTED
+22:03:34 INFO  [PASS] testBoundaryAmounts
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:32 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testErrorMessageContent" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.277">
+    <system-out><![CDATA[22:03:34 INFO  [PASS] testBoundaryAmounts
+22:03:34 INFO  >>> Browser closed
+22:03:34 INFO  >>> Browser opened - chrome
+22:03:34 INFO  ==============================================
+22:03:34 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:34 INFO  ==============================================
+22:03:34 INFO  >>> Setting up: logging in before test...
+22:03:36 INFO  [OK] Setup complete - accounts: 12
+22:03:36 INFO  ----------------------------------------------
+22:03:36 INFO  >>> TEST: Error message content for invalid input
+22:03:36 WARN    NOTE: ParaBank may not show error for invalid amounts
+22:03:36 WARN    This documents actual behavior (BUG-005)
+22:03:36 INFO    Error shown: true
+22:03:36 INFO    Transfer completed: true
+22:03:36 INFO    [OK] Error correctly displayed for zero amount
+22:03:36 INFO  [DOCUMENTED] Error message behavior recorded
+22:03:36 INFO  [PASS] testErrorMessageContent
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[100.1, One decimal place](1)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.353">
+    <system-out><![CDATA[22:03:36 INFO  [PASS] testErrorMessageContent
+22:03:36 INFO  >>> Browser closed
+22:03:37 INFO  >>> Browser opened - chrome
+22:03:37 INFO  ==============================================
+22:03:37 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:37 INFO  ==============================================
+22:03:37 INFO  >>> Setting up: logging in before test...
+22:03:38 INFO  [OK] Setup complete - accounts: 12
+22:03:38 INFO  ----------------------------------------------
+22:03:38 INFO  >>> TEST: Decimal precision - 'One decimal place'
+22:03:38 INFO    Amount: 100.1
+22:03:38 INFO    Result: ACCEPTED | Amount: 100.1
+22:03:38 INFO  [DOCUMENTED] Decimal behavior for 'One decimal place': ACCEPTED
+22:03:38 INFO  [PASS] testDecimalPrecision
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[100.12, Two decimal places](2)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.388">
+    <system-out><![CDATA[22:03:38 INFO  [PASS] testDecimalPrecision
+22:03:38 INFO  >>> Browser closed
+22:03:39 INFO  >>> Browser opened - chrome
+22:03:39 INFO  ==============================================
+22:03:39 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:39 INFO  ==============================================
+22:03:39 INFO  >>> Setting up: logging in before test...
+22:03:40 INFO  [OK] Setup complete - accounts: 12
+22:03:40 INFO  ----------------------------------------------
+22:03:40 INFO  >>> TEST: Decimal precision - 'Two decimal places'
+22:03:40 INFO    Amount: 100.12
+22:03:40 INFO    Result: ACCEPTED | Amount: 100.12
+22:03:40 INFO  [DOCUMENTED] Decimal behavior for 'Two decimal places': ACCEPTED
+22:03:40 INFO  [PASS] testDecimalPrecision
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:39 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:39 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[100.123, Three decimal places](3)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.371">
+    <system-out><![CDATA[22:03:40 INFO  [PASS] testDecimalPrecision
+22:03:40 INFO  >>> Browser closed
+22:03:41 INFO  >>> Browser opened - chrome
+22:03:41 INFO  ==============================================
+22:03:41 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:41 INFO  ==============================================
+22:03:41 INFO  >>> Setting up: logging in before test...
+22:03:42 INFO  [OK] Setup complete - accounts: 12
+22:03:42 INFO  ----------------------------------------------
+22:03:42 INFO  >>> TEST: Decimal precision - 'Three decimal places'
+22:03:42 INFO    Amount: 100.123
+22:03:42 INFO    Result: ACCEPTED | Amount: 100.123
+22:03:42 INFO  [DOCUMENTED] Decimal behavior for 'Three decimal places': ACCEPTED
+22:03:42 INFO  [PASS] testDecimalPrecision
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[100.00, Explicit zero cents](4)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.353">
+    <system-out><![CDATA[22:03:42 INFO  [PASS] testDecimalPrecision
+22:03:42 INFO  >>> Browser closed
+22:03:43 INFO  >>> Browser opened - chrome
+22:03:43 INFO  ==============================================
+22:03:43 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:43 INFO  ==============================================
+22:03:43 INFO  >>> Setting up: logging in before test...
+22:03:44 INFO  [OK] Setup complete - accounts: 12
+22:03:44 INFO  ----------------------------------------------
+22:03:44 INFO  >>> TEST: Decimal precision - 'Explicit zero cents'
+22:03:44 INFO    Amount: 100.00
+22:03:44 INFO    Result: ACCEPTED | Amount: 100.00
+22:03:45 INFO  [DOCUMENTED] Decimal behavior for 'Explicit zero cents': ACCEPTED
+22:03:45 INFO  [PASS] testDecimalPrecision
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[.50, No leading zero](5)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.366">
+    <system-out><![CDATA[22:03:45 INFO  [PASS] testDecimalPrecision
+22:03:45 INFO  >>> Browser closed
+22:03:45 INFO  >>> Browser opened - chrome
+22:03:45 INFO  ==============================================
+22:03:45 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:45 INFO  ==============================================
+22:03:45 INFO  >>> Setting up: logging in before test...
+22:03:46 INFO  [OK] Setup complete - accounts: 12
+22:03:46 INFO  ----------------------------------------------
+22:03:46 INFO  >>> TEST: Decimal precision - 'No leading zero'
+22:03:46 INFO    Amount: .50
+22:03:47 INFO    Result: ACCEPTED | Amount: .50
+22:03:47 INFO  [DOCUMENTED] Decimal behavior for 'No leading zero': ACCEPTED
+22:03:47 INFO  [PASS] testDecimalPrecision
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:45 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:45 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[0.001, Very small decimal](6)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.36">
+    <system-out><![CDATA[22:03:47 INFO  [PASS] testDecimalPrecision
+22:03:47 INFO  >>> Browser closed
+22:03:47 INFO  >>> Browser opened - chrome
+22:03:47 INFO  ==============================================
+22:03:47 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:47 INFO  ==============================================
+22:03:47 INFO  >>> Setting up: logging in before test...
+22:03:48 INFO  [OK] Setup complete - accounts: 12
+22:03:48 INFO  ----------------------------------------------
+22:03:48 INFO  >>> TEST: Decimal precision - 'Very small decimal'
+22:03:48 INFO    Amount: 0.001
+22:03:49 INFO    Result: ACCEPTED | Amount: 0.001
+22:03:49 INFO  [DOCUMENTED] Decimal behavior for 'Very small decimal': ACCEPTED
+22:03:49 INFO  [PASS] testDecimalPrecision
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:47 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferToSameAccount" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.38">
+    <system-out><![CDATA[22:03:49 INFO  [PASS] testDecimalPrecision
+22:03:49 INFO  >>> Browser closed
+22:03:49 INFO  >>> Browser opened - chrome
+22:03:49 INFO  ==============================================
+22:03:49 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+22:03:49 INFO  ==============================================
+22:03:49 INFO  >>> Setting up: logging in before test...
+22:03:50 INFO  [OK] Setup complete - accounts: 12
+22:03:50 INFO  ----------------------------------------------
+22:03:50 INFO  >>> TEST: Transfer to same account
+22:03:51 INFO    Attempting transfer to same account: 12345
+22:03:51 INFO    Result: ACCEPTED | Error shown: true
+22:03:51 INFO  [DOCUMENTED] Same account transfer: ACCEPTED (no validation)
+22:03:51 INFO  [PASS] testTransferToSameAccount
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testMaliciousAmountInput[&lt;script&gt;alert(&apos;xss&apos;)&lt;/script&gt;, XSS in amount field](1)" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.278">
+    <system-out><![CDATA[22:03:51 INFO  [PASS] testTransferToSameAccount
+22:03:51 INFO  >>> Browser closed
+22:03:51 INFO  ==============================================
+22:03:51 INFO    Test Suite Complete
+22:03:51 INFO    Passed:  24
+22:03:51 INFO    Failed:  0
+22:03:51 INFO    Skipped: 0
+22:03:51 INFO    Report saved to: test-output/reports/
+22:03:51 INFO  ==============================================
+22:03:51 INFO  ==============================================
+22:03:51 INFO    Extent Report initialized
+22:03:51 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:03:51 INFO  ==============================================
+22:03:51 INFO  >>> Browser opened - chrome
+22:03:51 INFO  ==============================================
+22:03:51 INFO      TRANSFER SECURITY TEST SUITE             
+22:03:51 INFO  ==============================================
+22:03:51 INFO  >>> Setting up: logging in...
+22:03:52 INFO  [OK] Setup complete
+22:03:52 INFO  ----------------------------------------------
+22:03:52 INFO  >>> TEST: Malicious amount - scenario: 'XSS in amount field'
+22:03:52 INFO    Input: '<script>alert('xss')</script>'
+22:03:52 INFO    NOTE: Testing ALL input fields - attackers probe
+22:03:52 INFO    every field, not just username/password
+22:03:53 INFO    Transfer rejected: false
+22:03:53 INFO    System stable: true
+22:03:53 INFO    XSS not in page source: true
+22:03:53 WARN    !! BUG-005: 'XSS in amount field' was accepted in amount field!
+22:03:53 WARN    !! Severity: Medium
+22:03:53 INFO  [DOCUMENTED] BUG-005 behavior for: 'XSS in amount field'
+22:03:53 INFO  [PASS] testMaliciousAmountInput
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testMaliciousAmountInput[&apos; OR &apos;1&apos;=&apos;1, SQL injection in amount](2)" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.269">
+    <system-out><![CDATA[22:03:53 INFO  [PASS] testMaliciousAmountInput
+22:03:53 INFO  >>> Browser closed
+22:03:53 INFO  >>> Browser opened - chrome
+22:03:53 INFO  ==============================================
+22:03:53 INFO      TRANSFER SECURITY TEST SUITE             
+22:03:53 INFO  ==============================================
+22:03:53 INFO  >>> Setting up: logging in...
+22:03:54 INFO  [OK] Setup complete
+22:03:54 INFO  ----------------------------------------------
+22:03:54 INFO  >>> TEST: Malicious amount - scenario: 'SQL injection in amount'
+22:03:54 INFO    Input: '' OR '1'='1'
+22:03:54 INFO    NOTE: Testing ALL input fields - attackers probe
+22:03:54 INFO    every field, not just username/password
+22:03:55 INFO    Transfer rejected: false
+22:03:55 INFO    System stable: true
+22:03:55 INFO    XSS not in page source: true
+22:03:55 WARN    !! BUG-005: 'SQL injection in amount' was accepted in amount field!
+22:03:55 WARN    !! Severity: Medium
+22:03:55 INFO  [DOCUMENTED] BUG-005 behavior for: 'SQL injection in amount'
+22:03:55 INFO  [PASS] testMaliciousAmountInput
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:53 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:53 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testMaliciousAmountInput[100; DROP TABLE accounts;, SQL drop table attempt](3)" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.265">
+    <system-out><![CDATA[22:03:55 INFO  [PASS] testMaliciousAmountInput
+22:03:55 INFO  >>> Browser closed
+22:03:55 INFO  >>> Browser opened - chrome
+22:03:55 INFO  ==============================================
+22:03:55 INFO      TRANSFER SECURITY TEST SUITE             
+22:03:55 INFO  ==============================================
+22:03:55 INFO  >>> Setting up: logging in...
+22:03:57 INFO  [OK] Setup complete
+22:03:57 INFO  ----------------------------------------------
+22:03:57 INFO  >>> TEST: Malicious amount - scenario: 'SQL drop table attempt'
+22:03:57 INFO    Input: '100; DROP TABLE accounts;'
+22:03:57 INFO    NOTE: Testing ALL input fields - attackers probe
+22:03:57 INFO    every field, not just username/password
+22:03:57 INFO    Transfer rejected: false
+22:03:57 INFO    System stable: true
+22:03:57 INFO    XSS not in page source: true
+22:03:57 WARN    !! BUG-005: 'SQL drop table attempt' was accepted in amount field!
+22:03:57 WARN    !! Severity: Medium
+22:03:57 INFO  [DOCUMENTED] BUG-005 behavior for: 'SQL drop table attempt'
+22:03:57 INFO  [PASS] testMaliciousAmountInput
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testMaliciousAmountInput[../../../etc/passwd, Path traversal attempt](4)" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.247">
+    <system-out><![CDATA[22:03:57 INFO  [PASS] testMaliciousAmountInput
+22:03:57 INFO  >>> Browser closed
+22:03:57 INFO  >>> Browser opened - chrome
+22:03:57 INFO  ==============================================
+22:03:57 INFO      TRANSFER SECURITY TEST SUITE             
+22:03:57 INFO  ==============================================
+22:03:57 INFO  >>> Setting up: logging in...
+22:03:58 INFO  [OK] Setup complete
+22:03:58 INFO  ----------------------------------------------
+22:03:58 INFO  >>> TEST: Malicious amount - scenario: 'Path traversal attempt'
+22:03:58 INFO    Input: '../../../etc/passwd'
+22:03:58 INFO    NOTE: Testing ALL input fields - attackers probe
+22:03:58 INFO    every field, not just username/password
+22:03:59 INFO    Transfer rejected: false
+22:03:59 INFO    System stable: true
+22:03:59 INFO    XSS not in page source: true
+22:03:59 WARN    !! BUG-005: 'Path traversal attempt' was accepted in amount field!
+22:03:59 WARN    !! Severity: Medium
+22:03:59 INFO  [DOCUMENTED] BUG-005 behavior for: 'Path traversal attempt'
+22:03:59 INFO  [PASS] testMaliciousAmountInput
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:57 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testMaliciousAmountInput[${7*7}, Template injection attempt](5)" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.283">
+    <system-out><![CDATA[22:03:59 INFO  [PASS] testMaliciousAmountInput
+22:03:59 INFO  >>> Browser closed
+22:03:59 INFO  >>> Browser opened - chrome
+22:03:59 INFO  ==============================================
+22:03:59 INFO      TRANSFER SECURITY TEST SUITE             
+22:03:59 INFO  ==============================================
+22:03:59 INFO  >>> Setting up: logging in...
+22:04:00 INFO  [OK] Setup complete
+22:04:00 INFO  ----------------------------------------------
+22:04:00 INFO  >>> TEST: Malicious amount - scenario: 'Template injection attempt'
+22:04:00 INFO    Input: '${7*7}'
+22:04:00 INFO    NOTE: Testing ALL input fields - attackers probe
+22:04:00 INFO    every field, not just username/password
+22:04:01 INFO    Transfer rejected: false
+22:04:01 INFO    System stable: true
+22:04:01 INFO    XSS not in page source: true
+22:04:01 WARN    !! BUG-005: 'Template injection attempt' was accepted in amount field!
+22:04:01 WARN    !! Severity: Medium
+22:04:01 INFO  [DOCUMENTED] BUG-005 behavior for: 'Template injection attempt'
+22:04:01 INFO  [PASS] testMaliciousAmountInput
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:03:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:03:59 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferWithExpiredSession" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.383">
+    <system-out><![CDATA[22:04:01 INFO  [PASS] testMaliciousAmountInput
+22:04:01 INFO  >>> Browser closed
+22:04:01 INFO  >>> Browser opened - chrome
+22:04:01 INFO  ==============================================
+22:04:01 INFO      TRANSFER SECURITY TEST SUITE             
+22:04:01 INFO  ==============================================
+22:04:01 INFO  >>> Setting up: logging in...
+22:04:02 INFO  [OK] Setup complete
+22:04:02 INFO  ----------------------------------------------
+22:04:02 INFO  >>> TEST: Expired session cannot complete transfer
+22:04:02 INFO    Simulating user walking away from computer
+22:04:02 INFO    Session expires - another person tries to transfer
+22:04:02 INFO    Clearing session cookies to simulate expiry...
+22:04:02 INFO    [OK] Cookies cleared - session expired
+22:04:02 INFO    Attempting transfer without valid session...
+22:04:03 INFO    URL after expired session attempt: 'https://parabank.parasoft.com/parabank/transfer.htm'
+22:04:03 INFO  [PASS] Expired session cannot complete transfer
+22:04:03 INFO  [PASS] testTransferWithExpiredSession
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:04:01 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:01 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testAmountNotInUrl" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.223">
+    <system-out><![CDATA[22:04:03 INFO  [PASS] testTransferWithExpiredSession
+22:04:03 INFO  >>> Browser closed
+22:04:03 INFO  >>> Browser opened - chrome
+22:04:03 INFO  ==============================================
+22:04:03 INFO      TRANSFER SECURITY TEST SUITE             
+22:04:03 INFO  ==============================================
+22:04:03 INFO  >>> Setting up: logging in...
+22:04:05 INFO  [OK] Setup complete
+22:04:05 INFO  ----------------------------------------------
+22:04:05 INFO  >>> TEST: Amount not exposed in URL
+22:04:05 INFO    Sensitive financial data should never appear in URL
+22:04:05 INFO    URLs are logged in server logs and browser history
+22:04:05 INFO    URL after transfer: 'https://parabank.parasoft.com/parabank/transfer.htm'
+22:04:05 INFO    Amount '100' in URL: false
+22:04:05 INFO  [PASS] Amount not exposed in URL - data is secure
+22:04:05 INFO  [PASS] testAmountNotInUrl
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:04:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:03 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testCsrfProtection" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.16">
+    <system-out><![CDATA[22:04:05 INFO  [PASS] testAmountNotInUrl
+22:04:05 INFO  >>> Browser closed
+22:04:05 INFO  >>> Browser opened - chrome
+22:04:05 INFO  ==============================================
+22:04:05 INFO      TRANSFER SECURITY TEST SUITE             
+22:04:05 INFO  ==============================================
+22:04:05 INFO  >>> Setting up: logging in...
+22:04:06 INFO  [OK] Setup complete
+22:04:06 INFO  ----------------------------------------------
+22:04:06 INFO  >>> TEST: CSRF token verification
+22:04:06 INFO    CSRF tokens prevent unauthorized form submissions
+22:04:06 INFO    from malicious external websites
+22:04:07 INFO    CSRF token detected: false
+22:04:07 WARN    [WARN] CSRF token NOT detected - potential vulnerability
+22:04:07 WARN      Recommendation: Implement CSRF tokens on all forms
+22:04:07 INFO    Security status: REVIEW NEEDED
+22:04:07 INFO  [PASS] testCsrfProtection
+22:04:07 INFO  [PASS] testCsrfProtection
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:04:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferAuditTrail" classname="com.parabank.ui.TransferFundsSecurityTest" time="0.357">
+    <system-out><![CDATA[22:04:07 INFO  [PASS] testCsrfProtection
+22:04:07 INFO  >>> Browser closed
+22:04:07 INFO  >>> Browser opened - chrome
+22:04:07 INFO  ==============================================
+22:04:07 INFO      TRANSFER SECURITY TEST SUITE             
+22:04:07 INFO  ==============================================
+22:04:07 INFO  >>> Setting up: logging in...
+22:04:08 INFO  [OK] Setup complete
+22:04:08 INFO  ----------------------------------------------
+22:04:08 INFO  >>> TEST: Transfer audit trail verification
+22:04:08 INFO    In regulated environments every transaction must
+22:04:08 INFO    be recorded for compliance and audit purposes
+22:04:08 INFO    Transfer recorded in system: true
+22:04:08 INFO    Transfer complete - verifying audit trail...
+22:04:09 INFO  [PASS] Transfer audit trail verified
+22:04:09 INFO  [PASS] testTransferAuditTrail
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:04:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testRapidSequentialTransfers" classname="com.parabank.ui.TransferFundsConcurrencyTest" time="32.922">
+    <system-out><![CDATA[22:04:09 INFO  [PASS] testTransferAuditTrail
+22:04:09 INFO  >>> Browser closed
+22:04:09 INFO  ==============================================
+22:04:09 INFO    Test Suite Complete
+22:04:09 INFO    Passed:  9
+22:04:09 INFO    Failed:  0
+22:04:09 INFO    Skipped: 0
+22:04:09 INFO    Report saved to: test-output/reports/
+22:04:09 INFO  ==============================================
+22:04:09 INFO  ==============================================
+22:04:09 INFO    Extent Report initialized
+22:04:09 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:04:09 INFO  ==============================================
+22:04:09 INFO  >>> Browser opened - chrome
+22:04:09 INFO  ==============================================
+22:04:09 INFO      TRANSFER CONCURRENCY TEST SUITE          
+22:04:09 INFO  ==============================================
+22:04:09 INFO  >>> Setting up: logging in...
+22:04:11 INFO  [OK] Setup complete
+22:04:11 INFO  ----------------------------------------------
+22:04:11 INFO  >>> TEST: 3 rapid sequential transfers
+22:04:11 INFO    --- Transfer 1 of 3 ---
+22:04:21 INFO    [OK] Transfer 1 - SUCCESS
+22:04:22 INFO    --- Transfer 2 of 3 ---
+22:04:32 INFO    [OK] Transfer 2 - SUCCESS
+22:04:33 INFO    --- Transfer 3 of 3 ---
+22:04:43 INFO    [OK] Transfer 3 - SUCCESS
+22:04:44 INFO    Results: 3 success | 0 rejected | 0 undefined
+22:04:44 INFO  [PASS] All 3 sequential transfers handled correctly
+22:04:44 INFO  [PASS] testRapidSequentialTransfers
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:04:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:09 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testConcurrentTransfers" classname="com.parabank.ui.TransferFundsConcurrencyTest" time="3.327">
+    <system-out><![CDATA[22:04:44 INFO  [PASS] testRapidSequentialTransfers
+22:04:45 INFO  >>> Browser closed
+22:04:46 INFO  >>> Browser opened - chrome
+22:04:46 INFO  ==============================================
+22:04:46 INFO      TRANSFER CONCURRENCY TEST SUITE          
+22:04:46 INFO  ==============================================
+22:04:46 INFO  >>> Setting up: logging in...
+22:04:47 INFO  [OK] Setup complete
+22:04:47 INFO  ----------------------------------------------
+22:04:47 INFO  >>> TEST: 3 concurrent simultaneous transfers
+22:04:47 INFO    NOTE: Based on real concurrency bug in blockchain
+22:04:47 INFO    payment system — race condition risked fund loss
+22:04:47 INFO    Starting all 3 threads simultaneously...
+22:04:47 INFO    [Thread 3] Starting...
+22:04:47 INFO    [Thread 1] Starting...
+22:04:47 INFO    [Thread 2] Starting...
+22:04:50 INFO    [Thread 2] Stale element — page navigated during concurrent access (expected in multi-thread)
+22:04:50 INFO    [Thread 3] Stale element — page navigated during concurrent access (expected in multi-thread)
+22:04:50 INFO    [Thread 1] Stale element — page navigated during concurrent access (expected in multi-thread)
+22:04:50 INFO    All threads completed - verifying results...
+22:04:50 INFO    [Thread 1] Final: HANDLED | Handled — stale element during navigation
+22:04:50 INFO    [Thread 2] Final: HANDLED | Handled — stale element during navigation
+22:04:50 INFO    [Thread 3] Final: HANDLED | Handled — stale element during navigation
+22:04:50 INFO  [PASS] All 3 concurrent transfers handled
+22:04:50 INFO  [PASS] testConcurrentTransfers
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:04:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 22, 2026 10:04:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 22, 2026 10:04:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 22, 2026 10:04:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testStressTransfers" classname="com.parabank.ui.TransferFundsConcurrencyTest" time="3.369">
+    <system-out><![CDATA[22:04:50 INFO  [PASS] testConcurrentTransfers
+22:04:50 INFO  >>> Browser closed
+22:04:51 INFO  >>> Browser opened - chrome
+22:04:51 INFO  ==============================================
+22:04:51 INFO      TRANSFER CONCURRENCY TEST SUITE          
+22:04:51 INFO  ==============================================
+22:04:51 INFO  >>> Setting up: logging in...
+22:04:52 INFO  [OK] Setup complete
+22:04:52 INFO  ----------------------------------------------
+22:04:52 INFO  >>> TEST: Stress test - 5 rapid transfers
+22:04:52 INFO    --- Stress transfer 1 of 5 ---
+22:04:52 INFO    [OK] Transfer 1 - SUCCESS
+22:04:53 INFO    --- Stress transfer 2 of 5 ---
+22:04:53 INFO    [OK] Transfer 2 - SUCCESS
+22:04:53 INFO    --- Stress transfer 3 of 5 ---
+22:04:54 INFO    [OK] Transfer 3 - SUCCESS
+22:04:54 INFO    --- Stress transfer 4 of 5 ---
+22:04:54 INFO    [OK] Transfer 4 - SUCCESS
+22:04:55 INFO    --- Stress transfer 5 of 5 ---
+22:04:55 INFO    [OK] Transfer 5 - SUCCESS
+22:04:55 INFO    Stress results:
+22:04:55 INFO    SUCCESS:   5/5
+22:04:55 INFO    REJECTED:  0/5
+22:04:55 INFO    UNDEFINED: 0/5
+22:04:55 INFO  [PASS] Stress test - 0 undefined states
+22:04:55 INFO  [PASS] testStressTransfers
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:04:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDoubleClickTransferPrevention" classname="com.parabank.ui.TransferFundsConcurrencyTest" time="0.255">
+    <system-out><![CDATA[22:04:55 INFO  [PASS] testStressTransfers
+22:04:55 INFO  >>> Browser closed
+22:04:56 INFO  >>> Browser opened - chrome
+22:04:56 INFO  ==============================================
+22:04:56 INFO      TRANSFER CONCURRENCY TEST SUITE          
+22:04:56 INFO  ==============================================
+22:04:56 INFO  >>> Setting up: logging in...
+22:04:57 INFO  [OK] Setup complete
+22:04:57 INFO  ----------------------------------------------
+22:04:57 INFO  >>> TEST: Double-click transfer prevention
+22:04:57 INFO    Simulating impatient user clicking Transfer twice
+22:04:57 INFO    First click - initiating transfer...
+22:04:57 INFO    Second click - attempting duplicate...
+22:04:57 INFO    Second click accepted by UI
+22:04:57 INFO  [PASS] Double-click handled gracefully - URL: https://parabank.parasoft.com/parabank/transfer.htm
+22:04:57 INFO  [PASS] testDoubleClickTransferPrevention
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 10:04:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 10:04:56 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidAuthentication" classname="com.parabank.api.AccountApiTest" time="0.92">
+    <system-out><![CDATA[22:04:57 INFO  [PASS] testDoubleClickTransferPrevention
+22:04:57 INFO  >>> Browser closed
+22:04:57 INFO  ==============================================
+22:04:57 INFO    Test Suite Complete
+22:04:57 INFO    Passed:  4
+22:04:57 INFO    Failed:  0
+22:04:57 INFO    Skipped: 0
+22:04:57 INFO    Report saved to: test-output/reports/
+22:04:57 INFO  ==============================================
+22:04:57 INFO  ==============================================
+22:04:57 INFO    Extent Report initialized
+22:04:57 INFO    Report path: test-output/reports/ParaBankTestReport.html
+22:04:57 INFO  ==============================================
+22:04:58 INFO  ==============================================
+22:04:58 INFO           API TEST SUITE STARTING             
+22:04:58 INFO  ==============================================
+22:04:58 INFO  >>> Base URI: https://parabank.parasoft.com/parabank/services/bank
+22:04:58 INFO  >>> Format: XML (ParaBank default)
+22:04:58 INFO  >>> Customer ID: 12212
+22:04:58 INFO  ----------------------------------------------
+22:04:58 INFO  >>> TEST: Valid authentication
+22:04:58 INFO    Credentials: username='john' password='***'
+22:04:58 INFO    Status: 200
+22:04:58 INFO    Response preview: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId
+22:04:58 INFO  [PASS] Valid authentication returned 200
+22:04:58 INFO  [PASS] testValidAuthentication
+]]></system-out>
+  </testcase>
+  <testcase name="testUnauthorizedAccess" classname="com.parabank.api.AccountApiTest" time="0.226">
+    <system-out><![CDATA[22:04:58 INFO  ----------------------------------------------
+22:04:58 INFO  >>> TEST: Unauthorized access (no credentials)
+22:04:58 WARN    NOTE: ParaBank API may not require authentication
+22:04:58 WARN    This documents actual behavior — BUG-006
+22:04:59 INFO    Status code: 200
+22:04:59 WARN    !! BUG-006 CONFIRMED: API accessible without credentials
+22:04:59 WARN    !! Expected: 401 or 403
+22:04:59 WARN    !! Actual: 200 OK
+22:04:59 WARN    !! Severity: High
+22:04:59 WARN    !! API endpoint returns data without authentication
+22:04:59 INFO  [DOCUMENTED] API auth behavior: HTTP 200
+22:04:59 INFO  [PASS] testUnauthorizedAccess
+]]></system-out>
+  </testcase>
+  <testcase name="testGetCustomerAccounts" classname="com.parabank.api.AccountApiTest" time="0.454">
+    <system-out><![CDATA[22:04:59 INFO  ----------------------------------------------
+22:04:59 INFO  >>> TEST: GET customer accounts
+22:04:59 INFO    URL: /customers/12212/accounts
+22:04:59 INFO    Status: 200
+22:04:59 INFO    Contains account data: true
+22:04:59 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</balance></account><account><id>12456</id><customerId>12212<
+22:04:59 INFO  [PASS] Customer accounts returned successfully
+22:04:59 INFO  [PASS] testGetCustomerAccounts
+]]></system-out>
+  </testcase>
+  <testcase name="testCustomerAccountsSchema" classname="com.parabank.api.AccountApiTest" time="0.372">
+    <system-out><![CDATA[22:04:59 INFO  ----------------------------------------------
+22:04:59 INFO  >>> TEST: Customer accounts schema validation
+22:05:00 INFO    [OK] <id> field present: true
+22:05:00 INFO    [OK] <type> field present: true
+22:05:00 INFO    [OK] <balance> field present: true
+22:05:00 INFO    [OK] <customerId> field present: true
+22:05:00 INFO  [PASS] Schema validation passed
+22:05:00 INFO  [PASS] testCustomerAccountsSchema
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidCustomerIds[999999999, Non-existent customer ID](1)" classname="com.parabank.api.AccountApiTest" time="0.248">
+    <system-out><![CDATA[22:05:00 INFO  ----------------------------------------------
+22:05:00 INFO  >>> TEST: Invalid customer ID
+22:05:00 INFO    Scenario: 'Non-existent customer ID'
+22:05:00 INFO    Customer ID: '999999999'
+22:05:00 INFO    Status code: 400 (should NOT be 200)
+22:05:00 INFO  [PASS] Invalid customer ID correctly rejected
+22:05:00 INFO  [PASS] testInvalidCustomerIds
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidCustomerIds[0, Zero customer ID](2)" classname="com.parabank.api.AccountApiTest" time="0.382">
+    <system-out><![CDATA[22:05:00 INFO  ----------------------------------------------
+22:05:00 INFO  >>> TEST: Invalid customer ID
+22:05:00 INFO    Scenario: 'Zero customer ID'
+22:05:00 INFO    Customer ID: '0'
+22:05:00 INFO    Status code: 400 (should NOT be 200)
+22:05:00 INFO  [PASS] Invalid customer ID correctly rejected
+22:05:00 INFO  [PASS] testInvalidCustomerIds
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidCustomerIds[-1, Negative customer ID](3)" classname="com.parabank.api.AccountApiTest" time="0.246">
+    <system-out><![CDATA[22:05:00 INFO  ----------------------------------------------
+22:05:00 INFO  >>> TEST: Invalid customer ID
+22:05:00 INFO    Scenario: 'Negative customer ID'
+22:05:00 INFO    Customer ID: '-1'
+22:05:00 INFO    Status code: 400 (should NOT be 200)
+22:05:00 INFO  [PASS] Invalid customer ID correctly rejected
+22:05:00 INFO  [PASS] testInvalidCustomerIds
+]]></system-out>
+  </testcase>
+  <testcase name="testGetAccountById" classname="com.parabank.api.AccountApiTest" time="0.747">
+    <system-out><![CDATA[22:05:00 INFO  ----------------------------------------------
+22:05:00 INFO  >>> TEST: GET account by ID
+22:05:00 INFO    Step 1: Getting accounts list...
+22:05:01 INFO    Step 2: Testing with account ID: '12345'
+22:05:01 INFO    Account response: <?xml version="1.0" encoding="UTF-8" standalone="yes"?><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</ba
+22:05:01 INFO  [PASS] GET account by ID successful
+22:05:01 INFO  [PASS] testGetAccountById
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidAccountIds[999999999, Non-existent account ID](1)" classname="com.parabank.api.AccountApiTest" time="0.416">
+    <system-out><![CDATA[22:05:01 INFO  ----------------------------------------------
+22:05:01 INFO  >>> TEST: Invalid account ID
+22:05:01 INFO    Scenario: 'Non-existent account ID'
+22:05:01 INFO    Account ID: '999999999'
+22:05:02 INFO    Status code: 400 (should NOT be 200)
+22:05:02 INFO  [PASS] Invalid account ID correctly rejected
+22:05:02 INFO  [PASS] testInvalidAccountIds
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidAccountIds[0, Zero account ID](2)" classname="com.parabank.api.AccountApiTest" time="0.228">
+    <system-out><![CDATA[22:05:02 INFO  ----------------------------------------------
+22:05:02 INFO  >>> TEST: Invalid account ID
+22:05:02 INFO    Scenario: 'Zero account ID'
+22:05:02 INFO    Account ID: '0'
+22:05:02 INFO    Status code: 400 (should NOT be 200)
+22:05:02 INFO  [PASS] Invalid account ID correctly rejected
+22:05:02 INFO  [PASS] testInvalidAccountIds
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidAccountIds[-1, Negative account ID](3)" classname="com.parabank.api.AccountApiTest" time="0.222">
+    <system-out><![CDATA[22:05:02 INFO  ----------------------------------------------
+22:05:02 INFO  >>> TEST: Invalid account ID
+22:05:02 INFO    Scenario: 'Negative account ID'
+22:05:02 INFO    Account ID: '-1'
+22:05:02 INFO    Status code: 400 (should NOT be 200)
+22:05:02 INFO  [PASS] Invalid account ID correctly rejected
+22:05:02 INFO  [PASS] testInvalidAccountIds
+]]></system-out>
+  </testcase>
+  <testcase name="testGetAccountTransactions" classname="com.parabank.api.AccountApiTest" time="0.703">
+    <system-out><![CDATA[22:05:02 INFO  ----------------------------------------------
+22:05:02 INFO  >>> TEST: GET account transactions
+22:05:02 INFO    Getting transactions for account: '12345'
+22:05:03 INFO    Status: 200
+22:05:03 INFO    Has transactions: true
+22:05:03 INFO  [PASS] GET transactions returned 200
+22:05:03 INFO  [PASS] testGetAccountTransactions
+]]></system-out>
+  </testcase>
+  <testcase name="testTransactionSchema" classname="com.parabank.api.AccountApiTest" time="0.606">
+    <system-out><![CDATA[22:05:03 INFO  ----------------------------------------------
+22:05:03 INFO  >>> TEST: Transaction schema validation
+22:05:03 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><transactions><transaction><id>12145</id><accountId>12345</accountId><type>Credit</type><date>2025-12-11T00:00:00.000Z</date><amount>300.00</amount><description>C
+22:05:03 INFO    [OK] <id> present: true
+22:05:03 INFO    [OK] <amount> present: true
+22:05:03 INFO    [OK] <type> present: true
+22:05:03 INFO  [PASS] Transaction schema validation passed
+22:05:03 INFO  [PASS] testTransactionSchema
+]]></system-out>
+  </testcase>
+  <testcase name="testApiResponseTime" classname="com.parabank.api.AccountApiTest" time="0.215">
+    <system-out><![CDATA[22:05:03 INFO  ----------------------------------------------
+22:05:03 INFO  >>> TEST: API response time within 3 seconds
+22:05:04 INFO    Response time: 216ms (limit: 3000ms)
+22:05:04 INFO  [PASS] API responded in 216ms - within limit
+22:05:04 INFO  [PASS] testApiResponseTime
+]]></system-out>
+  </testcase>
+  <testcase name="testAccountBalancePresent" classname="com.parabank.api.AccountApiTest" time="0.402">
+    <system-out><![CDATA[22:05:04 INFO  ----------------------------------------------
+22:05:04 INFO  >>> TEST: Account balance is present
+22:05:04 INFO    Balance tag present: true
+22:05:04 INFO    Response: <?xml version="1.0" encoding="UTF-8"?><accounts><account><id>12345</id><customerId>12212</customerId><type>CHECKING</type><balance>-2300.00</balance></account><account><id>12456</id><customerId>12212<
+22:05:04 INFO  [PASS] Account balance is present
+22:05:04 INFO  [PASS] testAccountBalancePresent
+]]></system-out>
+  </testcase>
+  <testcase name="testAccountTypeIsValid" classname="com.parabank.api.AccountApiTest" time="0.214">
+    <system-out><![CDATA[22:05:04 INFO  ----------------------------------------------
+22:05:04 INFO  >>> TEST: Account type is CHECKING or SAVINGS
+22:05:04 INFO    CHECKING type found: true
+22:05:04 INFO    SAVINGS type found: true
+22:05:04 INFO  [PASS] Account type is valid
+22:05:04 INFO  [PASS] testAccountTypeIsValid
+]]></system-out>
+  </testcase>
+</testsuite>

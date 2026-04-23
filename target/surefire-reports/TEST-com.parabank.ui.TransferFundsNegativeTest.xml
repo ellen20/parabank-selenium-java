@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.parabank.ui.TransferFundsNegativeTest" time="51.951" tests="24" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="webdriver.chrome.driver" value="/Users/hujin/.cache/selenium/chromedriver/mac-arm64/147.0.7727.117/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/test-classes:/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/classes:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-java/4.18.1/selenium-java-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-api/4.18.1/selenium-api-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.18.1/selenium-chrome-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.18.1/selenium-chromium-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-json/4.18.1/selenium-json-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.18.1/selenium-manager-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v120/4.18.1/selenium-devtools-v120-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v121/4.18.1/selenium-devtools-v121-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v122/4.18.1/selenium-devtools-v122-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.18.1/selenium-devtools-v85-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.18.1/selenium-edge-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.18.1/selenium-firefox-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-http/4.18.1/selenium-http-4.18.1.jar:/Users/hujin/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.18.1/selenium-ie-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.18.1/selenium-remote-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar:/Users/hujin/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/hujin/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hujin/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/hujin/.m2/repository/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar:/Users/hujin/.m2/repository/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar:/Users/hujin/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/hujin/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.23.1-alpha/opentelemetry-semconv-1.23.1-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api/1.35.0/opentelemetry-api-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-context/1.35.0/opentelemetry-context-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.35.0/opentelemetry-exporter-logging-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.35.0/opentelemetry-sdk-common-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.35.0/opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.35.0/opentelemetry-sdk-extension-autoconfigure-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.35.0-alpha/opentelemetry-api-events-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.35.0/opentelemetry-sdk-trace-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.35.0-alpha/opentelemetry-extension-incubator-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.35.0/opentelemetry-sdk-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.35.0/opentelemetry-sdk-metrics-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.35.0/opentelemetry-sdk-logs-1.35.0.jar:/Users/hujin/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-os/4.18.1/selenium-os-4.18.1.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.18.1/selenium-safari-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-support/4.18.1/selenium-support-4.18.1.jar:/Users/hujin/.m2/repository/io/github/bonigarcia/webdrivermanager/5.7.0/webdrivermanager-5.7.0.jar:/Users/hujin/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/hujin/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java/3.3.5/docker-java-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-core/3.3.5/docker-java-core-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-api/3.3.5/docker-java-api-3.3.5.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.5/docker-java-transport-httpclient5-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport/3.3.5/docker-java-transport-3.3.5.jar:/Users/hujin/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/hujin/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar:/Users/hujin/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/hujin/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/hujin/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hujin/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/hujin/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/hujin/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/hujin/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/hujin/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/hujin/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/hujin/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/hujin/.m2/repository/com/aventstack/extentreports/5.1.1/extentreports-5.1.1.jar:/Users/hujin/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/hujin/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/hujin/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/hujin/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar:/Users/hujin/.m2/repository/com/github/javafaker/javafaker/1.0.2/javafaker-1.0.2.jar:/Users/hujin/.m2/repository/org/yaml/snakeyaml/1.23/snakeyaml-1.23-android.jar:/Users/hujin/.m2/repository/com/github/mifmif/generex/1.0.2/generex-1.0.2.jar:/Users/hujin/.m2/repository/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="America/Chicago"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/25/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire/surefirebooter-20260422212837172_3.jar /Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire 2026-04-22T21-28-37_127-jvmRun1 surefire-20260422212837172_1tmp surefire_0-20260422212837172_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="TransferFundsNegativeTest"/>
+    <property name="surefire.test.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/test-classes:/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/classes:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-java/4.18.1/selenium-java-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-api/4.18.1/selenium-api-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.18.1/selenium-chrome-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.18.1/selenium-chromium-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-json/4.18.1/selenium-json-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.18.1/selenium-manager-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v120/4.18.1/selenium-devtools-v120-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v121/4.18.1/selenium-devtools-v121-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v122/4.18.1/selenium-devtools-v122-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.18.1/selenium-devtools-v85-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.18.1/selenium-edge-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.18.1/selenium-firefox-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-http/4.18.1/selenium-http-4.18.1.jar:/Users/hujin/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.18.1/selenium-ie-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.18.1/selenium-remote-driver-4.18.1.jar:/Users/hujin/.m2/repository/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar:/Users/hujin/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/hujin/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/hujin/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/hujin/.m2/repository/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar:/Users/hujin/.m2/repository/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar:/Users/hujin/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/hujin/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.23.1-alpha/opentelemetry-semconv-1.23.1-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api/1.35.0/opentelemetry-api-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-context/1.35.0/opentelemetry-context-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.35.0/opentelemetry-exporter-logging-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.35.0/opentelemetry-sdk-common-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.35.0/opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.35.0/opentelemetry-sdk-extension-autoconfigure-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.35.0-alpha/opentelemetry-api-events-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.35.0/opentelemetry-sdk-trace-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.35.0-alpha/opentelemetry-extension-incubator-1.35.0-alpha.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.35.0/opentelemetry-sdk-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.35.0/opentelemetry-sdk-metrics-1.35.0.jar:/Users/hujin/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.35.0/opentelemetry-sdk-logs-1.35.0.jar:/Users/hujin/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-os/4.18.1/selenium-os-4.18.1.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.18.1/selenium-safari-driver-4.18.1.jar:/Users/hujin/.m2/repository/org/seleniumhq/selenium/selenium-support/4.18.1/selenium-support-4.18.1.jar:/Users/hujin/.m2/repository/io/github/bonigarcia/webdrivermanager/5.7.0/webdrivermanager-5.7.0.jar:/Users/hujin/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/hujin/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java/3.3.5/docker-java-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-core/3.3.5/docker-java-core-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-api/3.3.5/docker-java-api-3.3.5.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/hujin/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.5/docker-java-transport-httpclient5-3.3.5.jar:/Users/hujin/.m2/repository/com/github/docker-java/docker-java-transport/3.3.5/docker-java-transport-3.3.5.jar:/Users/hujin/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/hujin/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/hujin/.m2/repository/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar:/Users/hujin/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/hujin/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/hujin/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/hujin/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/hujin/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/hujin/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/hujin/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/hujin/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/hujin/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/hujin/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/hujin/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/hujin/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/hujin/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/hujin/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/hujin/.m2/repository/com/aventstack/extentreports/5.1.1/extentreports-5.1.1.jar:/Users/hujin/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/hujin/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/hujin/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/hujin/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar:/Users/hujin/.m2/repository/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar:/Users/hujin/.m2/repository/com/github/javafaker/javafaker/1.0.2/javafaker-1.0.2.jar:/Users/hujin/.m2/repository/org/yaml/snakeyaml/1.23/snakeyaml-1.23-android.jar:/Users/hujin/.m2/repository/com/github/mifmif/generex/1.0.2/generex-1.0.2.jar:/Users/hujin/.m2/repository/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/hujin"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-09-16"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/25/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java/target/surefire/surefirebooter-20260422212837172_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25"/>
+    <property name="user.name" value="hujin"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="14.2.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/hujin/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/_0/bp1j82yx57dfjphlj0jk3gwr0000gn/T/"/>
+    <property name="java.version" value="25"/>
+    <property name="user.dir" value="/Users/hujin/Documents/Jingling Jin/Github/Selenium/parabank-selenium-java"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/hujin/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="25"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testValidAmounts[100, Standard amount](1)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.387">
+    <system-out><![CDATA[21:28:39 INFO  >>> Browser opened - chrome
+21:28:39 INFO  ==============================================
+21:28:39 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:39 INFO  ==============================================
+21:28:39 INFO  >>> Setting up: logging in before test...
+21:28:41 INFO  [OK] Setup complete - accounts: 12
+21:28:41 INFO  ----------------------------------------------
+21:28:41 INFO  >>> TEST: Valid amount - 'Standard amount'
+21:28:41 INFO    Amount: 100
+21:28:41 INFO    Transfer result: SUCCESS
+21:28:41 INFO  [PASS] Valid amount transferred: Standard amount
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Apr 22, 2026 9:28:39 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:39 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidAmounts[50.50, Decimal amount](2)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.342">
+    <system-out><![CDATA[21:28:41 INFO  [PASS] testValidAmounts
+21:28:41 INFO  >>> Browser closed
+21:28:42 INFO  >>> Browser opened - chrome
+21:28:42 INFO  ==============================================
+21:28:42 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:42 INFO  ==============================================
+21:28:42 INFO  >>> Setting up: logging in before test...
+21:28:43 INFO  [OK] Setup complete - accounts: 12
+21:28:43 INFO  ----------------------------------------------
+21:28:43 INFO  >>> TEST: Valid amount - 'Decimal amount'
+21:28:43 INFO    Amount: 50.50
+21:28:43 INFO    Transfer result: SUCCESS
+21:28:43 INFO  [PASS] Valid amount transferred: Decimal amount
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:42 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:42 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidAmounts[1, Minimum valid amount](3)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.36">
+    <system-out><![CDATA[21:28:43 INFO  [PASS] testValidAmounts
+21:28:44 INFO  >>> Browser closed
+21:28:44 INFO  >>> Browser opened - chrome
+21:28:44 INFO  ==============================================
+21:28:44 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:44 INFO  ==============================================
+21:28:44 INFO  >>> Setting up: logging in before test...
+21:28:45 INFO  [OK] Setup complete - accounts: 12
+21:28:45 INFO  ----------------------------------------------
+21:28:45 INFO  >>> TEST: Valid amount - 'Minimum valid amount'
+21:28:45 INFO    Amount: 1
+21:28:46 INFO    Transfer result: SUCCESS
+21:28:46 INFO  [PASS] Valid amount transferred: Minimum valid amount
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:44 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:44 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testValidAmounts[500, Large valid amount](4)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.363">
+    <system-out><![CDATA[21:28:46 INFO  [PASS] testValidAmounts
+21:28:46 INFO  >>> Browser closed
+21:28:46 INFO  >>> Browser opened - chrome
+21:28:46 INFO  ==============================================
+21:28:46 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:46 INFO  ==============================================
+21:28:46 INFO  >>> Setting up: logging in before test...
+21:28:47 INFO  [OK] Setup complete - accounts: 12
+21:28:47 INFO  ----------------------------------------------
+21:28:47 INFO  >>> TEST: Valid amount - 'Large valid amount'
+21:28:47 INFO    Amount: 500
+21:28:48 INFO    Transfer result: SUCCESS
+21:28:48 INFO  [PASS] Valid amount transferred: Large valid amount
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[0, Zero amount](1)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.275">
+    <system-out><![CDATA[21:28:48 INFO  [PASS] testValidAmounts
+21:28:48 INFO  >>> Browser closed
+21:28:48 INFO  >>> Browser opened - chrome
+21:28:48 INFO  ==============================================
+21:28:48 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:48 INFO  ==============================================
+21:28:48 INFO  >>> Setting up: logging in before test...
+21:28:50 INFO  [OK] Setup complete - accounts: 12
+21:28:50 INFO  ----------------------------------------------
+21:28:50 INFO  >>> TEST: Invalid amount - 'Zero amount'
+21:28:50 INFO    Amount: '0'
+21:28:50 WARN    Expected: Transfer rejected with error
+21:28:50 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+21:28:50 WARN    !! BUG-005: 'Zero amount' was accepted!
+21:28:50 WARN    !! Amount '0' should be rejected
+21:28:50 WARN    !! Severity: Medium
+21:28:50 INFO  [DOCUMENTED] BUG-005 behavior for: 'Zero amount'
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[-100, Negative amount](2)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.24">
+    <system-out><![CDATA[21:28:50 INFO  [PASS] testInvalidTransferAmounts
+21:28:50 INFO  >>> Browser closed
+21:28:50 INFO  >>> Browser opened - chrome
+21:28:50 INFO  ==============================================
+21:28:50 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:50 INFO  ==============================================
+21:28:50 INFO  >>> Setting up: logging in before test...
+21:28:52 INFO  [OK] Setup complete - accounts: 12
+21:28:52 INFO  ----------------------------------------------
+21:28:52 INFO  >>> TEST: Invalid amount - 'Negative amount'
+21:28:52 INFO    Amount: '-100'
+21:28:52 WARN    Expected: Transfer rejected with error
+21:28:52 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+21:28:52 WARN    !! BUG-005: 'Negative amount' was accepted!
+21:28:52 WARN    !! Amount '-100' should be rejected
+21:28:52 WARN    !! Severity: Medium
+21:28:52 INFO  [DOCUMENTED] BUG-005 behavior for: 'Negative amount'
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[abc, Letters instead of numbers](3)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.257">
+    <system-out><![CDATA[21:28:52 INFO  [PASS] testInvalidTransferAmounts
+21:28:52 INFO  >>> Browser closed
+21:28:52 INFO  >>> Browser opened - chrome
+21:28:52 INFO  ==============================================
+21:28:52 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:52 INFO  ==============================================
+21:28:52 INFO  >>> Setting up: logging in before test...
+21:28:54 INFO  [OK] Setup complete - accounts: 12
+21:28:54 INFO  ----------------------------------------------
+21:28:54 INFO  >>> TEST: Invalid amount - 'Letters instead of numbers'
+21:28:54 INFO    Amount: 'abc'
+21:28:54 WARN    Expected: Transfer rejected with error
+21:28:54 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+21:28:54 WARN    !! BUG-005: 'Letters instead of numbers' was accepted!
+21:28:54 WARN    !! Amount 'abc' should be rejected
+21:28:54 WARN    !! Severity: Medium
+21:28:54 INFO  [DOCUMENTED] BUG-005 behavior for: 'Letters instead of numbers'
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:52 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:52 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[, Empty amount](4)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.256">
+    <system-out><![CDATA[21:28:54 INFO  [PASS] testInvalidTransferAmounts
+21:28:54 INFO  >>> Browser closed
+21:28:54 INFO  >>> Browser opened - chrome
+21:28:54 INFO  ==============================================
+21:28:54 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:54 INFO  ==============================================
+21:28:54 INFO  >>> Setting up: logging in before test...
+21:28:55 INFO  [OK] Setup complete - accounts: 12
+21:28:55 INFO  ----------------------------------------------
+21:28:55 INFO  >>> TEST: Invalid amount - 'Empty amount'
+21:28:55 INFO    Amount: ''
+21:28:56 WARN    Expected: Transfer rejected with error
+21:28:56 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+21:28:56 WARN    !! BUG-005: 'Empty amount' was accepted!
+21:28:56 WARN    !! Amount '' should be rejected
+21:28:56 WARN    !! Severity: Medium
+21:28:56 INFO  [DOCUMENTED] BUG-005 behavior for: 'Empty amount'
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:54 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:54 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[!@#$, Special characters](5)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.29">
+    <system-out><![CDATA[21:28:56 INFO  [PASS] testInvalidTransferAmounts
+21:28:56 INFO  >>> Browser closed
+21:28:56 INFO  >>> Browser opened - chrome
+21:28:56 INFO  ==============================================
+21:28:56 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:56 INFO  ==============================================
+21:28:56 INFO  >>> Setting up: logging in before test...
+21:28:58 INFO  [OK] Setup complete - accounts: 12
+21:28:58 INFO  ----------------------------------------------
+21:28:58 INFO  >>> TEST: Invalid amount - 'Special characters'
+21:28:58 INFO    Amount: '!@#$'
+21:28:58 WARN    Expected: Transfer rejected with error
+21:28:58 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+21:28:58 WARN    !! BUG-005: 'Special characters' was accepted!
+21:28:58 WARN    !! Amount '!@#$' should be rejected
+21:28:58 WARN    !! Severity: Medium
+21:28:58 INFO  [DOCUMENTED] BUG-005 behavior for: 'Special characters'
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:56 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[99999999, Amount exceeding balance](6)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.277">
+    <system-out><![CDATA[21:28:58 INFO  [PASS] testInvalidTransferAmounts
+21:28:58 INFO  >>> Browser closed
+21:28:58 INFO  >>> Browser opened - chrome
+21:28:58 INFO  ==============================================
+21:28:58 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:28:58 INFO  ==============================================
+21:28:58 INFO  >>> Setting up: logging in before test...
+21:29:00 INFO  [OK] Setup complete - accounts: 12
+21:29:00 INFO  ----------------------------------------------
+21:29:00 INFO  >>> TEST: Invalid amount - 'Amount exceeding balance'
+21:29:00 INFO    Amount: '99999999'
+21:29:00 WARN    Expected: Transfer rejected with error
+21:29:00 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+21:29:00 WARN    !! BUG-005: 'Amount exceeding balance' was accepted!
+21:29:00 WARN    !! Amount '99999999' should be rejected
+21:29:00 WARN    !! Severity: Medium
+21:29:00 INFO  [DOCUMENTED] BUG-005 behavior for: 'Amount exceeding balance'
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:28:58 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:28:58 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidTransferAmounts[   , Whitespace only](7)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.267">
+    <system-out><![CDATA[21:29:00 INFO  [PASS] testInvalidTransferAmounts
+21:29:00 INFO  >>> Browser closed
+21:29:01 INFO  >>> Browser opened - chrome
+21:29:01 INFO  ==============================================
+21:29:01 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:01 INFO  ==============================================
+21:29:01 INFO  >>> Setting up: logging in before test...
+21:29:02 INFO  [OK] Setup complete - accounts: 12
+21:29:02 INFO  ----------------------------------------------
+21:29:02 INFO  >>> TEST: Invalid amount - 'Whitespace only'
+21:29:02 INFO    Amount: '   '
+21:29:02 WARN    Expected: Transfer rejected with error
+21:29:02 WARN    Actual:   Transfer SUCCEEDED (BUG-005) | Error shown: true
+21:29:02 WARN    !! BUG-005: 'Whitespace only' was accepted!
+21:29:02 WARN    !! Amount '   ' should be rejected
+21:29:02 WARN    !! Severity: Medium
+21:29:02 INFO  [DOCUMENTED] BUG-005 behavior for: 'Whitespace only'
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:01 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:01 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[0.01, Minimum cent](1)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.284">
+    <system-out><![CDATA[21:29:02 INFO  [PASS] testInvalidTransferAmounts
+21:29:02 INFO  >>> Browser closed
+21:29:03 INFO  >>> Browser opened - chrome
+21:29:03 INFO  ==============================================
+21:29:03 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:03 INFO  ==============================================
+21:29:03 INFO  >>> Setting up: logging in before test...
+21:29:04 INFO  [OK] Setup complete - accounts: 12
+21:29:04 INFO  ----------------------------------------------
+21:29:04 INFO  >>> TEST: Boundary amount - 'Minimum cent'
+21:29:04 INFO    Amount: 0.01
+21:29:04 INFO    Result: SUCCESS | Amount: 0.01
+21:29:04 INFO  [DOCUMENTED] Boundary behavior for: 'Minimum cent' — ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:03 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[0.99, Just under a dollar](2)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.317">
+    <system-out><![CDATA[21:29:04 INFO  [PASS] testBoundaryAmounts
+21:29:04 INFO  >>> Browser closed
+21:29:05 INFO  >>> Browser opened - chrome
+21:29:05 INFO  ==============================================
+21:29:05 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:05 INFO  ==============================================
+21:29:05 INFO  >>> Setting up: logging in before test...
+21:29:06 INFO  [OK] Setup complete - accounts: 12
+21:29:06 INFO  ----------------------------------------------
+21:29:06 INFO  >>> TEST: Boundary amount - 'Just under a dollar'
+21:29:06 INFO    Amount: 0.99
+21:29:06 INFO    Result: SUCCESS | Amount: 0.99
+21:29:06 INFO  [DOCUMENTED] Boundary behavior for: 'Just under a dollar' — ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[1.00, Exactly one dollar](3)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.26">
+    <system-out><![CDATA[21:29:06 INFO  [PASS] testBoundaryAmounts
+21:29:06 INFO  >>> Browser closed
+21:29:07 INFO  >>> Browser opened - chrome
+21:29:07 INFO  ==============================================
+21:29:07 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:07 INFO  ==============================================
+21:29:07 INFO  >>> Setting up: logging in before test...
+21:29:08 INFO  [OK] Setup complete - accounts: 12
+21:29:08 INFO  ----------------------------------------------
+21:29:08 INFO  >>> TEST: Boundary amount - 'Exactly one dollar'
+21:29:08 INFO    Amount: 1.00
+21:29:08 INFO    Result: SUCCESS | Amount: 1.00
+21:29:08 INFO  [DOCUMENTED] Boundary behavior for: 'Exactly one dollar' — ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[100.00, Standard with cents](4)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.252">
+    <system-out><![CDATA[21:29:09 INFO  [PASS] testBoundaryAmounts
+21:29:09 INFO  >>> Browser closed
+21:29:09 INFO  >>> Browser opened - chrome
+21:29:09 INFO  ==============================================
+21:29:09 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:09 INFO  ==============================================
+21:29:09 INFO  >>> Setting up: logging in before test...
+21:29:10 INFO  [OK] Setup complete - accounts: 12
+21:29:10 INFO  ----------------------------------------------
+21:29:10 INFO  >>> TEST: Boundary amount - 'Standard with cents'
+21:29:10 INFO    Amount: 100.00
+21:29:10 INFO    Result: SUCCESS | Amount: 100.00
+21:29:10 INFO  [DOCUMENTED] Boundary behavior for: 'Standard with cents' — ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:09 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testBoundaryAmounts[999.99, Large with cents](5)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.26">
+    <system-out><![CDATA[21:29:10 INFO  [PASS] testBoundaryAmounts
+21:29:11 INFO  >>> Browser closed
+21:29:11 INFO  >>> Browser opened - chrome
+21:29:11 INFO  ==============================================
+21:29:11 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:11 INFO  ==============================================
+21:29:11 INFO  >>> Setting up: logging in before test...
+21:29:12 INFO  [OK] Setup complete - accounts: 12
+21:29:12 INFO  ----------------------------------------------
+21:29:12 INFO  >>> TEST: Boundary amount - 'Large with cents'
+21:29:12 INFO    Amount: 999.99
+21:29:12 INFO    Result: SUCCESS | Amount: 999.99
+21:29:12 INFO  [DOCUMENTED] Boundary behavior for: 'Large with cents' — ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:11 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:11 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testErrorMessageContent" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.248">
+    <system-out><![CDATA[21:29:12 INFO  [PASS] testBoundaryAmounts
+21:29:13 INFO  >>> Browser closed
+21:29:13 INFO  >>> Browser opened - chrome
+21:29:13 INFO  ==============================================
+21:29:13 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:13 INFO  ==============================================
+21:29:13 INFO  >>> Setting up: logging in before test...
+21:29:14 INFO  [OK] Setup complete - accounts: 12
+21:29:14 INFO  ----------------------------------------------
+21:29:14 INFO  >>> TEST: Error message content for invalid input
+21:29:14 WARN    NOTE: ParaBank may not show error for invalid amounts
+21:29:14 WARN    This documents actual behavior (BUG-005)
+21:29:14 INFO    Error shown: true
+21:29:14 INFO    Transfer completed: true
+21:29:14 INFO    [OK] Error correctly displayed for zero amount
+21:29:14 INFO  [DOCUMENTED] Error message behavior recorded
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:13 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[100.1, One decimal place](1)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.34">
+    <system-out><![CDATA[21:29:14 INFO  [PASS] testErrorMessageContent
+21:29:14 INFO  >>> Browser closed
+21:29:15 INFO  >>> Browser opened - chrome
+21:29:15 INFO  ==============================================
+21:29:15 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:15 INFO  ==============================================
+21:29:15 INFO  >>> Setting up: logging in before test...
+21:29:16 INFO  [OK] Setup complete - accounts: 12
+21:29:16 INFO  ----------------------------------------------
+21:29:16 INFO  >>> TEST: Decimal precision - 'One decimal place'
+21:29:16 INFO    Amount: 100.1
+21:29:16 INFO    Result: ACCEPTED | Amount: 100.1
+21:29:16 INFO  [DOCUMENTED] Decimal behavior for 'One decimal place': ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[100.12, Two decimal places](2)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.343">
+    <system-out><![CDATA[21:29:16 INFO  [PASS] testDecimalPrecision
+21:29:16 INFO  >>> Browser closed
+21:29:17 INFO  >>> Browser opened - chrome
+21:29:17 INFO  ==============================================
+21:29:17 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:17 INFO  ==============================================
+21:29:17 INFO  >>> Setting up: logging in before test...
+21:29:18 INFO  [OK] Setup complete - accounts: 12
+21:29:18 INFO  ----------------------------------------------
+21:29:18 INFO  >>> TEST: Decimal precision - 'Two decimal places'
+21:29:18 INFO    Amount: 100.12
+21:29:18 INFO    Result: ACCEPTED | Amount: 100.12
+21:29:18 INFO  [DOCUMENTED] Decimal behavior for 'Two decimal places': ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[100.123, Three decimal places](3)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.343">
+    <system-out><![CDATA[21:29:18 INFO  [PASS] testDecimalPrecision
+21:29:19 INFO  >>> Browser closed
+21:29:19 INFO  >>> Browser opened - chrome
+21:29:19 INFO  ==============================================
+21:29:19 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:19 INFO  ==============================================
+21:29:19 INFO  >>> Setting up: logging in before test...
+21:29:20 INFO  [OK] Setup complete - accounts: 12
+21:29:20 INFO  ----------------------------------------------
+21:29:20 INFO  >>> TEST: Decimal precision - 'Three decimal places'
+21:29:20 INFO    Amount: 100.123
+21:29:20 INFO    Result: ACCEPTED | Amount: 100.123
+21:29:20 INFO  [DOCUMENTED] Decimal behavior for 'Three decimal places': ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[100.00, Explicit zero cents](4)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.341">
+    <system-out><![CDATA[21:29:20 INFO  [PASS] testDecimalPrecision
+21:29:21 INFO  >>> Browser closed
+21:29:21 INFO  >>> Browser opened - chrome
+21:29:21 INFO  ==============================================
+21:29:21 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:21 INFO  ==============================================
+21:29:21 INFO  >>> Setting up: logging in before test...
+21:29:22 INFO  [OK] Setup complete - accounts: 12
+21:29:22 INFO  ----------------------------------------------
+21:29:22 INFO  >>> TEST: Decimal precision - 'Explicit zero cents'
+21:29:22 INFO    Amount: 100.00
+21:29:22 INFO    Result: ACCEPTED | Amount: 100.00
+21:29:22 INFO  [DOCUMENTED] Decimal behavior for 'Explicit zero cents': ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:21 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:21 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[.50, No leading zero](5)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.351">
+    <system-out><![CDATA[21:29:22 INFO  [PASS] testDecimalPrecision
+21:29:23 INFO  >>> Browser closed
+21:29:23 INFO  >>> Browser opened - chrome
+21:29:23 INFO  ==============================================
+21:29:23 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:23 INFO  ==============================================
+21:29:23 INFO  >>> Setting up: logging in before test...
+21:29:24 INFO  [OK] Setup complete - accounts: 12
+21:29:24 INFO  ----------------------------------------------
+21:29:24 INFO  >>> TEST: Decimal precision - 'No leading zero'
+21:29:24 INFO    Amount: .50
+21:29:24 INFO    Result: ACCEPTED | Amount: .50
+21:29:24 INFO  [DOCUMENTED] Decimal behavior for 'No leading zero': ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDecimalPrecision[0.001, Very small decimal](6)" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.347">
+    <system-out><![CDATA[21:29:24 INFO  [PASS] testDecimalPrecision
+21:29:25 INFO  >>> Browser closed
+21:29:25 INFO  >>> Browser opened - chrome
+21:29:25 INFO  ==============================================
+21:29:25 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:25 INFO  ==============================================
+21:29:25 INFO  >>> Setting up: logging in before test...
+21:29:26 INFO  [OK] Setup complete - accounts: 12
+21:29:26 INFO  ----------------------------------------------
+21:29:26 INFO  >>> TEST: Decimal precision - 'Very small decimal'
+21:29:26 INFO    Amount: 0.001
+21:29:26 INFO    Result: ACCEPTED | Amount: 0.001
+21:29:27 INFO  [DOCUMENTED] Decimal behavior for 'Very small decimal': ACCEPTED
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:25 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testTransferToSameAccount" classname="com.parabank.ui.TransferFundsNegativeTest" time="0.388">
+    <system-out><![CDATA[21:29:27 INFO  [PASS] testDecimalPrecision
+21:29:27 INFO  >>> Browser closed
+21:29:27 INFO  >>> Browser opened - chrome
+21:29:27 INFO  ==============================================
+21:29:27 INFO     TRANSFER FUNDS NEGATIVE TEST SUITE        
+21:29:27 INFO  ==============================================
+21:29:27 INFO  >>> Setting up: logging in before test...
+21:29:28 INFO  [OK] Setup complete - accounts: 12
+21:29:28 INFO  ----------------------------------------------
+21:29:28 INFO  >>> TEST: Transfer to same account
+21:29:29 INFO    Attempting transfer to same account: 12345
+21:29:29 INFO    Result: ACCEPTED | Error shown: true
+21:29:29 INFO  [DOCUMENTED] Same account transfer: ACCEPTED (no validation)
+]]></system-out>
+    <system-err><![CDATA[Apr 22, 2026 9:29:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+Apr 22, 2026 9:29:27 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

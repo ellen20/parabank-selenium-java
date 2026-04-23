@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="com.parabank.ui.TransferFundsSecurityTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="testTransferAuditTrail"/>
+          <include name="loginBeforeEachTest"/>
+          <include name="tearDown"/>
+          <include name="testMaliciousAmountInput" invocation-numbers="0 1 2 3 4"/>
+        </methods>
+      </class> <!-- com.parabank.ui.TransferFundsSecurityTest -->
+      <class name="com.parabank.ui.TransferFundsConcurrencyTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="loginBeforeEachTest"/>
+          <include name="tearDown"/>
+          <include name="testStressTransfers"/>
+          <include name="testRapidSequentialTransfers"/>
+          <include name="testConcurrentTransfers"/>
+        </methods>
+      </class> <!-- com.parabank.ui.TransferFundsConcurrencyTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

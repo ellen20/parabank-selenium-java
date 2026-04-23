@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ParaBank Test Suite"
+       parallel="methods"
+       thread-count="2"
+       verbose="1">
+
+    <listeners>
+        <listener class-name="com.parabank.utils.TestListener"/>
+    </listeners>
+
+    <!-- SMOKE TESTS - critical paths only, run first -->
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.parabank.ui.LoginUITest"/>
+            <class name="com.parabank.ui.LoginPositiveTest"/>
+            <class name="com.parabank.ui.TransferFundsTest"/>
+        </classes>
+    </test>
+
+    <!-- UI TESTS - verify all pages load correctly -->
+    <test name="UI Tests">
+        <groups>
+            <run>
+                <include name="ui"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.parabank.ui.LoginUITest"/>
+            <class name="com.parabank.ui.TransferFundsTest"/>
+        </classes>
+    </test>
+
+    <!-- AUTH TESTS - all authentication scenarios -->
+    <test name="Auth Tests">
+        <groups>
+            <run>
+                <include name="auth"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.parabank.ui.LoginPositiveTest"/>
+            <class name="com.parabank.ui.LoginNegativeTest"/>
+            <class name="com.parabank.ui.LoginSecurityTest"/>
+        </classes>
+    </test>
+
+    <!-- BANKING TESTS - core transfer functionality -->
+    <test name="Banking Tests">
+        <groups>
+            <run>
+                <include name="banking"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.parabank.ui.TransferFundsTest"/>
+            <class name="com.parabank.ui.TransferFundsNegativeTest"/>
+        </classes>
+    </test>
+
+    <!-- SECURITY TESTS - attack vector validation -->
+    <test name="Security Tests">
+        <groups>
+            <run>
+                <include name="security"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.parabank.ui.LoginSecurityTest"/>
+            <class name="com.parabank.ui.TransferFundsSecurityTest"/>
+        </classes>
+    </test>
+
+    <!-- CONCURRENCY TESTS - parallel transaction handling -->
+    <test name="Concurrency Tests">
+        <groups>
+            <run>
+                <include name="concurrency"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.parabank.ui.TransferFundsConcurrencyTest"/>
+        </classes>
+    </test>
+
+    <!-- PERFORMANCE TESTS - response time validation -->
+    <test name="Performance Tests">
+        <groups>
+            <run>
+                <include name="performance"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.parabank.ui.TransferFundsTest"/>
+        </classes>
+    </test>
+
+    <!-- API TESTS - REST Assured endpoint validation -->
+    <test name="API Tests">
+        <groups>
+            <run>
+                <include name="api"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.parabank.api.AccountApiTest"/>
+        </classes>
+    </test>
+
+</suite>
